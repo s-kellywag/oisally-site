@@ -1,0 +1,244 @@
+[
+  {
+    "id": "ai-authorship-lei-autoral",
+    "title": "AI-Generated Works and Copyright Authorship in Brazil",
+    "description": "Brazil's copyright law (Lei 9.610/1998) grants protection only to works produced by human intellectual effort, with explicit moral rights (inalienable right to authorship credit and integrity) belonging to the human creator. As generative AI tools produce music, images, and written works with varying degrees of human creative direction, the question of who — if anyone — owns an AI-generated creative work in Brazil is legally unresolved. Brazilian IP practice currently treats purely AI-generated works as likely unprotected, and AI-assisted works as protectable to the extent of the human creative contribution.",
+    "brazilStatus": "No Brazilian court has ruled on AI copyright authorship as of early 2026. PL 2338/2023 contains provisions that would require disclosure of AI-generated content but does not directly resolve authorship. Legal practitioners recommend documenting the creative process for AI-assisted works to establish human contribution.",
+    "usComparison": "The U.S. Copyright Office has established that purely AI-generated works are not copyrightable, but human-AI collaborative works may be protectable to the extent of human selection and arrangement. Brazil's legal framework reaches a similar result through different doctrinal pathways, but Brazil has less regulatory guidance and no AI-specific Copyright Office equivalent.",
+    "productImplication": "AI tools that generate creative content for Brazilian creators should clearly communicate the legal uncertainty around ownership, avoid representing AI-generated outputs as carrying full copyright protection, and design for the possibility that future legislation will create new disclosure or registration requirements.",
+    "legalCaveat": "This summary reflects the current state of Brazilian IP law and legal practitioner consensus as of early 2026, not a binding legal opinion. The legal status of AI-generated works in Brazil may change materially with passage of PL 2338/2023 or through court decisions. Do not rely on this for product legal strategy without current Brazilian IP counsel.",
+    "definitionIds": [
+      "lei-autoral"
+    ],
+    "confidenceLevel": "medium",
+    "sourceIds": [
+      "lei-direitos-autorais-9610",
+      "projetolei-ai-2338"
+    ]
+  },
+  {
+    "id": "lgpd-ai-training-data",
+    "title": "LGPD and Brazilian Creators' Data in AI Training Sets",
+    "description": "Brazil's LGPD regulates the processing of personal data of individuals located in Brazil, including data scraped from Brazilian websites, social media, and digital platforms. The use of Brazilian creators' publicly posted content — photos, audio recordings, video, and written works — to train AI models raises questions about whether LGPD's consent, purpose limitation, and data subject rights requirements apply to AI training data collection and use. The ANPD (Brazil's data protection authority) had not issued comprehensive guidance on AI training data as of early 2026.",
+    "brazilStatus": "The ANPD issued guidance in 2023 on facial recognition and automated decision-making but has not explicitly addressed AI training data in the creative sector. Several Brazilian creator advocacy groups have raised LGPD-based arguments against scraped training data, but no enforcement action or court ruling has established binding precedent.",
+    "usComparison": "The U.S. lacks a federal data protection law comparable to LGPD; AI training data legal challenges in the U.S. have proceeded primarily on copyright law theories (unauthorized reproduction) rather than data protection theories. LGPD gives Brazilian creators a parallel avenue of challenge that U.S. creators do not have.",
+    "productImplication": "AI companies training on scraped Brazilian data, or offering AI tools that process personal data of Brazilian users, should conduct LGPD compliance assessments — particularly around legal basis for processing, data subject rights (access, deletion, correction), and cross-border data transfers. Failure to do so creates regulatory and reputational risk.",
+    "legalCaveat": "LGPD interpretation for AI training data is an area of active legal development in Brazil. This summary reflects the state of published ANPD guidance and legal commentary as of early 2026; the picture may have changed. Consult Brazilian data protection counsel before relying on this analysis for product decisions.",
+    "definitionIds": [
+      "lgpd"
+    ],
+    "confidenceLevel": "medium",
+    "sourceIds": [
+      "lgpd-lei-13709",
+      "projetolei-ai-2338"
+    ]
+  },
+  {
+    "id": "ecad-streaming-rates",
+    "title": "ECAD and the Streaming Royalty Dispute",
+    "description": "ECAD, as Brazil's mandatory music collecting society, has authority to set rates for public performance of music — a category that includes streaming services under Brazilian law. ECAD's licensing of digital streaming has been a source of ongoing dispute between ECAD and global platforms over the rate calculation methodology. The coexistence of ECAD collections (for public performance) and direct licensing deals between platforms and labels (for master recordings) creates a layered rights structure that Brazilian independent creators must navigate to ensure they receive all applicable royalties.",
+    "brazilStatus": "Streaming platforms operating in Brazil are required to license through ECAD for public performance rights in addition to any direct licensing deals with labels or distributors. Independent musicians who have not affiliated with one of ECAD's member associations may not receive ECAD distributions. Brazilian independent artist associations have advocated for greater transparency in ECAD's distribution methodology.",
+    "usComparison": "In the U.S., streaming services license separately from ASCAP/BMI/SESAC (for publishing/performance rights) and directly from labels or through aggregators (for master recording rights). Brazil's structure is similar but with ECAD as the sole PRO rather than a competitive market of collecting societies.",
+    "productImplication": "Music distribution and rights management products for Brazilian independent creators should include guidance on ECAD affiliation and ensure that distribution agreements don't inadvertently waive or complicate ECAD royalty collection. AI-generated music that mimics Brazilian artists may trigger ECAD liability questions that are currently unresolved.",
+    "definitionIds": [
+      "ecad"
+    ],
+    "confidenceLevel": "medium",
+    "sourceIds": [
+      "ecad-relatorio-2023",
+      "seae-mercado-musica-2021",
+      "spotify-loud-clear-2024"
+    ]
+  },
+  {
+    "id": "marco-civil-platform-liability",
+    "title": "Marco Civil Platform Liability and AI-Generated Harm",
+    "description": "Brazil's Marco Civil da Internet establishes that platforms are not liable for user-generated content unless they fail to remove it after a valid judicial order — a model closer to European intermediary liability principles than U.S. Section 230. As AI-generated content — deepfakes, AI-voice cloning of artists, synthetic misinformation — proliferates on Brazilian platforms, the question of how Marco Civil's court-order removal requirement applies to AI-generated harmful content is emerging as a significant legal and policy issue.",
+    "brazilStatus": "The Brazilian Congress has considered multiple proposals to reform Marco Civil's liability framework to require faster removal of harmful AI-generated content, including deepfakes and non-consensual intimate imagery. As of early 2026, no comprehensive reform had passed, but there was significant legislative and public pressure to act following several high-profile AI-generated deepfake incidents involving Brazilian public figures.",
+    "usComparison": "U.S. Section 230 provides broader platform immunity than Marco Civil's framework, but the U.S. has no DMCA-equivalent notice-and-takedown for non-copyright harmful content. Brazil's court-order requirement creates slower removal timelines than either U.S. or EU models for non-infringing harmful AI content.",
+    "productImplication": "AI creative tools that can be used to generate synthetic media (voice, video, image) of real people should implement consent and attribution mechanisms proactively, as Brazilian legislative reform to increase platform liability for AI-generated harm is likely — and products that are complicit in harm creation may face both regulatory and reputational consequences.",
+    "legalCaveat": "The interaction of Marco Civil's liability framework with AI-generated content is an area of active legislative and judicial development in Brazil. This summary reflects the state of published law and legislative proposals as of early 2026; the situation may have changed materially. Consult Brazilian tech law counsel for current status.",
+    "definitionIds": [
+      "marco-civil"
+    ],
+    "confidenceLevel": "medium",
+    "sourceIds": [
+      "marco-civil-lei-12965",
+      "projetolei-ai-2338"
+    ]
+  },
+  {
+    "id": "03-lgpd-ai-training",
+    "title": "LGPD and AI Training Data",
+    "description": "Brazil's LGPD regulates processing of personal data of individuals in Brazil, including data scraped from public websites, social media, and platforms. Using Brazilian creators' posted content to train AI models raises unresolved questions about consent, purpose limitation, and data subject rights. The ANPD had not issued comprehensive AI training data guidance as of early 2026.",
+    "brazilStatus": "Enacted law (LGPD, 2018). Application to AI training data is an active area of legal interpretation — no binding ANPD ruling or court decision has settled it. Brazilian creator advocates have raised LGPD-based arguments against scraped training data without enforcement action yet resulting.",
+    "usComparison": "The U.S. lacks a federal data protection law; AI training data challenges proceed on copyright theory. LGPD gives Brazilian creators a consent-based avenue that U.S. creators cannot access under federal law.",
+    "productImplication": "AI products training on or processing Brazilian user data should conduct LGPD compliance assessments covering legal basis, data subject rights, and cross-border transfers — and monitor ANPD guidance closely.",
+    "legalCaveat": "LGPD's application to AI training data is interpretive, not settled law. This reflects current legal practitioner consensus and ANPD orientation, not a binding ruling. Consult Brazilian data protection counsel before relying on this for product decisions.",
+    "definitionIds": [
+      "03-lgpd",
+      "03-consentimento",
+      "03-anpd"
+    ],
+    "confidenceLevel": "medium",
+    "evidenceStatus": "emerging-hypothesis",
+    "lastReviewed": "2026-04-29",
+    "whatWouldChangeThis": "A binding ANPD resolution on AI training data, or a court ruling applying LGPD to a scraping dispute, would move this from emerging-hypothesis to validated-claim or contradictory-signal.",
+    "sourceIds": [
+      "03-lgpd-lei-13709",
+      "03-anpd-ia-nota-tecnica-2024"
+    ]
+  },
+  {
+    "id": "03-ai-copyright-authorship",
+    "title": "AI-Generated Works and Copyright Authorship",
+    "description": "Brazil's copyright law (Lei 9.610/1998) grants protection only to works produced by human intellectual effort. Purely AI-generated works are likely unprotected under current Brazilian law. AI-assisted works may be protectable to the extent of the human creative contribution. No Brazilian court has ruled on AI copyright authorship as of early 2026.",
+    "brazilStatus": "Enacted law (Lei 9.610/1998) establishes human authorship requirement. AI-specific authorship is legally unsettled — no court ruling or binding guidance exists. PL 2338/2023 addresses disclosure of AI-generated content but does not directly resolve ownership.",
+    "usComparison": "The U.S. Copyright Office has ruled that purely AI-generated works are not copyrightable. Both countries reach a similar practical result but through different doctrinal paths. The U.S. has more regulatory guidance and developing case law; Brazil is earlier in this process.",
+    "productImplication": "AI tools generating creative content for Brazilian creators should communicate the legal uncertainty around ownership and avoid implying AI outputs carry full copyright protection.",
+    "legalCaveat": "This reflects current IP law and practitioner consensus, not a binding ruling. May change materially with passage of PL 2338/2023 or court decisions. Do not rely on this without current Brazilian IP counsel.",
+    "definitionIds": [
+      "03-direitos-morais",
+      "03-pl-2338"
+    ],
+    "confidenceLevel": "medium",
+    "evidenceStatus": "emerging-hypothesis",
+    "lastReviewed": "2026-04-29",
+    "whatWouldChangeThis": "A Brazilian court ruling on AI-generated work ownership, or enacted AI legislation with explicit authorship provisions, would settle this question.",
+    "sourceIds": [
+      "03-lei-direitos-autorais-9610",
+      "03-pl-2338-2023",
+      "03-data-privacy-brasil-analysis-2024"
+    ]
+  },
+  {
+    "id": "03-moral-rights-ai",
+    "title": "Moral Rights and AI Use of Creator Works",
+    "description": "Brazilian copyright law grants creators inalienable moral rights — including the right to be credited and to object to distortion of their work — that cannot be sold or waived. AI systems that learn from a creator's work without attribution, or generate outputs that distort their artistic identity, may implicate these rights. This is the legal dimension underpinning Brazil's dignity-and-attribution framing of the AI debate.",
+    "brazilStatus": "Moral rights are enacted law (Lei 9.610/1998, Arts. 24–27). Their application to AI training and generation is legally unsettled and actively debated. No court has ruled on AI-specific moral rights violations. Brazilian creator campaigns (Toda Criação, Dublagem Viva) are explicitly framing their demands around moral rights language.",
+    "usComparison": "The U.S. recognizes moral rights only narrowly, for visual artists under VARA. For music, literature, and other creative works, U.S. law does not protect attribution or integrity. This is a fundamental structural difference — Brazilian creators have a legal foundation for attribution claims that U.S. creators largely lack.",
+    "productImplication": "AI products operating in Brazil should design attribution and disclosure mechanisms proactively. Products that allow style mimicry or voice cloning of named Brazilian artists face moral rights exposure beyond copyright.",
+    "legalCaveat": "Application of moral rights to AI contexts is interpretive — no binding precedent exists. The strength of any moral rights claim against AI use would depend on specific facts and judicial interpretation. This requires Brazilian IP counsel review before product reliance.",
+    "definitionIds": [
+      "03-direitos-morais",
+      "03-atribuicao"
+    ],
+    "confidenceLevel": "medium",
+    "evidenceStatus": "open-question",
+    "lastReviewed": "2026-04-29",
+    "whatWouldChangeThis": "A court ruling applying moral rights to an AI training or generation case would be definitive. Passage of PL 2338/2023 with explicit moral rights provisions would also clarify.",
+    "sourceIds": [
+      "03-lei-direitos-autorais-9610",
+      "03-toda-criacao-campaign-billboard-2024",
+      "03-cisac-senate-approval-2024"
+    ]
+  },
+  {
+    "id": "03-digital-likeness-voice-cloning",
+    "title": "Digital Likeness and AI Voice Cloning",
+    "description": "Brazilian Civil Code Article 20 requires consent for commercial use of a person's image or likeness. AI voice cloning and deepfake generation of real people — especially celebrities and public figures — implicates these personality rights. The Elis Regina AI advertisement (2023) and Dublagem Viva campaign (2024) brought these issues to public prominence. CONAR archived the Elis Regina complaint; no court has ruled on AI voice cloning.",
+    "brazilStatus": "Personality rights including image rights are enacted law (Civil Code Art. 20). AI-specific application is unsettled — no binding court ruling on AI voice cloning or deepfakes as of early 2026. Self-regulatory body CONAR archived one AI-likeness advertising complaint. Legislative proposals addressing synthetic media were under discussion.",
+    "usComparison": "U.S. right-of-publicity law is a state-law patchwork. Tennessee's ELVIS Act (2024) specifically protects voice from AI cloning. Several states have deepfake legislation. There is no federal framework. Brazil's approach is grounded in constitutional dignity rather than property, potentially making it broader in scope.",
+    "productImplication": "AI voice, image, and video generation tools in Brazil should implement explicit consent mechanisms before generating likenesses of real individuals. Products that allow celebrity voice cloning face serious legal and reputational exposure.",
+    "legalCaveat": "The CONAR decision is not a court ruling and establishes no legal precedent. CONAR is a self-regulatory advertising body; its decisions are binding only on members and do not affect civil or criminal liability. AI likeness rights in Brazil are legally unsettled. The VW/Elis Regina case is a self-regulatory CONAR outcome, not legal precedent.",
+    "definitionIds": [
+      "03-direito-de-imagem"
+    ],
+    "confidenceLevel": "medium",
+    "evidenceStatus": "open-question",
+    "lastReviewed": "2026-04-29",
+    "whatWouldChangeThis": "A court ruling on AI voice cloning or deepfake likeness violation under Art. 20 would be definitive. Enacted legislation with explicit synthetic media consent requirements would also settle this.",
+    "sourceIds": [
+      "03-codigo-civil-lei-10406",
+      "03-conar-elis-regina-2023",
+      "03-dublagem-viva-ids-2024",
+      "03-sindicato-dubladores-ai-campaign-2024"
+    ]
+  },
+  {
+    "id": "03-marco-civil-ai-harm",
+    "title": "Marco Civil Platform Liability and AI-Generated Harm",
+    "description": "Brazil's Marco Civil requires a court order before platforms must remove user-generated content. As AI-generated deepfakes, voice clones, and synthetic misinformation spread on Brazilian platforms, the court-order model creates slower removal timelines than the harms may demand. Multiple legislative proposals sought to accelerate removal of harmful AI-generated content, but no reform had passed as of early 2026.",
+    "brazilStatus": "Marco Civil is enacted law (2014). Reform proposals addressing AI-generated harmful content and platform obligations were under active legislative debate in 2025–2026. No comprehensive reform had passed as of early 2026. The court-order model remains in force.",
+    "usComparison": "U.S. Section 230 provides broader platform immunity but the DMCA's notice-and-takedown handles copyright content faster. Neither U.S. nor Brazilian framework was designed for AI-generated harm. Brazil's court-order model is slower but more legally supervised.",
+    "productImplication": "AI creative tools that generate synthetic media of real people should implement proactive consent mechanisms — legislative reform increasing platform liability for AI-generated harm is directionally likely.",
+    "legalCaveat": "The interaction of Marco Civil with AI-generated content is under active legislative change. The current law's court-order model may be significantly reformed. Consult Brazilian tech law counsel for current legislative status.",
+    "definitionIds": [
+      "03-marco-civil",
+      "03-plataforma-liability"
+    ],
+    "confidenceLevel": "medium",
+    "evidenceStatus": "emerging-hypothesis",
+    "lastReviewed": "2026-04-29",
+    "whatWouldChangeThis": "Passage of a Marco Civil reform bill with specific AI content provisions would change both the legal landscape and this card's status and implications.",
+    "sourceIds": [
+      "03-marco-civil-lei-12965",
+      "03-pl-2338-2023"
+    ]
+  },
+  {
+    "id": "03-pl-2338-creator-protections",
+    "title": "PL 2338/2023: Creator Protections in Brazil's AI Bill",
+    "description": "The Senate-approved version of Brazil's AI regulation bill includes specific provisions relevant to creators: disclosure requirements for AI-generated content, requirements for human oversight in high-risk applications, and early protections for creators whose works are used in AI training. Brazilian creator coalitions, including CISAC-backed groups and the Toda Criação campaign, actively shaped the Senate version.",
+    "brazilStatus": "Senate-approved December 2024; under review in the Chamber of Deputies as of April 2026. Not yet enacted. Chamber review may strengthen, weaken, or remove creator-specific provisions. Until enacted, this is proposed regulation — do not cite as settled law.",
+    "usComparison": "The U.S. has no equivalent enacted AI regulation. Some U.S. states have AI disclosure laws for limited contexts (elections, consumer products). PL 2338's creator protections, if enacted, would give Brazilian creators significantly stronger statutory protections than their U.S. counterparts.",
+    "productImplication": "AI product teams building for the Brazilian market should track PL 2338's Chamber progress closely — enacted creator protections will affect training data practices, AI disclosure requirements, and platform obligations.",
+    "legalCaveat": "Bill text and scope are subject to change in the Chamber of Deputies. The provisions described reflect the Senate-approved version. Do not build product compliance plans around specific provisions until the bill is enacted. MOVING TARGET: The case study treats this as a live regulatory signal, not settled law.",
+    "definitionIds": [
+      "03-pl-2338",
+      "03-anpd"
+    ],
+    "confidenceLevel": "medium",
+    "evidenceStatus": "emerging-hypothesis",
+    "lastReviewed": "2026-04-29",
+    "whatWouldChangeThis": "Enactment of PL 2338/2023 would move this from emerging-hypothesis to validated-claim for enacted provisions. Chamber amendments could significantly alter the creator-protection scope.",
+    "sourceIds": [
+      "03-pl-2338-2023",
+      "03-cisac-senate-approval-2024",
+      "03-data-privacy-brasil-analysis-2024",
+      "03-loc-brazil-ai-bill-2025"
+    ]
+  },
+  {
+    "id": "03-ecad-ai-music",
+    "title": "ECAD and AI-Generated Music: What Is and Isn't Settled",
+    "description": "ECAD's authority to collect royalties from streaming is settled law (STJ ruling, 2023). A Santa Catarina state court issued a preliminary injunction in 2025 extending ECAD collection to AI-generated music publicly performed — but this is a preliminary ruling from a state court, not settled national law. ECAD has no public API and no documented third-party product integration pathway.",
+    "brazilStatus": "ECAD-streaming collection = settled law (STJ, 2023). ECAD-AI music collection = preliminary injunction only (Santa Catarina state court, 2025) — not final, not national, subject to appeal. No pending legislation specifically addresses AI-generated music and ECAD. Industry practice is that ECAD currently collects from venues playing AI-generated music, but this is operational practice, not confirmed legal obligation nationally.",
+    "usComparison": "U.S. PROs (ASCAP, BMI) face similar questions about AI-generated music in public performance contexts but no final rulings as of early 2026. The U.S. PRO market is competitive, giving platforms more negotiating options than Brazil's ECAD monopoly.",
+    "productImplication": "Music products involving AI-generated content in Brazilian public performance contexts should monitor ECAD developments — but should not build business models assuming either that ECAD collection is definitively required or definitively not required for AI music. Legal clarity is pending.",
+    "legalCaveat": "CRITICAL: The Santa Catarina ruling is a PRELIMINARY INJUNCTION — temporary, from one state court, subject to appeal, and not nationally binding. Do not present it as settled law. The four-way distinction applies here: (1) streaming-ECAD = settled law; (2) AI music-ECAD collection nationally = open question; (3) Santa Catarina preliminary injunction = preliminary only; (4) ECAD collecting from venues playing AI music = current industry practice. ECAD API/product feasibility: ECAD does not appear to offer a public API or documented third-party integration pathway. Any product claiming to 'integrate with ECAD' would require direct commercial agreement.",
+    "definitionIds": [
+      "03-ecad-definition"
+    ],
+    "confidenceLevel": "low",
+    "evidenceStatus": "open-question",
+    "lastReviewed": "2026-04-29",
+    "whatWouldChangeThis": "A final national court ruling on AI music and ECAD, enacted legislation explicitly addressing AI-generated music royalties, or ECAD publishing a public API with documented access terms would all change this assessment.",
+    "sourceIds": [
+      "03-ids-ecad-ai-injunction-2025",
+      "03-ids-ecad-streaming-stj-2023",
+      "03-ecad-relatorio-2024"
+    ]
+  },
+  {
+    "id": "03-creator-ops-tax-formalization",
+    "title": "Creator Operations: Tax, Formalization, and Legal Infrastructure",
+    "description": "Brazilian creators operate in a fragmented, under-integrated legal and tax infrastructure. MEI registration provides basic formalization (CNPJ, nota fiscal) but comes with sector restrictions and income caps. Brazil's 2023 tax reform introduces new complexity for creators' digital services income, phasing in through 2033. The gap between creators' operational needs and available legal tools creates friction that product solutions could address.",
+    "brazilStatus": "MEI is enacted law (Lei Complementar 128/2008 and successors). The 2023 tax reform (PEC 45/2019, enacted as Emenda Constitucional 132/2023) is enacted but implementing legislation is still being finalized. Impact on creators includes reclassification of digital services income and potential increase in effective tax burden for some creator categories.",
+    "usComparison": "U.S. creator infrastructure assumes formal business structures (LLC, sole proprietorship, 1099 systems). Brazil's system is structurally different — MEI is more accessible but more constrained, and the nota fiscal requirement creates formalization pressure that the U.S. system does not.",
+    "productImplication": "Creator tools for Brazil should accommodate MEI-level users (not assume full business infrastructure), include nota fiscal guidance, and be built to adapt to tax reform implementation through 2033.",
+    "legalCaveat": "Tax reform implementation details are still being finalized through complementary legislation. The impact on specific creator categories depends on which sector classification applies. Recommend Brazilian tax counsel review for product tax compliance features.",
+    "definitionIds": [
+      "03-mei",
+      "03-nota-fiscal"
+    ],
+    "confidenceLevel": "medium",
+    "evidenceStatus": "validated-claim",
+    "lastReviewed": "2026-04-29",
+    "whatWouldChangeThis": "Finalization of tax reform implementing legislation would clarify effective tax rates for different creator structures. A significant MEI income cap increase would change the formalization calculus.",
+    "sourceIds": [
+      "03-ibge-mei-data-2023",
+      "03-molina-tax-reform-creators-2025"
+    ]
+  }
+]

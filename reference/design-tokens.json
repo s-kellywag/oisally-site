@@ -1,0 +1,238 @@
+{
+  "_meta": {
+    "purpose": "Canonical, machine-readable design-token source for the sal-folio v2 redesign. Colors, typography, spacing, radius, shadows, motion, the signature gradient, and a named accent set per case study all live here as the single source of truth.",
+    "derivedBy": "tailwind.config.mjs is DERIVED from this file — it reads design-tokens.json at build time and constructs theme.extend from it. Never edit color/type/size/spacing/radius/shadow/animation values directly in tailwind.config.mjs; edit them here and let the config follow. scripts/verify-tokens.mjs asserts zero drift between the two.",
+    "verifiedAgainst": "Every value here matches what is already shipped in the current tailwind.config.mjs and the :root block of src/styles/global.css as of 2026-07-02. Changing a value here changes the live site — treat as production config.",
+    "fontDriftDecision": {
+      "decision": "Space Grotesk (display) + Plus Jakarta Sans (body).",
+      "rationale": "This is the shipped/approved pairing. The April brief's 'Plus Jakarta / Inter' pairing is SUPERSEDED. Do not reintroduce Inter, and do not use Space Grotesk as the body font.",
+      "decidedBy": "lead (binding)",
+      "date": "2026-07-02"
+    },
+    "lastUpdated": "2026-07-02",
+    "owner": "design-system agent"
+  },
+
+  "color": {
+    "purple": {
+      "50": "#F5F0FF",
+      "100": "#EDE5FF",
+      "200": "#D4BFFF",
+      "300": "#B794F6",
+      "400": "#9F6CED",
+      "500": "#7C3AED",
+      "600": "#6D28D9",
+      "700": "#5B21B6",
+      "800": "#4C1D95",
+      "900": "#3B1580",
+      "950": "#1E1B4B"
+    },
+    "coral": {
+      "50": "#FFF7ED",
+      "100": "#FFEDD5",
+      "200": "#FED7AA",
+      "300": "#FDBA74",
+      "400": "#FB923C",
+      "500": "#F97316",
+      "600": "#EA580C",
+      "700": "#C2410C"
+    },
+    "teal": {
+      "50": "#F0FDFA",
+      "100": "#CCFBF1",
+      "200": "#99F6E4",
+      "300": "#5EEAD4",
+      "400": "#2DD4BF",
+      "500": "#14B8A6",
+      "600": "#0D9488",
+      "700": "#0F766E"
+    },
+    "pink": {
+      "50": "#FDF2F8",
+      "100": "#FCE7F3",
+      "200": "#FBCFE8",
+      "300": "#F9A8D4",
+      "400": "#F472B6",
+      "500": "#EC4899",
+      "600": "#DB2777",
+      "700": "#BE185D"
+    },
+    "yellow": {
+      "50": "#FFFBEB",
+      "100": "#FEF3C7",
+      "200": "#FDE68A",
+      "300": "#FCD34D",
+      "400": "#FBBF24",
+      "500": "#F59E0B",
+      "600": "#D97706",
+      "700": "#B45309"
+    },
+    "surface": {
+      "DEFAULT": "#FFFBF5",
+      "raised": "#F5F0FF"
+    },
+    "peach": "#FFF5EB",
+    "blush": "#FFF0F8",
+    "text": {
+      "primary": "#3B1580",
+      "secondary": "rgba(59,21,128,.55)"
+    },
+    "_notes": {
+      "purple500": "#7C3AED is the vibrant purple anchor (Farm Rio energy). purple-900 (#3B1580) is the ink/text-primary color.",
+      "surfaceDefault": "#FFFBF5 is the warm off-white 'cream' page background (--cream in global.css).",
+      "surfaceRaised": "#F5F0FF is the lavender raised surface (--lav in global.css); identical to purple-50.",
+      "border": "The hairline border used across cards is rgba(124,58,237,.12) in global.css (--bdr) — purple-500 at 12% alpha. It is not a named Tailwind color token; card borders are authored in global.css. Recorded here for reference under color._border.",
+      "_border": "rgba(124,58,237,.12)"
+    }
+  },
+
+  "typography": {
+    "fontFamily": {
+      "display": ["\"Space Grotesk\"", "system-ui", "sans-serif"],
+      "body": ["\"Plus Jakarta Sans\"", "system-ui", "sans-serif"]
+    },
+    "fontSize": {
+      "hero": ["clamp(2.5rem, 5vw, 4.5rem)", { "lineHeight": "1.1", "fontWeight": "800" }],
+      "h1": ["clamp(2rem, 4vw, 3rem)", { "lineHeight": "1.15", "fontWeight": "700" }],
+      "h2": ["clamp(1.5rem, 3vw, 2rem)", { "lineHeight": "1.25", "fontWeight": "700" }],
+      "h3": ["clamp(1.25rem, 2vw, 1.5rem)", { "lineHeight": "1.3", "fontWeight": "600" }],
+      "body": ["1.125rem", { "lineHeight": "1.7" }],
+      "small": ["0.875rem", { "lineHeight": "1.5" }]
+    }
+  },
+
+  "spacing": {
+    "section-y": "clamp(4rem, 8vw, 8rem)"
+  },
+
+  "maxWidth": {
+    "container": "1200px"
+  },
+
+  "borderRadius": {
+    "card": "16px"
+  },
+
+  "boxShadow": {
+    "card": "0 4px 24px -4px rgba(124, 58, 237, 0.08)",
+    "card-hover": "0 8px 32px -4px rgba(124, 58, 237, 0.16)",
+    "_notes": "Both card shadows are purple-tinted (purple-500 = rgba(124,58,237,...)). card-hover is the deeper/lifted state."
+  },
+
+  "transitionDuration": {
+    "hover": "200ms"
+  },
+
+  "motion": {
+    "duration": {
+      "hover": "200ms"
+    },
+    "easing": {
+      "standard": "ease-out",
+      "smooth": "cubic-bezier(.16,1,.3,1)"
+    },
+    "keyframes": {
+      "fade-in-up": {
+        "0%": { "opacity": "0", "transform": "translateY(20px)" },
+        "100%": { "opacity": "1", "transform": "translateY(0)" }
+      },
+      "fade-in": {
+        "0%": { "opacity": "0" },
+        "100%": { "opacity": "1" }
+      }
+    },
+    "animation": {
+      "fade-in-up": "fade-in-up 0.6s ease-out forwards",
+      "fade-in": "fade-in 0.5s ease-out forwards"
+    },
+    "_intent": "fade-in / fade-in-up are the on-scroll reveal primitives — content fades up into place as it enters the viewport. hover (200ms) is the standard interactive transition duration. The cubic-bezier(.16,1,.3,1) 'smooth' easing is the site's signature reveal curve (used by global.css reveal classes .sl/.sr/.sc0/.clip/.ri)."
+  },
+
+  "gradient": {
+    "signature": "linear-gradient(135deg, #7C3AED, #EC4899, #F97316, #FBBF24)",
+    "signature-90": "linear-gradient(90deg, #7C3AED, #EC4899, #F97316, #FBBF24)",
+    "_notes": "The signature gradient is purple -> pink -> coral -> yellow. 135deg is the diagonal hero/section variant (--gradient-signature / --g); the 90deg variant (--g90) is used for horizontal dividers, underlines, and top-borders. Stops match purple-500, pink-500, coral-500, yellow-400."
+  },
+
+  "accents": {
+    "_purpose": "Per-case-study accent sets. Each existing study keeps its own approved, scoped art direction ('album covers' policy, v2 brief §7). These tokens register each study's key colors + display font so the shared config and /styleguide can render them side by side. They are documented, NOT emitted into the site-wide Tailwind theme (which stays byte-for-byte identical to what ships today). Study CSS remains scoped in its own stylesheet.",
+    "coffee": {
+      "name": "The Coffee Experiment (cafezinho)",
+      "source": "src/components/coffee-experiment/CoffeeExperiment.svelte",
+      "displayFont": "Baloo 2",
+      "bodyFont": "Hanken Grotesk",
+      "colors": {
+        "accent": "#2F8F4E",
+        "brownConversion": "#8C6A4E",
+        "brownRevenue": "#6F4E37",
+        "brownPps": "#B07D4F",
+        "dark": "#34221A",
+        "ink": "#2E1C17",
+        "cream": "#FAF5EC",
+        "pageBg": "#F6EEE1",
+        "border": "#E4D9C8",
+        "muted": "#7A6552",
+        "significance": "#C0392B"
+      }
+    },
+    "running-ai": {
+      "name": "Running AI Like a Workforce (Where the Human Goes) — Blueprint",
+      "source": "src/styles/running-ai.css (.rai-page)",
+      "displayFont": "Space Grotesk",
+      "bodyFont": "Plus Jakarta Sans",
+      "monoFont": "Space Mono",
+      "colors": {
+        "primary": "#5B3FD6",
+        "primaryAlt": "#7C3AED",
+        "pink": "#EC4899",
+        "orange": "#F97316",
+        "yellow": "#FBBF24",
+        "ink": "#1B2240",
+        "inkSecondary": "#4A5478",
+        "orangeText": "#B5532F",
+        "tealBg": "#CFF5EC",
+        "tealFg": "#0E7490",
+        "paper": "#F2F4FA",
+        "paper2": "#EEF1FB",
+        "navy": "#141A33",
+        "border": "#C9D2EA"
+      }
+    },
+    "latam-ai": {
+      "name": "The Market Beneath the Model (LATAM AI explorer)",
+      "source": "src/styles/case-study.css (:root --cs-*)",
+      "displayFont": "Syne",
+      "bodyFont": "DM Sans",
+      "colors": {
+        "bg": "#f7f2e8",
+        "surface": "#efe9d8",
+        "surface2": "#e6dfc8",
+        "border": "rgba(15, 10, 40, 0.10)",
+        "text": "#0f0a1e",
+        "muted": "#6b5f8a",
+        "purple": "oklch(48% 0.27 285)",
+        "orange": "oklch(68% 0.20 42)",
+        "pink": "oklch(58% 0.28 335)",
+        "yellow": "oklch(78% 0.20 82)"
+      },
+      "radius": {
+        "card": "12px",
+        "sm": "8px",
+        "tag": "6px"
+      }
+    }
+  },
+
+  "signal": {
+    "_purpose": "Wave 1.5 SIGNAL direction recut (brief §7a, chosen 2026-07-03). v2-SCOPED and DOCUMENTED-ONLY: these values are the source of truth for the /v2 surface (consumed via src/styles/v2.css --v2-* vars under .v2-root). They are NOT emitted into the site-wide Tailwind theme, so the live site (global.css / the #7C3AED derivation) stays byte-for-byte unchanged until launch. verify-tokens.mjs asserts only the emitted scales, so this group does not affect it — same pattern as `accents`.",
+    "_intent": "Deeper purple cut off stock #7C3AED; WIDENED WARM-neutral ramp (retire the lavender raised surface for warm sands + one warm mid-surface); ONE control-room near-black dark movement (#191225-family, Apple/Siri era only — light-first stands overall); mono accent (console-readout voice) + tape-hiss grain. Farm Rio DNA + vibrant accents preserved; signature gradient demoted to a single restrained accent.",
+    "purple": { "anchor": "#6A28D9", "deep": "#4A1D96", "tint": "#EFE7FF" },
+    "ink": "#2C1466",
+    "inkSecondary": "rgba(44,20,102,0.60)",
+    "neutral": { "cream": "#FBF6EE", "sand": "#F3EBDD", "sandMid": "#E9DCC8", "border": "rgba(44,20,102,0.12)" },
+    "controlRoom": { "noir": "#17111F", "noir2": "#221A30", "onNoir": "#F3ECE0", "onNoirMuted": "rgba(243,236,224,0.62)" },
+    "accents": { "pink": "#EC4899", "coral": "#F97316", "yellow": "#FBBF24", "teal": "#14B8A6", "_note": "Farm Rio vibrant accents retained for the gradient + sparing pops." },
+    "type": { "mono": ["\"Space Mono\"", "ui-monospace", "monospace"], "_note": "mono accent for eyebrows / metadata / era labels / figures; already loaded via running-ai.css." },
+    "grain": { "_note": "tape-hiss grain = one subtle SVG-noise layer at low opacity, authored in v2.css (.v2-root::before). Must never drop text contrast below WCAG AA (§7a don'ts)." }
+  }
+}

@@ -1,0 +1,591 @@
+
+
+.rai-page{
+  --p:#5B3FD6;            /* blueprint primary (bluer purple) */
+  --p2:#7C3AED;
+  --pk:#EC4899; --or:#F97316; --yl:#FBBF24;
+  --ink:#1B2240;          /* navy ink */
+  --ink2:#4A5478;         /* cool secondary (AA on paper) */
+  --orText:#B5532F;
+  --tealBg:#CFF5EC; --tealFg:#0E7490;
+  --paper:#F2F4FA;        /* the whiteboard */
+  --paper2:#EEF1FB;       /* tension tint */
+  --white:#FFFFFF;
+  --navy:#141A33;         /* finale */
+  --bdr:#C9D2EA;          /* cool hairline */
+  --g:linear-gradient(135deg,#7C3AED,#EC4899,#F97316,#FBBF24);
+  --g90:linear-gradient(90deg,#7C3AED,#EC4899,#F97316,#FBBF24);
+  
+  --disp:'Fraunces',Georgia,serif;
+  --body:'Fraunces',Georgia,serif;
+  --mono:'Fraunces',Georgia,serif;
+  --fig:'Space Mono',ui-monospace,monospace;
+  --ease:cubic-bezier(.16,1,.3,1);
+  --shadow:0 24px 46px -26px rgba(27,34,64,.28);
+  --node-radius:10px;
+  --dots:radial-gradient(rgba(91,63,214,.13) 1px,transparent 1px);
+}
+.rai-page *{box-sizing:border-box}
+.rai-page{scroll-behavior:smooth}
+.rai-page{margin:0;font-family:var(--body);color:var(--ink);background:var(--paper);background-image:var(--dots);background-size:22px 22px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip}
+.rai-page h1,.rai-page h2,.rai-page h3,.rai-page h4{font-family:var(--disp);margin:0}
+.rai-page p{margin:0 0 1em}
+.rai-page .w{max-width:1080px;margin:0 auto;padding:0 32px}
+@media(max-width:640px){.rai-page .w{padding:0 20px}}
+.rai-page .mono{font-family:var(--mono)}
+
+/* notice */
+.rai-page .notice{background:var(--navy);color:#fff;font-family:var(--mono);font-size:11px;letter-spacing:.04em;text-align:center;padding:9px 16px}
+.rai-page .notice b{color:#FDBA74}
+
+/* hero: see WorkforceHero.svelte (Oct 2026 restyle) */
+
+/* bands */
+.rai-page .band{padding:clamp(60px,8vw,108px) 0;position:relative;overflow:hidden;border-bottom:1.5px solid var(--bdr)}
+.rai-page .band--paper{background:var(--paper);background-image:var(--dots);background-size:22px 22px}
+.rai-page .band--white{background:var(--white)}
+.rai-page .band--tint{background:var(--paper2);background-image:radial-gradient(rgba(91,63,214,.16) 1px,transparent 1px);background-size:18px 18px}
+.rai-page .band--navy{background:var(--navy);color:#fff;border-bottom:none}
+.rai-page .eyebrow-d{font-family:var(--mono);font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--p);display:flex;align-items:center;gap:10px;margin-bottom:16px}
+.rai-page .eyebrow-d::before{content:"";width:20px;height:2px;background:var(--p)}
+.rai-page .band--navy .eyebrow-d{color:#C4B5FD}.rai-page .band--navy .eyebrow-d::before{background:#C4B5FD}
+.rai-page h2.sec{font-weight:700;font-size:clamp(34px,6vw,70px);line-height:.96;letter-spacing:-.04em;margin-bottom:8px}
+.rai-page .gw{color:var(--p)}
+.rai-page .band--navy .gw{background:var(--g);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.rai-page .prose{max-width:680px;font-size:17px}
+.rai-page .prose.lg{font-size:18px}
+.rai-page .ghost{position:absolute;font-family:var(--disp);font-weight:700;font-size:clamp(130px,22vw,300px);line-height:1;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.5px rgba(91,63,214,.08);top:26px;right:-6px;left:auto;opacity:1;white-space:nowrap;pointer-events:none;user-select:none;z-index:0}
+.rai-page .band--navy .ghost{-webkit-text-stroke:1.5px rgba(255,255,255,.10)}
+.rai-page .band .w{position:relative;z-index:1}
+.rai-page .movehd{font-family:var(--mono);font-weight:700;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--p);margin:30px 0 10px;display:flex;align-items:center;gap:8px}
+.rai-page .movehd::before{content:"//";opacity:.5}
+.rai-page .band--navy .movehd{color:#C4B5FD}
+
+/* pull quotes */
+.rai-page .pq-full{margin:46px calc(50% - 50vw);padding:70px 24px;text-align:center;position:relative}
+.rai-page .pq-full .gr{height:3px;width:min(880px,86vw);margin:0 auto;background:var(--g90);border-radius:2px}
+.rai-page .pq-full blockquote{margin:30px auto;max-width:1000px;font-family:var(--disp);font-weight:600;font-size:clamp(30px,5.2vw,60px);line-height:1.07;letter-spacing:-.03em;color:var(--ink)}
+.rai-page .pq-full blockquote .gw{display:inline;background:var(--g);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.rai-page .pq-ong blockquote{color:#fff}
+.rai-page .pq-lead{font-family:var(--mono);font-weight:400;font-size:clamp(14px,1.8vw,17px);color:rgba(255,255,255,.8);margin-bottom:10px;letter-spacing:.02em}
+.rai-page .pq-inline{margin:24px 0;padding:8px 0 8px 20px;border-left:3px solid var(--p);font-family:var(--disp);font-weight:600;font-size:clamp(20px,3vw,30px);line-height:1.2;letter-spacing:-.02em;color:var(--ink)}
+.rai-page .band--navy .pq-inline{color:#fff;border-left-color:#C4B5FD}
+
+/* cards */
+.rai-page .card{background:var(--white);border:1.5px solid var(--bdr);border-radius:14px;position:relative}
+.rai-page .card .corner{position:absolute;width:12px;height:12px;border:2px solid var(--p);opacity:.5}
+.rai-page .pad{padding:28px}
+@media(max-width:640px){.rai-page .pad{padding:20px}}
+
+/* segmented controls */
+.rai-page .seg{display:inline-flex;background:var(--white);border:1.5px solid var(--bdr);border-radius:8px;padding:4px;gap:4px}
+.rai-page .seg button{border:none;background:transparent;font-family:var(--mono);font-weight:700;font-size:12px;letter-spacing:.04em;color:var(--ink2);padding:10px 18px;border-radius:6px;cursor:pointer;transition:.2s}
+.rai-page .seg button[aria-checked="true"]{background:var(--p);color:#fff}
+.rai-page .seg.small button{font-size:11px;padding:7px 12px}
+
+/* agent-node token — blueprint */
+.rai-page .node{display:flex;flex-direction:column;gap:3px;background:var(--white);border:1.5px solid var(--bdr);border-radius:var(--node-radius);padding:12px 16px;min-height:54px;justify-content:center;text-align:left;position:relative;transition:transform .15s}
+.rai-page .node:hover{transform:translateY(-2px)}
+.rai-page .node .klabel{font-family:var(--mono);font-weight:700;font-size:10px;letter-spacing:.1em;text-transform:uppercase}
+.rai-page .node .nname{font-family:var(--disp);font-weight:600;font-size:14px;color:var(--ink)}
+.rai-page .node--human{border:1.5px dashed var(--p)}
+.rai-page .node--human .klabel{color:var(--p)}
+.rai-page .node--agent{border-left:3px solid var(--p)}
+.rai-page .node--agent .klabel{color:var(--p)}
+.rai-page .node--artifact{border-left:3px solid var(--or)}
+.rai-page .node--artifact .klabel{color:var(--orText)}
+.rai-page .dot{width:8px;height:8px;border-radius:50%;background:var(--p);display:inline-block;margin-right:6px;vertical-align:middle}
+.rai-page .cluster{display:inline-flex;gap:2px;vertical-align:middle;margin-right:6px}
+.rai-page .cluster i{width:5px;height:5px;border-radius:50%;background:var(--p);display:block}
+
+/* legend */
+.rai-page .legend{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px;font-family:var(--mono);font-size:11px;color:var(--ink2)}
+.rai-page .legend span{display:inline-flex;align-items:center;gap:7px;font-weight:700}
+.rai-page .legend .sw{width:22px;height:14px;border-radius:4px;background:var(--white)}
+.rai-page .legend .sw.human{border:1.5px dashed var(--p)}
+.rai-page .legend .sw.agent{border-left:3px solid var(--p);border-top:1px solid var(--bdr);border-right:1px solid var(--bdr);border-bottom:1px solid var(--bdr)}
+.rai-page .legend .sw.artifact{border-left:3px solid var(--or);border-top:1px solid var(--bdr);border-right:1px solid var(--bdr);border-bottom:1px solid var(--bdr)}
+
+/* §1 diagrams */
+.rai-page .swap{margin-top:24px;display:grid;gap:18px}
+.rai-page .diagram{display:none;align-items:center;gap:12px;flex-wrap:wrap}
+.rai-page .diagram.on{display:flex}
+.rai-page .chip{background:var(--white);border:1.5px solid var(--bdr);border-radius:8px;padding:10px 16px;font-family:var(--mono);font-weight:700;font-size:12px}
+.rai-page .chip.you{border-color:var(--p);color:var(--p)}
+.rai-page .arrow{color:var(--p);font-weight:700}
+.rai-page .fan{display:flex;gap:8px;flex-wrap:wrap}
+
+/* §2 triggers */
+.rai-page .tw{display:grid;grid-template-columns:1.1fr .9fr;gap:26px}
+@media(max-width:760px){.rai-page .tw{grid-template-columns:1fr}}
+.rai-page .dial{margin-bottom:16px}
+.rai-page .dial .row{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:4px}
+.rai-page .dial .dl{font-family:var(--mono);font-weight:700;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink)}
+.rai-page .dial.hot .dl{color:var(--orText)}
+.rai-page .dial .ends{font-size:11px;color:var(--ink2);display:flex;justify-content:space-between}
+.rai-page input[type=range]{width:100%;-webkit-appearance:none;appearance:none;height:4px;border-radius:50px;background:var(--bdr);outline:none}
+.rai-page input[type=range]:focus-visible{outline:2px solid var(--p);outline-offset:3px}
+.rai-page input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:18px;border-radius:3px;background:#fff;border:2px solid var(--p);box-shadow:0 1px 4px rgba(27,34,64,.2);cursor:pointer}
+.rai-page .dial.hot input[type=range]::-webkit-slider-thumb{border-color:var(--or);box-shadow:0 0 0 4px rgba(249,115,22,.16)}
+.rai-page input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:3px;background:#fff;border:2px solid var(--p);cursor:pointer}
+.rai-page .readout{background:var(--paper2);border:1.5px solid var(--bdr);border-radius:12px;padding:24px;display:flex;flex-direction:column;justify-content:center}
+.rai-page .verdict{font-family:var(--disp);font-weight:700;font-size:clamp(24px,3vw,32px);letter-spacing:-.03em;margin-bottom:6px}
+.rai-page .verdict.chatbot{color:var(--ink2)} .rai-page .verdict.nearing{color:var(--orText)}
+.rai-page .verdict.agent{background:var(--g);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.rai-page .why{font-size:14px;color:var(--ink2);min-height:40px}
+.rai-page .meterwrap{position:relative;margin-top:30px}
+.rai-page .meter{position:relative;height:10px;border-radius:50px;background:var(--white);border:1px solid var(--bdr);overflow:hidden}
+.rai-page .meter .fill{height:100%;width:30%;border-radius:50px;background:var(--p);transition:width .15s,background .2s}
+.rai-page .tipline{position:absolute;top:-5px;bottom:-5px;left:55%;width:2px;background:var(--ink)}
+.rai-page .tipcap{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);margin-bottom:4px;font-family:var(--mono);font-size:9px;font-weight:700;color:var(--ink);white-space:nowrap}
+.rai-page .tiplabel{font-family:var(--mono);font-size:10px;color:var(--ink2);text-align:right;margin-top:4px;letter-spacing:.05em}
+.rai-page .tokenslot{margin-top:14px;min-height:60px;display:flex;align-items:center}
+.rai-page .slotrest{font-family:var(--mono);font-size:11px;color:var(--ink2);opacity:.7;letter-spacing:.04em}
+
+/* nodeflow */
+.rai-page .flow{display:flex;align-items:stretch;gap:8px;margin-top:22px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px}
+.rai-page .flow .node{flex:1;min-width:150px;cursor:pointer}
+.rai-page .conn{display:flex;align-items:center;color:var(--p);font-weight:700;font-size:18px;flex:0 0 auto}
+.rai-page .detail{display:none;margin-top:14px;background:var(--white);border:1.5px solid var(--bdr);border-radius:12px;padding:18px;position:relative}
+.rai-page .detail.on{display:block}
+.rai-page .detail h4{font-family:var(--disp);font-size:15px;margin-bottom:8px;color:var(--ink)}
+.rai-page .detail p{font-size:14px;color:var(--ink2);margin:0}
+
+/* mock artifact */
+.rai-page .mock{background:var(--white);border:1.5px solid var(--bdr);border-radius:12px;overflow:hidden;margin-top:12px;max-width:420px}
+.rai-page .mock .bar{height:4px;background:var(--g90)}
+.rai-page .mock .head{display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:1px solid var(--bdr)}
+.rai-page .mock .head i{width:8px;height:8px;border-radius:50%;background:var(--bdr)}
+.rai-page .mock .head span{margin-left:8px;font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink2)}
+.rai-page .mock .body{padding:14px}
+.rai-page .skel{height:8px;border-radius:50px;background:rgba(27,34,64,.08);margin-bottom:8px}
+.rai-page .chiprow{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.rai-page .tag{font-family:var(--mono);font-size:10px;font-weight:700;padding:3px 9px;border-radius:5px}
+.rai-page .tag.verified{background:var(--tealBg);color:var(--tealFg)}
+.rai-page .tag.flag{background:#FCE7D6;color:#8F3F22}
+.rai-page .tag.coached{background:#E7E1FB;color:var(--p)}
+
+/* §4 comparator */
+.rai-page .pipes{display:grid;gap:16px;margin-top:22px}
+.rai-page .pipe{background:var(--white);border:1.5px solid var(--bdr);border-radius:12px;padding:16px}
+.rai-page .pipe .ph{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;font-family:var(--body);font-size:15px;font-weight:400;letter-spacing:normal;line-height:1.4}
+.rai-page .pipe .pt{font-family:var(--disp);font-weight:700;font-size:15px}
+.rai-page .badge{font-family:var(--mono);font-size:11px;font-weight:700;padding:5px 10px;border-radius:5px;letter-spacing:.04em}
+.rai-page .badge.work{background:#E7E1FB;color:var(--p)}
+.rai-page .badge.personal{background:#FCE7D6;color:#8F3F22}
+.rai-page .gates{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.rai-page .gbtn{display:inline-flex;align-items:center;gap:6px;background:var(--paper);border:1.5px solid var(--p);border-radius:50px;padding:6px 12px;font-family:var(--mono);font-size:11px;font-weight:700;color:var(--p);cursor:pointer}
+.rai-page .gbtn .mini{width:13px;height:15px;border:1.5px solid var(--p);border-radius:3px;display:inline-block}
+.rai-page .posture{margin-top:22px;background:var(--white);border:1.5px solid var(--bdr);border-radius:12px;padding:18px}
+.rai-page .hay{display:grid;grid-template-columns:repeat(6,1fr);gap:7px;margin:12px 0}
+@media(max-width:520px){.rai-page .hay{grid-template-columns:repeat(4,1fr)}}
+.rai-page .tile{aspect-ratio:1;border-radius:6px;background:rgba(27,34,64,.06);border:1px solid var(--bdr);display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:9px;color:transparent;transition:.2s}
+.rai-page .hay.flagging .tile{opacity:.45}
+.rai-page .hay.flagging .tile.needle{opacity:1;background:#FCE7D6;border:1.5px solid var(--or);color:#8F3F22;font-weight:700}
+.rai-page .tile.needle::after{content:"⚑"}
+.rai-page .hay.flagging .tile.needle::after{content:"⚑fig3"}
+
+/* §5 cards */
+.rai-page .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+@media(max-width:760px){.rai-page .grid3{grid-template-columns:1fr}}
+.rai-page .fcard{background:var(--white);border:1.5px solid var(--bdr);border-radius:12px;padding:22px;position:relative;overflow:hidden}
+.rai-page .fcard::before{content:"";position:absolute;top:0;left:0;width:100%;height:3px}
+.rai-page .fcard.s::before{background:var(--p)} .rai-page .fcard.i::before{background:var(--pk)} .rai-page .fcard.g::before{background:var(--or)}
+.rai-page .fcard h4{font-family:var(--disp);font-size:20px;margin-bottom:8px}
+.rai-page .fcard .rule{font-size:14px;color:var(--ink2)}
+.rai-page .fcard .reveal{display:none;margin-top:14px;padding-top:14px;border-top:1px dashed var(--bdr);font-size:14px;color:var(--ink2)}
+.rai-page .fcard.open .reveal{display:block}
+.rai-page .fcard button{margin-top:14px;background:none;border:none;font-family:var(--mono);font-weight:700;font-size:12px;color:var(--p);cursor:pointer;padding:0}
+
+/* §6 */
+.rai-page .band--navy .bloom{position:absolute;border-radius:50%;pointer-events:none}
+.rai-page .bl1{width:560px;height:560px;top:-180px;right:-120px;background:radial-gradient(circle,rgba(236,72,153,.28),transparent 65%)}
+.rai-page .bl2{width:520px;height:520px;bottom:-160px;left:-120px;background:radial-gradient(circle,rgba(124,58,237,.32),transparent 65%)}
+.rai-page .inset{background:var(--white);color:var(--ink);border:1.5px solid var(--bdr);border-radius:16px;padding:30px;margin-bottom:30px}
+.rai-page .provline{font-family:var(--disp);font-weight:600;font-size:clamp(18px,2.4vw,24px);letter-spacing:-.02em;margin-top:8px}
+.rai-page .provline .old{color:var(--ink2);text-decoration:line-through;opacity:.55}
+.rai-page .provline .new{color:var(--p)}
+.rai-page .bars{margin-top:16px}
+.rai-page .barrow{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.rai-page .barrow .lab{font-family:var(--mono);font-size:11px;font-weight:700;width:64px;color:var(--ink2);text-transform:uppercase}
+.rai-page .bartrack{flex:1;height:28px;border-radius:6px;background:var(--paper2);border:1px solid var(--bdr);display:flex;overflow:hidden}
+.rai-page .seg-grind{background:repeating-linear-gradient(45deg,#dfe4f2,#dfe4f2 6px,#eaedf7 6px,#eaedf7 12px);display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:10px;font-weight:700;color:var(--ink2)}
+.rai-page .seg-dir{background:var(--g90);display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:10px;font-weight:700;color:#fff}
+.rai-page .ppipe{display:flex;align-items:stretch;gap:8px;margin-top:22px;overflow-x:auto;padding-bottom:8px}
+.rai-page .pnode{flex:0 0 auto;min-width:118px;background:rgba(255,255,255,.07);border:1.5px solid rgba(255,255,255,.18);border-radius:10px;padding:12px;cursor:pointer;backdrop-filter:blur(4px)}
+.rai-page .pnode.stage{border-left:3px solid #C4B5FD}
+.rai-page .pnode.cp{border:1.5px dashed #F9A8D4;background:rgba(249,168,212,.08)}
+.rai-page .pnode .pk{font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#C4B5FD}
+.rai-page .pnode.cp .pk{color:#F9A8D4}
+.rai-page .pnode .pn{font-family:var(--disp);font-size:13px;font-weight:600;color:#fff;margin-top:3px}
+.rai-page .pdetail{display:none;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);color:#fff;border-radius:12px;padding:18px;margin-top:14px}
+.rai-page .pdetail.on{display:block}
+.rai-page .pdetail .chip9{display:inline-block;background:var(--g);color:#fff;font-family:var(--mono);font-weight:700;font-size:12px;padding:4px 12px;border-radius:50px;margin-top:8px}
+.rai-page .roster{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.rai-page .rcard{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:8px;padding:8px 12px;font-family:var(--mono);font-size:11px;font-weight:700;color:#fff}
+
+/* rail */
+.rai-page .rail{position:fixed;right:22px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:13px;z-index:50}
+/* each dot keeps its 9px diamond where it was; padding (cancelled by the margin) gives a 25px hit area */
+.rai-page .rail a{position:relative;box-sizing:content-box;width:9px;height:9px;padding:8px;margin:-8px;display:block}
+.rai-page .rail a::before{content:'';position:absolute;left:8px;top:8px;width:9px;height:9px;border-radius:2px;background:var(--bdr);transition:.2s;transform:rotate(45deg)}
+.rai-page .rail a.on::before{background:var(--p);transform:rotate(45deg) scale(1.3)}
+.rai-page .rail a.g6.on::before{background:var(--g)}
+@media(max-width:1024px){.rai-page .rail{display:none}}
+
+/* reveal */
+.rai-page .su{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}
+.rai-page .su.live{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rai-page .su{opacity:1;transform:none;transition:none}}
+@media(prefers-reduced-motion:reduce){.rai-page .node{transition:none} .rai-page .node:hover{transform:none} .rai-page .meter .fill{transition:none}}
+
+.rai-page footer{background:var(--navy);color:rgba(255,255,255,.45);text-align:center;font-family:var(--mono);font-size:11px;padding:24px;letter-spacing:.04em}
+
+/* ── feedback round: tuning + review-queue + richer pipes ── */
+.rai-page .tiplabel{display:flex;justify-content:space-between;text-align:left}
+.rai-page .ptitle{font-family:var(--mono);font-weight:700;font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.rai-page .phint{font-size:13px;color:var(--ink2);margin:0 0 10px}
+.rai-page .queue{display:grid;gap:8px;margin:6px 0 10px}
+.rai-page .qrow{display:flex;align-items:center;gap:12px;background:var(--paper);border:1.5px solid var(--bdr);border-radius:8px;padding:11px 14px;cursor:pointer;font-family:var(--mono);font-size:12px;transition:.15s}
+.rai-page .qrow:hover{border-color:var(--p)}
+.rai-page .qrow .qid{color:var(--ink2);font-weight:700;flex:0 0 auto}
+.rai-page .qrow .qbars{flex:1;display:flex;gap:6px}
+.rai-page .qrow .qbars i{height:7px;border-radius:50px;background:rgba(27,34,64,.12);display:block}
+.rai-page .qrow .qstat{flex:0 0 auto;font-weight:700;font-size:11px}
+.rai-page .qrow.checked.clean{opacity:.5}
+.rai-page .qrow.checked.clean .qstat{color:var(--tealFg)}
+.rai-page .qrow.bad{border-color:var(--or)}
+.rai-page .qrow.bad .qstat{color:var(--orText)}
+.rai-page .qrow.flagged{border-color:var(--or);background:#FCE7D6}
+.rai-page .qrow.flagged .qstat{color:#8F3F22}
+.rai-page .qrow.dim{opacity:.4}
+.rai-page .pverdict{font-family:var(--mono);font-size:12px;font-weight:700;color:var(--ink);margin:0 0 8px;min-height:18px}
+.rai-page .steplane{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:4px}
+.rai-page .laneconn{color:var(--p);font-weight:700}
+.rai-page .stepchip{font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.04em;background:var(--paper2);border:1px solid var(--bdr);border-radius:50px;padding:5px 11px;color:var(--ink2)}
+.rai-page .stepchip.out{background:#E7E1FB;color:var(--p)}
+.rai-page .gbtn.human{border-style:dashed}
+.rai-page .pendnote{font-family:var(--mono);font-size:11px;line-height:1.5;color:var(--ink2);margin:12px 0 0;padding:9px 12px;background:var(--paper2);border-radius:6px}
+
+/* ── §1 round-trip counter + real pipeline artifacts ── */
+.rai-page .hooktask{font-family:var(--mono);font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--ink);background:var(--paper2);border:1px solid var(--bdr);border-radius:6px;padding:8px 13px;display:inline-block;margin-top:8px}
+.rai-page .hookcap{font-family:var(--mono);font-size:11px;color:var(--ink2);margin:8px 0 0;letter-spacing:.03em}
+.rai-page .hookcard{margin-top:16px}
+.rai-page [hidden]{display:none!important}
+.rai-page .ledger{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-family:var(--mono);font-size:12px;font-weight:700;color:var(--ink2);border-bottom:1px dashed var(--bdr);padding-bottom:10px;margin-bottom:12px}
+.rai-page .ledger b{color:var(--orText)}
+.rai-page #rt-team b{color:var(--tealFg)}
+.rai-page .worklog{display:grid;gap:7px;margin-bottom:14px;max-height:240px;overflow:auto}
+.rai-page .wl-empty{font-family:var(--mono);font-size:12px;color:var(--ink2);opacity:.7;padding:6px 0}
+.rai-page .wl-you{background:var(--paper2);border:1px solid var(--bdr);border-left:3px solid var(--p);border-radius:8px;padding:9px 13px;font-family:var(--mono);font-size:12px;color:var(--ink);line-height:1.5}
+.rai-page .wl-bot{background:#fff;border:1px solid var(--bdr);border-radius:8px;padding:9px 13px;font-size:13px;color:var(--ink2);line-height:1.5}
+.rai-page .sendbtn{font-family:var(--mono);font-weight:700;font-size:13px;background:var(--p);color:#fff;border:none;border-radius:8px;padding:12px 18px;cursor:pointer;letter-spacing:.02em}
+.rai-page .sendbtn:hover{filter:brightness(1.08)}
+.rai-page .sendbtn:disabled{background:var(--tealFg);cursor:default;filter:none}
+.rai-page .hookfoot{font-family:var(--mono);font-size:12px;font-weight:700;color:var(--orText);margin:12px 0 0}
+.rai-page .ownnode{display:inline-flex;flex-direction:column;gap:3px;background:#fff;border:1.5px dashed var(--p);border-radius:10px;padding:12px 16px;margin-top:16px;cursor:pointer;text-align:left}
+.rai-page .ownnode .klabel{font-family:var(--mono);font-weight:700;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--p)}
+.rai-page .ownstamp{font-family:var(--mono);font-size:12px;color:var(--ink2)}
+.rai-page .ownnode.owned .ownstamp{color:var(--tealFg);font-weight:700}
+.rai-page .ownreveal{font-family:var(--mono);font-size:12px;color:var(--ink2);margin-top:8px;background:var(--paper2);border-radius:6px;padding:9px 12px;line-height:1.5}
+.rai-page .brieffield{font-family:var(--mono);font-size:12px;color:var(--ink2);background:var(--paper2);border:1px dashed var(--bdr);border-radius:8px;padding:12px;margin-bottom:14px;line-height:1.5}
+.rai-page .teamfan{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:16px}
+.rai-page .teamnote{font-family:var(--mono);font-size:12px;color:var(--tealFg);font-weight:700;margin:14px 0 0;line-height:1.5}
+.rai-page .artel{display:inline-block;margin-top:9px;font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.03em;background:var(--paper2);border:1px solid var(--bdr);border-radius:5px;padding:3px 9px;color:var(--ink2)}
+.rai-page .modeinstr{font-size:13px;color:var(--ink2);margin:0 0 12px;line-height:1.5}
+.rai-page .ownlabel{font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);margin:18px 0 6px}
+
+/* skip link — unscoped, sits outside .rai-page */
+.rai-skip{position:absolute;left:-9999px;top:0;z-index:100;background:#5B3FD6;color:#fff;padding:10px 16px;font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:14px;text-decoration:none;border-radius:0 0 8px 0}
+.rai-skip:focus{left:0}
+
+/* ══ home-page details, in the study's own blueprint palette (Oct 2026 restyle) ══ */
+.rai-page{font-weight:350;font-size:17px}
+.rai-page .prose{font-size:18px;line-height:1.62}
+.rai-page .prose.lg{font-size:19px}
+.rai-page b,.rai-page strong{font-weight:600}
+/* headings: light Fraunces; the highlighted word goes italic */
+.rai-page h2.sec{font-weight:300;font-size:clamp(36px,5.2vw,64px);line-height:1.02;letter-spacing:-.025em;text-wrap:balance}
+.rai-page h2.sec .gw{font-style:italic}
+.rai-page h3,.rai-page h4{font-weight:500;letter-spacing:-.01em}
+.rai-page .fcard h4{font-weight:400;font-size:22px}
+.rai-page .pq-full blockquote{font-weight:300;letter-spacing:-.02em;line-height:1.1}
+.rai-page .pq-full blockquote .gw{font-style:italic}
+.rai-page .pq-inline{font-weight:300;font-style:italic;letter-spacing:-.01em}
+.rai-page .provline{font-weight:300}
+.rai-page .verdict{font-weight:400;letter-spacing:-.02em}
+.rai-page .ghost{font-weight:300;letter-spacing:-.03em}
+/* labels: tracked caps with a dot, as on the home page */
+.rai-page .eyebrow-d{font-weight:500;font-size:11.5px;letter-spacing:.22em}
+.rai-page .eyebrow-d::before{width:7px;height:7px;border-radius:50%}
+.rai-page .movehd{font-weight:500;font-size:11.5px;letter-spacing:.2em}
+.rai-page .node .klabel,.rai-page .ptitle,.rai-page .pnode .pk,.rai-page .ownlabel,.rai-page .ownnode .klabel,.rai-page .barrow .lab,.rai-page .dial .dl,.rai-page .mock .head span{font-weight:600;letter-spacing:.14em}
+.rai-page .node .nname{font-weight:400;font-size:15px}
+.rai-page .pnode .pn{font-weight:400;font-size:14px}
+.rai-page .pq-lead{letter-spacing:.01em;font-style:italic}
+/* figures keep Space Mono */
+.rai-page .ledger span:first-child,.rai-page .qrow .qid,.rai-page .chip9{font-family:var(--fig);letter-spacing:-.01em}
+/* pill buttons, with the home page's slow ease */
+.rai-page .seg{border-radius:999px;border-width:1px}
+.rai-page .seg button{border-radius:999px;font-weight:500;font-size:13px;letter-spacing:.01em;transition:background-color .7s var(--ease),color .7s var(--ease)}
+.rai-page .sendbtn{border-radius:999px;font-weight:500;padding:12px 22px;transition:transform .7s var(--ease),filter .7s var(--ease)}
+.rai-page .sendbtn:hover{transform:translateY(-2px)}
+.rai-page .gbtn,.rai-page .fcard button{transition:transform .7s var(--ease)}
+.rai-page .gbtn:hover{transform:translateY(-2px)}
+.rai-page .fcard button{font-weight:600;letter-spacing:.02em}
+/* chips: outline pills */
+.rai-page .hooktask{border-radius:12px;border-width:1px;font-weight:500;letter-spacing:.01em}
+.rai-page .chip,.rai-page .stepchip,.rai-page .rcard,.rai-page .artel{border-radius:999px;border-width:1px;font-weight:500;letter-spacing:.01em}
+.rai-page .tag,.rai-page .badge{border-radius:999px;font-weight:600;letter-spacing:.02em}
+.rai-page .rcard{padding:7px 14px;font-size:12.5px}
+/* cards: hairline, 14px, long soft shadow, a slow lift on hover */
+.rai-page .card,.rai-page .fcard,.rai-page .pipe,.rai-page .posture,.rai-page .detail,.rai-page .mock,.rai-page .inset,.rai-page .readout{border-width:1px;border-radius:14px;box-shadow:var(--shadow)}
+.rai-page .readout{box-shadow:none}
+.rai-page .fcard{transition:transform .7s var(--ease),box-shadow .7s var(--ease)}
+.rai-page .fcard:hover{transform:translateY(-3px);box-shadow:0 30px 52px -26px rgba(27,34,64,.34)}
+.rai-page .node{border-width:1px;transition:transform .7s var(--ease)}
+.rai-page .node--human{border-width:1.2px}
+.rai-page .qrow{border-width:1px;border-radius:12px;transition:border-color .7s var(--ease)}
+/* hairline section rules */
+.rai-page .band{border-bottom-width:1px}
+.rai-page footer{font-family:var(--body);font-style:italic;letter-spacing:.02em;font-size:12px}
+@media(prefers-reduced-motion:reduce){.rai-page .fcard,.rai-page .sendbtn,.rai-page .gbtn{transition:none}.rai-page .fcard:hover,.rai-page .sendbtn:hover,.rai-page .gbtn:hover{transform:none}}
+@media(max-width:640px){.rai-page .prose{font-size:17px}.rai-page .prose.lg{font-size:17.5px}}
+/* review fixes (Oct 2026) */
+.rai-page .pq-full blockquote,.rai-page .pq-inline,.rai-page h2.sec,.rai-page .provline{text-wrap:balance}
+/* §3 input / middle / output strip: a column on narrow phones instead of clipping */
+@media(max-width:520px){
+  .rai-page .flow{flex-direction:column;overflow:visible;gap:6px}
+  .rai-page .flow .node{min-width:0}
+  .rai-page .flow .conn{justify-content:center;transform:rotate(90deg);height:22px}
+}
+/* the checkpoint strip scrolls sideways: fade its right edge as a cue */
+.rai-page .ppipe{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent);padding-right:48px}
+/* footer: AA contrast on navy (was .45 white, about 4.4:1) */
+.rai-page footer{color:rgba(255,255,255,.68)}
+/* less empty navy under the closing quote */
+.rai-page .band--navy{padding-bottom:clamp(36px,4vw,56px)}
+.rai-page .pq-ong{margin-bottom:0;padding-bottom:28px}
+
+/* ══ Night (Oct 2026): the body joins the opening's scene ══════════════════════
+   Night navy grounds, crisp lavender dotted lines, and the scene's three colours:
+   lavender (the diagram), dusky rose, and the robots' antenna amber. Replaces the
+   daylight whiteboard and the earlier hot pink, orange, yellow and teal. */
+.rai-page{
+  --p:#C4B5FD; --p2:#A78BFA; --pk:#D98C9C; --or:#F2B66D; --yl:#F2B66D;
+  --ink:#EEF0FA; --ink2:#B9BFDC; --orText:#F2B66D;
+  --tealBg:rgba(196,181,253,.14); --tealFg:#D5CBFE;
+  --paper:#141A33; --paper2:#171E3D; --white:#1C2450; --navy:#0F1328;
+  --bdr:rgba(196,181,253,.24);
+  --g:linear-gradient(135deg,#A78BFA,#D98C9C,#F2B66D);
+  --g90:linear-gradient(90deg,#A78BFA,#D98C9C,#F2B66D);
+  --dots:radial-gradient(rgba(196,181,253,.11) 1px,transparent 1px);
+  --shadow:0 24px 46px -26px rgba(0,0,0,.65);
+  --amber:#F2B66D;
+  color-scheme:dark;
+}
+.rai-page .band--tint{background-image:radial-gradient(rgba(196,181,253,.13) 1px,transparent 1px)}
+.rai-page .band--white{background:#121831}
+/* sections end on a crisp dotted line, as in the diagram */
+.rai-page .band{border-bottom:0;background-repeat:repeat}
+.rai-page .band::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background-image:linear-gradient(90deg,rgba(196,181,253,.38) 0 2px,transparent 2px 8px);background-size:8px 1px;pointer-events:none}
+.rai-page .band--navy::after{display:none}
+.rai-page .ghost{-webkit-text-stroke:1.5px rgba(196,181,253,.09)}
+/* buttons and selected states: lavender with navy text */
+.rai-page .seg button[aria-checked="true"],.rai-page .sendbtn{background:var(--p);color:#141A33}
+.rai-page .sendbtn:disabled{background:rgba(196,181,253,.22);color:var(--ink)}
+.rai-page input[type=range]{background:rgba(196,181,253,.24)}
+.rai-page input[type=range]::-webkit-slider-thumb{background:#141A33;box-shadow:0 0 0 1px rgba(196,181,253,.3)}
+.rai-page input[type=range]::-moz-range-thumb{background:#141A33}
+.rai-page .dial.hot input[type=range]::-webkit-slider-thumb{box-shadow:0 0 0 4px rgba(242,182,109,.18)}
+.rai-page .skel,.rai-page .qrow .qbars i{background:rgba(196,181,253,.16)}
+.rai-page .tile{background:rgba(196,181,253,.07)}
+.rai-page .tag.flag,.rai-page .badge.personal{background:rgba(242,182,109,.15);color:var(--amber)}
+.rai-page .tag.coached,.rai-page .badge.work,.rai-page .stepchip.out{background:rgba(196,181,253,.15);color:var(--p)}
+.rai-page .hay.flagging .tile.needle,.rai-page .qrow.flagged{background:rgba(242,182,109,.14);color:var(--amber)}
+.rai-page .qrow.flagged .qstat{color:var(--amber)}
+.rai-page .wl-bot,.rai-page .ownnode{background:#1C2450}
+.rai-page .bl1{background:radial-gradient(circle,rgba(217,140,156,.20),transparent 65%)}
+.rai-page .bl2{background:radial-gradient(circle,rgba(124,58,237,.26),transparent 65%)}
+.rai-page .seg-grind{background:repeating-linear-gradient(45deg,#232B55,#232B55 6px,#1C2349 6px,#1C2349 12px);color:var(--ink2)}
+.rai-page .seg-dir{color:#141A33}
+.rai-page .pnode.cp{border-color:#D98C9C;background:rgba(217,140,156,.08)}
+.rai-page .pnode.cp .pk{color:#E7B3BE}
+.rai-page .pdetail .chip9{color:#141A33}
+.rai-page .inset{background:#1A2147;border-color:var(--bdr)}
+.rai-page .mock .head i{background:rgba(196,181,253,.3)}
+.rai-page .fcard:hover{box-shadow:0 30px 52px -26px rgba(0,0,0,.75)}
+.rai-skip{background:#C4B5FD;color:#141A33}
+/* content is visible without scripting: only hide-for-reveal when scripting runs */
+html:not(.wf-js) .rai-page .su{opacity:1;transform:none}
+
+/* ── robots at work on the page's own figures (sparing: four, no pose twice) ── */
+.rai-page .rbot-host{position:relative}
+.rai-page .rbot{position:absolute;z-index:2;display:block;height:auto;pointer-events:none;max-width:none}
+.rai-page .rbot-glow{position:absolute;z-index:0;border-radius:50%;pointer-events:none;background:radial-gradient(closest-side,rgba(242,182,109,.14),rgba(242,182,109,.04) 55%,rgba(242,182,109,0))}
+@media(max-width:719px){.rai-page .rbot--wide{display:none}}
+/* §3 the pair on the verified middle (the strip leaves room above it) */
+.rai-page .flow.rbot-room-top{padding-top:86px;overflow:visible}
+.rai-page .rbot-confer{right:8px;bottom:calc(100% - 1px);width:calc(483px * .17)}
+@media(min-width:520px) and (max-width:760px){.rai-page .flow.rbot-room-top{overflow-x:auto}.rai-page .flow.rbot-room-top .rbot-confer{display:none}.rai-page .flow.rbot-room-top{padding-top:0}}
+@media(max-width:519px){.rai-page .flow.rbot-room-top{padding-top:70px}.rai-page .flow.rbot-room-top .node--agent{position:relative}}
+/* §4 posting into the review queue's left edge (room only on wide screens) */
+.rai-page .rbot-post{left:calc(-432px * .19);top:44px;width:calc(439px * .19)}
+@media(max-width:1179px){.rai-page .rbot--xl{display:none}}
+/* §6 walking the agent team's dotted line */
+.rai-page .rbot-teamline{display:flex;align-items:flex-end;gap:14px;padding-top:58px;border-bottom:0}
+.rai-page .rbot-teamline::after{content:"";flex:1;height:1px;margin-bottom:5px;background-image:linear-gradient(90deg,rgba(196,181,253,.45) 0 2px,transparent 2px 8px);background-size:8px 1px}
+.rai-page .rbot-walk{left:180px;bottom:4px;width:calc(325px * .19)}
+@media(max-width:719px){.rai-page .rbot-teamline{padding-top:0}}
+/* QA round (Oct 2026) */
+.rai-page :focus-visible{outline-color:var(--p)}
+.rai-page .provline .old{opacity:.75}
+@media(max-width:519px){.rai-page .flow.rbot-room-top{padding-top:0}.rai-page .flow.rbot-room-top .rbot-confer,.rai-page .flow.rbot-room-top .rbot-glow{display:none}}
+.rai-page .pnode{background:rgba(196,181,253,.08);border-color:rgba(196,181,253,.24)}
+.rai-page .pnode.stage{border-left-color:#C4B5FD}
+.rai-page .rcard{background:rgba(196,181,253,.10);border-color:rgba(196,181,253,.26)}
+@media(prefers-reduced-motion:reduce){.rai-page .band--navy .bloom{animation:none!important;transition:none!important}}
+
+/* ══ §1 rebuilt: the task builds over time ══ */
+.rai-page .wf-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.rai-page .hk-grid{display:grid;grid-template-columns:minmax(150px,.7fr) 1.5fr 1fr;gap:26px;align-items:start}
+.rai-page .hk-col{min-width:0}
+.rai-page .hk-tiles{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.rai-page .hk-tile{display:flex;align-items:center;gap:9px;padding:10px 12px;border-radius:10px;border:1px solid var(--bdr);background:rgba(196,181,253,.06);font-size:14px;color:var(--ink);transition:opacity .9s ease,background-color .9s ease,border-color .9s ease}
+.rai-page .hk-tdot{width:7px;height:7px;border-radius:50%;background:var(--amber);flex:none;box-shadow:0 0 8px rgba(242,182,109,.6)}
+.rai-page .hk-tile.hk-gone{opacity:.72;border-style:dashed;background:transparent;text-decoration:line-through;text-decoration-color:rgba(185,191,220,.6);color:var(--ink2)}
+.rai-page .hk-tile.hk-gone .hk-tdot{background:transparent;box-shadow:inset 0 0 0 1px var(--ink2)}
+.rai-page .hk-tile.hk-used{border-color:rgba(242,182,109,.45)}
+.rai-page .hk-work .worklog{height:250px;max-height:none}
+.rai-page .hk-hide{visibility:hidden}
+.rai-page .hk-team-row{position:relative;display:grid;gap:10px;margin-top:16px}
+.rai-page .hk-agent{opacity:.55;transition:opacity .6s ease,box-shadow .6s ease,border-color .6s ease}
+.rai-page .hk-agent.hk-busy{opacity:1;box-shadow:0 0 0 1px rgba(242,182,109,.7),0 0 20px rgba(242,182,109,.25)}
+.rai-page .hk-agent.hk-done{opacity:1}
+.rai-page .hk-agent.hk-done .klabel::after{content:" ✓";color:var(--amber)}
+.rai-page .hk-walker{position:absolute;right:-8px;top:calc(var(--row) * 64px + 2px);width:44px;opacity:0;pointer-events:none;transition:opacity .3s ease}
+.rai-page .hk-walker.hk-walking{opacity:1;animation:hk-carry 1s cubic-bezier(.45,0,.2,1) both}
+@keyframes hk-carry{from{translate:-40px 0}to{translate:30px 0}}
+.rai-page .hk-doc{border:1px solid var(--bdr);border-radius:14px;padding:16px;background:#161D3F;transition:box-shadow 1.2s ease,border-color 1.2s ease}
+.rai-page .hk-doc.hk-polished{border-color:rgba(242,182,109,.6);box-shadow:0 0 0 1px rgba(242,182,109,.35),0 0 30px rgba(242,182,109,.16)}
+.rai-page .hk-dochead{display:flex;flex-direction:column;gap:3px;margin-bottom:12px}
+.rai-page .hk-dochead .klabel{font-size:10px;color:var(--p)}
+.rai-page .hk-sec{position:relative;min-height:58px;border-radius:8px;border:1px dashed rgba(196,181,253,.24);padding:10px 10px 6px;margin-bottom:8px;display:grid;align-content:start;gap:6px}
+.rai-page .hk-sec i{display:block;height:6px;border-radius:9px;background:rgba(196,181,253,.10);transition:background-color .8s ease}
+.rai-page .hk-sec.hk-patchy i{background:repeating-linear-gradient(90deg,rgba(196,181,253,.38) 0 18px,transparent 18px 30px)}
+.rai-page .hk-sec.hk-patchy i:nth-child(2){width:38%!important}
+.rai-page .hk-sec.hk-solid{border-style:solid;border-color:rgba(196,181,253,.38);animation:hk-in .7s ease both}
+.rai-page .hk-sec.hk-solid i{background:rgba(214,206,250,.55)}
+@keyframes hk-in{from{opacity:.2;translate:0 6px}to{opacity:1;translate:0 0}}
+.rai-page .hk-by{position:absolute;right:8px;bottom:5px;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--p)}
+.rai-page .hk-flag{position:absolute;right:8px;top:6px;color:var(--amber);font-size:13px}
+.rai-page .hk-gate{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:46px;padding:6px 10px;border-radius:10px;border:1.2px dashed rgba(196,181,253,.35);transition:border-color .6s ease,box-shadow .6s ease}
+.rai-page .hk-gate .klabel{font-size:10px;color:var(--p)}
+.rai-page .hk-gate.hk-on{border-color:var(--amber);box-shadow:0 0 18px rgba(242,182,109,.2)}
+.rai-page .hk-approve{padding:7px 14px!important;font-size:13px}
+.rai-page .hk-tally{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:12px;border-top:1px dashed var(--bdr);padding-top:14px}
+.rai-page .hk-tally>div{display:flex;flex-direction:column;gap:3px}
+.rai-page .hk-num{font-family:var(--fig);font-size:14px;color:var(--ink)}
+.rai-page .hk-role{font-size:13px;color:var(--ink2)}
+.rai-page .hk-role b{color:var(--amber)}
+.rai-page .hk-note{grid-column:1/-1;margin:0}
+@media(max-width:899px){.rai-page .hk-grid{grid-template-columns:1fr;gap:18px}.rai-page .hk-tiles{grid-template-columns:1fr 1fr}.rai-page .hk-work .worklog{height:220px}}
+@media(prefers-reduced-motion:reduce){.rai-page .hk-sec.hk-solid,.rai-page .hk-walker.hk-walking{animation:none}.rai-page .hk-tile,.rai-page .hk-agent,.rai-page .hk-doc,.rai-page .hk-gate{transition:none}}
+.rai-page .hk-sec.hk-solid{padding-right:78px}
+
+
+.rai-page .hk-line{margin:0;font-size:13.5px;line-height:1.45;color:var(--ink);min-height:2.9em}
+.rai-page .hk-sec.hk-patchy .hk-line{color:var(--ink2)}
+.rai-page .hk-blank{display:inline-block;width:3.2em;height:.62em;vertical-align:-.04em;border-bottom:1.5px dashed rgba(242,182,109,.7)}
+.rai-page .hk-ph{display:block;height:6px;width:86%;border-radius:9px;background:rgba(196,181,253,.10);margin:5px 0 8px}
+.rai-page .hk-ph2{width:62%}
+.rai-page .hk-team-row:focus-visible,.rai-page .tag[tabindex]:focus-visible{outline:2px solid var(--p);outline-offset:3px}
+.rai-page .hk-team-row:focus{outline:none}
+.rai-page .hk-team-row:focus-visible{outline:2px solid var(--p)}
+.rai-skip:focus-visible{outline:2px solid #C4B5FD;outline-offset:2px}
+
+/* ══ the opening → details strip → §1 (Oct 2026) ══ */
+.rai-facts-band{position:relative;background:#171E3D;border-top:1px solid rgba(196,181,253,.28)}
+.rai-facts-band::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background-image:linear-gradient(90deg,rgba(196,181,253,.38) 0 2px,transparent 2px 8px);background-size:8px 1px}
+.rai-facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 40px;max-width:1080px;margin:0 auto;padding:30px 32px 34px}
+.rai-fact{margin:0;padding-top:12px;border-top:1px solid rgba(196,181,253,.22)}
+.rai-fact dt{font-family:'Fraunces',Georgia,serif;font-variant-caps:all-small-caps;font-size:16px;font-weight:600;letter-spacing:.1em;color:#C4B5FD;margin:0 0 4px}
+.rai-fact dd{margin:0;font-family:'Fraunces',Georgia,serif;font-size:17px;line-height:1.35;color:#EEF0FA}
+@media(max-width:640px){.rai-facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 22px;padding:24px 20px 28px}}
+.rai-page #s1{padding-top:clamp(52px,6vw,84px)}
+
+/* ══ Oct 2026: smooth §1 walker, in-place reveals, the closing statement ══ */
+/* §1 walker: placed only by the animation's transforms */
+.rai-page .hk-walker{right:-8px;top:0;opacity:0;animation:none}
+/* §5 the rule and its reveal share one reserved box and cross-fade */
+.rai-page .fcard{display:flex;flex-direction:column}
+.rai-page .fcard .fstack{display:grid;flex:1}
+.rai-page .fcard .fstack>.rule,.rai-page .fcard .fstack>.reveal{grid-area:1/1;transition:opacity .45s ease,visibility .45s}
+.rai-page .fcard .rule{font-size:16px;line-height:1.5;color:var(--ink)}
+.rai-page .fcard .fstack>.reveal{display:block;margin:0;padding:0;border:0;opacity:0;visibility:hidden}
+.rai-page .fcard.open .fstack>.reveal{opacity:1;visibility:visible}
+.rai-page .fcard.open .fstack>.rule{opacity:0;visibility:hidden}
+.rai-page .fcard .fstack>.reveal p{margin:0 0 .6em}
+.rai-page .fcard button{align-self:flex-start}
+@media(prefers-reduced-motion:reduce){.rai-page .fcard .fstack>*{transition:none}}
+/* §6 the closing statement: no card, one kicker style, one hero line */
+.rai-page .closing{max-width:860px;margin:0 0 clamp(64px,8vw,104px)}
+.rai-page .closing .eyebrow-d{color:#C4B5FD}
+.rai-page .closing .eyebrow-d::before{background:#C4B5FD}
+.rai-page .closing-body{max-width:640px;font-size:18px;line-height:1.6;color:var(--ink2);margin:0 0 18px}
+.rai-page .closing-prov{margin:0 0 clamp(48px,6vw,72px);display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px}
+.rai-page .closing-prov .old{font-size:16px;color:var(--ink2);text-decoration:line-through;text-decoration-color:rgba(185,191,220,.6);opacity:.85}
+.rai-page .closing-prov .new{font-weight:300;font-style:italic;font-size:clamp(26px,3vw,34px);letter-spacing:-.01em;color:#C4B5FD}
+.rai-page .closing-k2{padding-top:clamp(40px,5vw,56px);border-top:0;background-image:linear-gradient(90deg,rgba(196,181,253,.38) 0 2px,transparent 2px 8px);background-size:8px 1px;background-repeat:repeat-x;background-position:0 0}
+.rai-page .closing-bars{max-width:640px;margin:22px 0 clamp(40px,5vw,56px)}
+.rai-page .closing-bars .barrow{gap:16px;margin-bottom:12px}
+.rai-page .closing-bars .lab{font-family:var(--body);font-variant-caps:all-small-caps;font-size:15px;font-weight:600;letter-spacing:.1em;text-transform:none;color:#C4B5FD;width:60px}
+.rai-page .closing-bars .bartrack{height:24px;border-radius:999px;border:0;background:rgba(196,181,253,.08)}
+.rai-page .closing-bars .seg-grind,.rai-page .closing-bars .seg-dir{font-family:var(--body);font-size:12.5px;font-weight:500;letter-spacing:.02em}
+.rai-page .closing-bars .seg-grind{background:repeating-linear-gradient(45deg,rgba(196,181,253,.14) 0 6px,rgba(196,181,253,.05) 6px 12px);color:var(--ink2)}
+.rai-page .closing-hero{margin:0;max-width:20ch;font-family:var(--disp);font-weight:300;font-size:clamp(34px,4.6vw,58px);line-height:1.08;letter-spacing:-.022em;color:#fff;text-wrap:balance}
+/* §5: the closed card's statement carries more weight, the reveal is a little tighter, so the reserved box reads as intended */
+.rai-page .fcard .rule{font-size:19px;font-weight:300;line-height:1.42}
+.rai-page .fcard .fstack>.reveal{font-size:14.5px;line-height:1.5}
+.rai-page .fcard .fstack>.reveal .pq-inline{font-size:16px!important;margin:10px 0 0;padding:4px 0 4px 14px}
+/* QA round: never-automate statement and reveal at one reading size */
+.rai-page .fcard .rule{font-size:16.5px;font-weight:350;line-height:1.5}
+.rai-page .fcard .fstack>.reveal{font-size:16px;line-height:1.5}
+.rai-page .fcard .fstack>.reveal .pq-inline{font-size:17px!important}
+/* QA round: the closing has one display line ("Time to direct…"); the rest is body */
+.rai-page .closing-prov{display:block;margin:0 0 clamp(40px,5vw,56px);font-size:18px;line-height:1.6}
+.rai-page .closing-prov .old{font-size:inherit;opacity:1;color:var(--ink2)}
+.rai-page .closing-prov .new{font-size:inherit;font-weight:400;font-style:italic;letter-spacing:0;color:#C4B5FD;margin-left:.35em}
+.rai-page .closing-lead{margin:0 0 8px;font-size:18px;font-weight:600;color:var(--ink)}
+.rai-page .closing-bars{margin:18px 0 clamp(48px,6vw,72px)}
+
+/* ══ the ending, restructured (Oct 2026): §5 carries the provisional thought,
+   §6 is the single conclusion, §7 a framed coda at a smaller scale ══ */
+.rai-page #s6 .closing{margin-bottom:0}
+.rai-page #s6{border-bottom:0;padding-bottom:clamp(72px,9vw,120px)}
+.rai-page .coda{background:#0C1023;padding:clamp(48px,6vw,80px) 0 clamp(56px,7vw,96px)}
+.rai-page .coda::after{display:none}
+.rai-page .coda-panel{border:1px solid rgba(196,181,253,.24);border-radius:18px;background:#121834;padding:clamp(24px,4vw,44px)}
+.rai-page .coda .eyebrow-d{color:#C4B5FD}.rai-page .coda .eyebrow-d::before{background:#C4B5FD}
+.rai-page .coda-h{color:#fff;font-size:clamp(28px,3.4vw,40px)!important}
+.rai-page .coda .pq-full{margin:36px 0 0;padding:28px 0 4px;text-align:left;border-top:1px dashed rgba(196,181,253,.28)}
+.rai-page .coda .pq-full blockquote{margin:12px 0 0;max-width:none;font-size:clamp(22px,2.6vw,30px);color:#fff}
+.rai-page .coda .pq-lead{color:rgba(255,255,255,.82)}
+/* QA: the reserved box fits the longest reveal at a tighter size, and the closed statement sits centred in it */
+.rai-page .fcard .rule{font-size:16px;line-height:1.45;align-self:center}
+.rai-page .fcard .fstack>.reveal{font-size:15px;line-height:1.42;align-self:start}
+.rai-page .fcard .fstack>.reveal p{margin:0 0 .45em}
+.rai-page .fcard .fstack>.reveal .pq-inline{font-size:16px!important;margin:6px 0 0;line-height:1.3}
+.rai-page .fcard .fstack>.reveal{font-size:14.5px;line-height:1.38}
+.rai-page .fcard .fstack>.reveal .pq-inline{font-size:15px!important;margin:4px 0 0;padding:2px 0 2px 12px}
+.rai-page .fcard{padding:20px 22px 18px}
+.rai-page .fcard button{margin-top:10px}
+/* this page only: the global body overflow-x:hidden makes the body a scroll container,
+   which stops the opening from sticking while its story scrubs; clip keeps the same
+   no-sideways-scroll result without creating a scroll container */
+body:has(.rai-page){overflow-x:clip;overflow-y:visible}
+
+/* the two modes share one cell, so switching reserves the taller panel's height and nothing outside moves */
+.rai-page .hk-work{display:grid}
+.rai-page .hk-work>div{grid-area:1/1;min-width:0}
+.rai-page .hk-work>.hk-off{visibility:hidden;pointer-events:none}

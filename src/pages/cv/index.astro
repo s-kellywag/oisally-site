@@ -1,0 +1,79 @@
+---
+// /cv: the website CV. On oisally.com this page embeds the CV PDFs and offers them for
+// download. The PDFs carry contact details that do not belong in a code repository, so
+// this copy links to the live page instead of shipping them.
+import BaseLayout from "@layouts/BaseLayout.astro";
+import { BOOKING_URL } from "../../lib/site-config";
+
+const pageTitle = "CV · Sally Kellaway";
+const pageDescription = "Sally Kellaway's CV: AI product and program leadership at Apple and Microsoft.";
+const LIVE_CV = "https://www.oisally.com/cv";
+---
+
+<BaseLayout title={pageTitle} description={pageDescription}>
+  <main class="v2-root v2-cv">
+    <header class="v2-cv__intro">
+      <p class="v2-cv__eyebrow"><a href="/">Sally Kellaway</a> · Curriculum Vitae</p>
+      <h1 class="v2-cv__title">The long version.</h1>
+      <div class="v2-cv__actions">
+        <a class="v2-cv__btn v2-cv__btn--primary" href={LIVE_CV}>Read the CV on oisally.com</a>
+        <a class="v2-cv__btn" href={BOOKING_URL} target="_blank" rel="noopener noreferrer">Book a call</a>
+      </div>
+    </header>
+    <p class="v2-cv__fallback">The English and Portuguese PDFs are on <a href={LIVE_CV}>oisally.com/cv</a>.</p>
+  </main>
+</BaseLayout>
+
+<style>
+  /* Scoped to .v2-root — uniquely-named, cannot collide with global.css. */
+  .v2-cv {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: clamp(56px, 9vw, 120px) clamp(20px, 5vw, 48px) 120px;
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+    color: var(--ink, #3b1580);
+  }
+  .v2-cv__eyebrow {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--ink2, rgba(59, 21, 128, 0.55));
+    margin: 0 0 12px;
+  }
+  .v2-cv__title {
+    font-family: "Space Grotesk", system-ui, sans-serif;
+    font-size: clamp(2.4rem, 6vw, 4rem);
+    font-weight: 700;
+    line-height: 1.02;
+    margin: 0 0 16px;
+    background: var(--g, linear-gradient(135deg, #7c3aed, #ec4899, #f97316, #fbbf24));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .v2-cv__eyebrow a { color: inherit; text-decoration: none; }
+  .v2-cv__actions { display: flex; gap: 12px; flex-wrap: wrap; margin: 0 0 32px; }
+  .v2-cv__btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 999px;
+    border: 1.5px solid #7c3aed;
+    color: #7c3aed;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .v2-cv__btn--primary { background: #7c3aed; color: #fff; }
+  .v2-cv__pdf {
+    display: block;
+    width: 100%;
+    height: 80vh;
+    min-height: 600px;
+    border: 1px solid rgba(124, 58, 237, 0.14);
+    border-radius: 12px;
+  }
+  .v2-cv__fallback { padding: 24px; }
+  @media (max-width: 640px) {
+    .v2-cv__pdf { display: none; }
+  }
+</style>

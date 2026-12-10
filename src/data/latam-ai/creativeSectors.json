@@ -1,0 +1,127 @@
+[
+  {
+    "id": "music",
+    "name": "Music / Música",
+    "description": "Brazil is the world's 9th-largest recorded music market (R$3.4B / USD $567M, 2024), with 99.2% streaming-driven revenue and Spotify's #2 global traffic position. The market spans an extraordinary range of regional genres — sertanejo, funk carioca, forró, pagode, MPB, axé, gospel, baile funk — alongside global pop. ECAD is the sole national performing rights organisation covering 345,000+ rights-holders, more centralised than the U.S. ASCAP/BMI system. The 'Toda criação tem dono' campaign (backed by Caetano Veloso and Marisa Monte) and Brazil-founded Music.AI/Moises (70M global users) make this the most politically and commercially advanced sector for AI in Brazil.",
+    "economicSignificance": "R$3.4B recorded music market (2024, +21.7% YoY — fastest growth in global top 10). ECAD collected R$1.83B and distributed R$1.483B to 345,000+ rights-holders in 2024. Spotify paid Brazilian artists a record R$1.6B in royalties in 2024.",
+    "aiExposure": "high",
+    "creatorProfessionalization": "mixed",
+    "sourceIds": [
+      "pro-musica-h1-2024",
+      "ecad-2024-results",
+      "spotify-brazil-royalties-2024",
+      "toda-criacao-campaign-billboard",
+      "music-ai-series-a-2025"
+    ]
+  },
+  {
+    "id": "audiovisual",
+    "name": "Audiovisual / Audiovisual",
+    "description": "Brazil's audiovisual sector generated R$70.2B in GDP and 608,970 jobs in 2024, structured around free-to-air broadcast television (47% of sector GDP, led by Globo) rather than streaming-first as U.S. mental models suggest. Netflix is Brazil's second-largest SVOD market globally (20.6M subscribers), investing ~USD $165–170M annually in Brazilian originals. The 'Senna' miniseries (USD $170M, 3,374 employees) demonstrates Brazilian production capacity for global-scale work. The 'Dublagem Viva' voice actor campaign (nearly 100,000 signatures) is one of the world's first organised AI dubbing regulation movements.",
+    "economicSignificance": "R$70.2B GDP contribution; 608,970 jobs; wages 84% above national average (Oxford Economics, 2024). Free-to-air TV = 47% of sector GDP. 11,100+ independent production companies registered with ANCINE.",
+    "aiExposure": "high",
+    "creatorProfessionalization": "mixed",
+    "sourceIds": [
+      "oxford-economics-mpa-brazil-2024",
+      "dublagem-viva-ids-2024",
+      "netflix-senna-variety-2024",
+      "cannes-brazil-country-honor-2025"
+    ]
+  },
+  {
+    "id": "advertising",
+    "name": "Advertising & Marketing / Publicidade e Marketing",
+    "description": "Brazil is Latin America's largest advertising market (R$64.7B total, 2024). São Paulo is one of the world's top advertising production hubs, with internationally competitive agencies (AlmapBBDO, Gut). The sector is already AI-mature: 91% of agency leaders use AI tools and six Brazilian agencies reached Google's highest AI maturity level in 2025. CONAR's Elis Regina deepfake case (2023) established consent-from-heirs as the operative standard for AI likeness in advertising — a precedent with no direct U.S. equivalent. Retail media is shifting advertising power towards domestic platforms (Mercado Livre, Magalu).",
+    "economicSignificance": "R$64.7B total ad market (2024, +12.5% YoY). Digital advertising: R$37.9B. Retail media: R$3.5B (+41%). 348,000 formally employed advertising professionals (FIRJAN 2023, the single largest creative sector segment).",
+    "aiExposure": "high",
+    "creatorProfessionalization": "formal",
+    "sourceIds": [
+      "cenp-kantar-2024",
+      "iab-kantar-digital-2024",
+      "google-ai-maturity-propmark",
+      "conar-elis-regina-case",
+      "firjan-mapeamento-2025"
+    ]
+  },
+  {
+    "id": "games",
+    "name": "Games / Jogos",
+    "description": "Brazil is Latin America's #1 and the world's 9th-largest gaming market (103–115M players, $2.8–3.8B consumer revenue). The development industry grew from 375 studios in 2018 to 1,042 in 2023 (+177%), with 93% working on original IP. Wildlife Studios (São Paulo, $3B unicorn, 4.5B+ downloads) is the benchmark. Brazilian Portuguese is the 4th most-requested game localisation language globally — making AI localisation tools here a global product, not a regional niche. The developer community is organised through Abragames, IGDA Brasil chapters, and BIG Festival (now Gamescom Latam).",
+    "economicSignificance": "Consumer market: $2.8–3.8B (2024). 1,042 registered studios; 13,225 developer professionals; USD $251.6M in developer revenues (Abragames 2023). Mobile = 53% of consumer revenue.",
+    "aiExposure": "high",
+    "creatorProfessionalization": "mixed",
+    "sourceIds": [
+      "abragames-national-survey-2023",
+      "tenjin-brazil-2025",
+      "multilingual-brazilian-gamers-2023",
+      "google-cloud-ai-games-2025"
+    ]
+  },
+  {
+    "id": "design",
+    "name": "Design / Design",
+    "description": "São Paulo is Latin America's design hub, home to Brazil's major advertising, UX, product, and graphic design firms. Design/creative services account for 44.9% of all creative-sector MEI registrations — the largest single MEI category — indicating a very large freelance cohort alongside the 105,000 formally employed designers. AUTVIS (visual arts authors' society) is part of the 26-org coalition that signed the April 2024 open letter demanding AI training data protection. Major Brazilian tech companies (Nubank, iFood, Mercado Livre) maintain large in-house design teams, creating an enterprise market alongside the freelance segment.",
+    "economicSignificance": "105,000 formally employed designers (FIRJAN 2023). Design/creative services = 44.9% of all creative-sector MEI registrations (IBGE 2022) — the largest single MEI category.",
+    "aiExposure": "high",
+    "creatorProfessionalization": "mixed",
+    "sourceIds": [
+      "firjan-mapeamento-2025",
+      "ibge-mei-cultural-2022",
+      "cisac-brazil-coalition-2024"
+    ]
+  },
+  {
+    "id": "fashion",
+    "name": "Fashion / Moda",
+    "description": "Brazil's fashion industry ($35B market, 2M+ employed, 30,000+ companies) centres on São Paulo, which accounts for 60% of production and hosts SPFW — the world's 5th-largest fashion week. The 2024 SPFW notably elevated artisanal and indigenous makers as producers rather than mere inspiration, signaling tension between informal creative labour and the formal fashion industry. Social commerce apparel represents 30.77% of Brazil's social commerce market, with fashion influencers driving live shopping. No Brazilian AI fashion startup has achieved significant visibility — the sector is adopting global tools rather than building local ones.",
+    "economicSignificance": "$35B market; 2M+ employed; 30,000+ companies. SPFW ranks 5th globally by fashion week standing. Social commerce apparel = 30.77% of Brazil's USD $15.6B social commerce market.",
+    "aiExposure": "medium",
+    "creatorProfessionalization": "mixed",
+    "sourceIds": [
+      "bof-spfw-2024",
+      "worldmetrics-fashion-2026",
+      "statista-apparel-brazil"
+    ]
+  },
+  {
+    "id": "publishing",
+    "name": "Publishing / Editorial",
+    "description": "Brazil's publishing market (R$4.2B publisher sales, 2024) faces structural pressure: readership declined from 52% (2019) to 47% (2024) — a net loss of 6.7M readers — while ebooks grew 21.6%. Folha de S.Paulo filed Brazil's first generative AI copyright lawsuit against OpenAI in August 2024, and CADE opened an antitrust probe of Google AI Overviews in April 2026. The sector's legal activity against AI predates equivalent actions in several other markets. Audiobook awareness is rising (19% to 24% of population) but remains well below U.S. levels, indicating growth potential.",
+    "economicSignificance": "R$4.2B publisher sales (2024). Ebooks +21.6% YoY. Readership: 47% of population (2024). Audiobook awareness: 24% of population.",
+    "aiExposure": "high",
+    "creatorProfessionalization": "formal",
+    "sourceIds": [
+      "publishing-perspectives-brazil-2025",
+      "retratos-leitura-2024",
+      "folha-openai-daniel-law",
+      "cade-google-probe-2026"
+    ]
+  },
+  {
+    "id": "education",
+    "name": "Education / Educação",
+    "description": "Brazil's online education and digital learning market is primarily served through creator-led platforms rather than traditional institutions. Hotmart ($10B GMV, 26M users) and Kiwify ($39.5M revenue, YC-backed) are the dominant infrastructure for course creators, ebook authors, and membership-based educators. The FGV/Hotmart study found 389,000 creator economy jobs in Brazil (30% YoY growth), the majority in education-adjacent digital products. Brazil's large, mobile-first population and strong demand for professional upskilling make online education one of the fastest-growing creator economy segments.",
+    "economicSignificance": "Hotmart creator GMV: USD $10B (March 2024); 26M users; 185+ countries served. Kiwify annual revenue: USD $39.5M (2023). Creator economy jobs (majority education-adjacent): 389,000 (+30% YoY, FGV 2024).",
+    "aiExposure": "high",
+    "creatorProfessionalization": "informal",
+    "sourceIds": [
+      "fgv-hotmart-creator-study-2024",
+      "hotmart-10b-press-release",
+      "kiwify-getlatka"
+    ]
+  },
+  {
+    "id": "social-commerce",
+    "name": "Social Commerce / Criadores Digitais",
+    "description": "Brazil is the world's 2nd-largest influencer market by sponsored post volume (14.5% of global, 2024) with a three-platform ecosystem unlike most Western markets: Instagram (100% brand adoption), TikTok (91.7–105M MAU), and Kwai (60M MAU — overlooked by Western tools, skews towards lower-income and interior-Brazil users). Social commerce reached USD $15.6B in 2025 (29% CAGR). 55% of monetising creators already use AI tools. Creator precarity is high: only ~9% earn a primary living from content, 68% work alone, and 52% have worked without a contract in the past year.",
+    "economicSignificance": "Social commerce market: USD $15.6B (2025, CAGR 28.99%). Sponsored post volume: 12M posts/year (14.5% of global). Creator economy jobs: 389,000 (+30% YoY). Influencer ad spend: +160% growth 2019–2024.",
+    "aiExposure": "high",
+    "creatorProfessionalization": "informal",
+    "sourceIds": [
+      "censo-criadores-2025",
+      "fgv-hotmart-creator-study-2024",
+      "caixin-kwai-brazil-2025",
+      "conar-influencer-guidelines-2021"
+    ]
+  }
+]

@@ -1,0 +1,2310 @@
+[
+  {
+    "id": "anatel-2024-smartphone",
+    "title": "Pesquisa de Cobertura e Uso de Serviços de Telecomunicações no Brasil",
+    "publisher": "ANATEL",
+    "datePublished": "2024",
+    "dateAccessed": "2026-01-15",
+    "url": "https://www.anatel.gov.br/dados/acessos-smp",
+    "sourceType": "government",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "Government self-reported data; may lag 6–12 months behind market reality. Counts active SIM cards, not unique users.",
+    "reuseNotes": "Public domain. No reproduction restrictions."
+  },
+  {
+    "id": "datareportal-brazil-2025",
+    "title": "Digital 2025: Brazil",
+    "publisher": "DataReportal / We Are Social / Meltwater",
+    "datePublished": "2025-01",
+    "dateAccessed": "2026-01-10",
+    "url": "https://datareportal.com/reports/digital-2025-brazil",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "Aggregates third-party data from platforms and surveys; methodology varies by metric. Social media figures are self-reported by platforms and may include inactive accounts.",
+    "reuseNotes": "Free to cite with attribution to DataReportal."
+  },
+  {
+    "id": "bcb-pix-report-2024",
+    "title": "Relatório de Estabilidade Financeira — Pix: Panorama e Perspectivas 2024",
+    "publisher": "Banco Central do Brasil",
+    "datePublished": "2024",
+    "dateAccessed": "2026-02-05",
+    "url": "https://www.bcb.gov.br/meubc/pix",
+    "sourceType": "government",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "Covers aggregate payment volume and adoption rates; does not segment by use case (creator economy vs. retail vs. B2B). Creator-specific Pix usage must be inferred.",
+    "reuseNotes": "Public domain. Government of Brazil."
+  },
+  {
+    "id": "ecad-relatorio-2023",
+    "title": "Relatório Anual ECAD 2023",
+    "publisher": "ECAD (Escritório Central de Arrecadação e Distribuição)",
+    "datePublished": "2023",
+    "dateAccessed": "2026-01-25",
+    "url": "https://www.ecad.org.br/pt/quem-somos/relatorio-anual/Paginas/default.aspx",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "ECAD is a collecting society with financial interest in how rights are framed; collection volume data is likely accurate but editorial framing is advocacy-oriented. AI-generated music figures not broken out.",
+    "reuseNotes": "Publicly available. No formal reuse restriction stated."
+  },
+  {
+    "id": "lgpd-lei-13709",
+    "title": "Lei Geral de Proteção de Dados Pessoais (LGPD) — Lei nº 13.709/2018",
+    "publisher": "Governo Federal do Brasil",
+    "datePublished": "2018-08-14",
+    "dateAccessed": "2026-01-08",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+    "sourceType": "legal",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "Primary legal text; interpretation and enforcement are still evolving. ANPD enforcement cases are limited in number through 2025. Application to AI training data is not explicitly addressed.",
+    "reuseNotes": "Brazilian law — public domain."
+  },
+  {
+    "id": "marco-civil-lei-12965",
+    "title": "Marco Civil da Internet — Lei nº 12.965/2014",
+    "publisher": "Governo Federal do Brasil",
+    "datePublished": "2014-04-23",
+    "dateAccessed": "2026-01-08",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm",
+    "sourceType": "legal",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "2014 law; predates generative AI. Platform liability sections under active legislative pressure as of 2025–2026. Does not address AI-specific harms.",
+    "reuseNotes": "Brazilian law — public domain."
+  },
+  {
+    "id": "brasil-ia-estrategia-2024",
+    "title": "Estratégia Brasileira de Inteligência Artificial (EBIA) — Revisão 2024",
+    "publisher": "Ministério da Ciência, Tecnologia e Inovações (MCTI)",
+    "datePublished": "2024",
+    "dateAccessed": "2026-02-01",
+    "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/transformacaodigital/inteligencia-artificial",
+    "sourceType": "government",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "Strategy document rather than binding regulation; implementation pace is uncertain and subject to political change. Does not carry force of law. Investment figures are targets, not confirmed commitments.",
+    "reuseNotes": "Public domain."
+  },
+  {
+    "id": "projetolei-ai-2338",
+    "title": "PL 2338/2023 — Projeto de Lei para Regulamentação de IA no Brasil",
+    "publisher": "Senado Federal do Brasil",
+    "datePublished": "2023",
+    "dateAccessed": "2026-03-01",
+    "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/157233",
+    "sourceType": "legal",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "Bill under active legislative revision as of Q1 2026; text and scope may change significantly before passage. This source tracks a moving target — verify current status before citing specific provisions.",
+    "reuseNotes": "Public legislative record."
+  },
+  {
+    "id": "distrito-radar-2025",
+    "title": "Radar de Startups Brasil 2025",
+    "publisher": "Distrito",
+    "datePublished": "2025",
+    "dateAccessed": "2026-02-10",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "Distrito's own startup database; coverage is strong for São Paulo-based and VC-funded startups, weaker for bootstrapped companies and regional players outside the Southeast. Methodology not fully disclosed.",
+    "reuseNotes": "Requires registration for full report; summary data freely citable with attribution."
+  },
+  {
+    "id": "fgv-economia-criativa-2023",
+    "title": "Mapeamento das Indústrias Criativas no Brasil 2023",
+    "publisher": "Fundação Getulio Vargas (FGV)",
+    "datePublished": "2023",
+    "dateAccessed": "2026-01-20",
+    "sourceType": "academic",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "Covers formal sector primarily; informal creative work — which is substantial and characteristic of Brazilian creative economy — is structurally undercounted due to reliance on formal employment records.",
+    "reuseNotes": "Academic publication; cite with attribution to FGV."
+  },
+  {
+    "id": "seae-mercado-musica-2021",
+    "title": "Mercado de Música no Brasil: Uma Análise Econômica",
+    "publisher": "SEAE / Ministério da Economia",
+    "datePublished": "2021",
+    "dateAccessed": "2026-01-22",
+    "url": "https://www.gov.br/seae/pt-br/acesso-a-informacao/publicacoes/nota-tecnica",
+    "sourceType": "government",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "Published in 2021; the streaming market has grown significantly since. Consider directionally useful for structural analysis but not current for volume or revenue figures.",
+    "reuseNotes": "Public domain."
+  },
+  {
+    "id": "whatsapp-business-latam-2024",
+    "title": "WhatsApp Business: How Small Businesses in Brazil Use WhatsApp",
+    "publisher": "Meta / WhatsApp",
+    "datePublished": "2024",
+    "dateAccessed": "2026-01-15",
+    "url": "https://business.whatsapp.com/blog",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil",
+      "Latin America"
+    ],
+    "reliability": "medium",
+    "limitations": "Meta-published; represents WhatsApp's preferred narrative about business adoption. No independent verification of user figures or claim that '80% of Brazilian small businesses use WhatsApp.' Treat as directionally useful.",
+    "reuseNotes": "Publicly available."
+  },
+  {
+    "id": "kantar-ibope-digital-2024",
+    "title": "Kantar IBOPE Media Digital Report Brazil 2024",
+    "publisher": "Kantar IBOPE Media",
+    "datePublished": "2024",
+    "dateAccessed": "2026-01-18",
+    "url": "https://www.kantaribopemedia.com/insights",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "Paid research report; only summary data publicly accessible. Methodology applies panel-based measurement which may undercount mobile-only users and regional audiences outside major cities.",
+    "reuseNotes": "Summary data may be cited with attribution; full report is proprietary."
+  },
+  {
+    "id": "lei-direitos-autorais-9610",
+    "title": "Lei de Direitos Autorais — Lei nº 9.610/1998",
+    "publisher": "Governo Federal do Brasil",
+    "datePublished": "1998-02-19",
+    "dateAccessed": "2026-01-10",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9610.htm",
+    "sourceType": "legal",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "1998 law; predates streaming, algorithmic distribution, and generative AI. Gaps around AI-generated works, AI-assisted works, and training data are legally unsettled. Interpretation varies among Brazilian IP practitioners.",
+    "reuseNotes": "Brazilian law — public domain."
+  },
+  {
+    "id": "spotify-loud-clear-2024",
+    "title": "Loud & Clear 2024: Understanding How Streaming Royalties Work",
+    "publisher": "Spotify",
+    "datePublished": "2024",
+    "dateAccessed": "2026-01-20",
+    "url": "https://loudandclear.byspotify.com",
+    "sourceType": "industry",
+    "geography": [
+      "Global",
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "Published by Spotify; represents their preferred framing of royalty flows and creator earnings. Does not break out Brazil-specific data publicly. Brazil is Spotify's largest LATAM market by MAU.",
+    "reuseNotes": "No reuse restrictions stated. Freely citable."
+  },
+  {
+    "id": "firjan-mapeamento-2025",
+    "title": "Mapeamento da Indústria Criativa no Brasil 2025 (8th edition)",
+    "publisher": "FIRJAN — Federação das Indústrias do Estado do Rio",
+    "datePublished": "2025-06-01",
+    "dateAccessed": "2026-04-28",
+    "url": "https://observatorio.firjan.com.br/inteligencia-competitiva/mapping-creative-industry-brazil-2025",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "Counts only formal CLT employment via RAIS. Excludes MEI registrants, autônomo, and informal workers. The 1.262M figure is a floor, not a ceiling.",
+    "reuseNotes": "Publicly available with attribution."
+  },
+  {
+    "id": "agencia-brasil-firjan-r393b",
+    "title": "Indústria criativa movimentou R$ 393,3 bilhões em 2023 no país",
+    "publisher": "Agência Brasil (EBC — Empresa Brasil de Comunicação)",
+    "datePublished": "2025-06-01",
+    "dateAccessed": "2026-04-28",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2025-06/industria-criativa-movimentou-r-3933-bilhoes-em-2023-no-pais",
+    "sourceType": "government",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "Secondary reporting on FIRJAN primary data. Government news agency — credible but dependent on FIRJAN's methodology."
+  },
+  {
+    "id": "ibge-siic-cultural-2024",
+    "title": "Cultura reúne 5,9 milhões de trabalhadores e gera R$ 387,9 bilhões na economia",
+    "publisher": "Ministério da Cultura / IBGE",
+    "datePublished": "2025-01-01",
+    "dateAccessed": "2026-04-28",
+    "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/cultura-reune-5-9-milhoes-de-trabalhadores-e-gera-r-387-9-bilhoes-na-economia-aponta-ibge",
+    "sourceType": "government",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "IBGE uses a broader definition of cultural sector than FIRJAN. The 5.9M figure includes informal workers and is not directly comparable to FIRJAN's 1.26M."
+  },
+  {
+    "id": "itau-cultural-q4-2023",
+    "title": "Economia Criativa — 4º Trimestre de 2023: Análise sobre o mercado de trabalho",
+    "publisher": "Observatório Itaú Cultural",
+    "datePublished": "2024-03-01",
+    "dateAccessed": "2026-04-28",
+    "url": "https://www.itaucultural.org.br/observatorio/paineldedados/publicacoes/boletins/economia-criativa-4o-trimestre-de-2023-analise-sobre-o-mercado-de-trabalho-da-economia-criativa-formalizacao-e-questoes-de-genero-e-racacor",
+    "sourceType": "ngo",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "Uses IBGE PNAD Contínua methodology — rigorous, but broader creative economy definition than FIRJAN. Funded by Itaú Unibanco (private bank) — no apparent bias in labor market analysis."
+  },
+  {
+    "id": "itau-cultural-q3-2024",
+    "title": "Economia Criativa — 3º Trimestre de 2024: Análise sobre o mercado de trabalho",
+    "publisher": "Observatório Itaú Cultural",
+    "datePublished": "2024-12-01",
+    "dateAccessed": "2026-04-28",
+    "url": "https://www.itaucultural.org.br/observatorio/paineldedados/publicacoes/boletins/economia-criativa-3o-trimestre-de-2024-analise-sobre-o-mercado-de-trabalho-da-economia-criativa-formalizacao-e-questoes-de-genero-e-racacor",
+    "sourceType": "ngo",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "Same methodology as Q4 2023 bulletin. Quarterly series provides directional trends."
+  },
+  {
+    "id": "pro-musica-h1-2024",
+    "title": "Brazil's recorded music industry up 21% in first half of 2024",
+    "publisher": "Music Ally (citing Pro-Música Brasil / ABPD H1 2024 report)",
+    "datePublished": "2024-09-03",
+    "dateAccessed": "2026-04-28",
+    "url": "https://musically.com/2024/09/03/brazils-recorded-music-industry-up-21-in-first-half-of-2024/",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "Secondary trade press reporting on Pro-Música's primary data. Pro-Música Brasil is the Brazilian equivalent of RIAA — high reliability for market data."
+  },
+  {
+    "id": "ecad-2024-results",
+    "title": "ECAD registra crescimento de 12% na arrecadação e distribuição de direitos autorais em 2024",
+    "publisher": "ECAD — Escritório Central de Arrecadação e Distribuição",
+    "datePublished": "2025-02-01",
+    "dateAccessed": "2026-04-28",
+    "url": "https://www4.ecad.org.br/relatorios/ecad-registra-crescimento-de-12-na-arrecadacao-e-distribuicao-de-direitos-autorais-em-2024/",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "Primary institution self-reporting. ECAD is the sole Brazilian PRO; these are its official annual results."
+  },
+  {
+    "id": "spotify-brazil-royalties-2024",
+    "title": "Spotify paga recorde de R$ 1,6 bi a artistas brasileiros em 2024",
+    "publisher": "CNN Brasil (citing Spotify Loud & Clear Brazil data)",
+    "datePublished": "2025-05-15",
+    "dateAccessed": "2026-04-28",
+    "url": "https://www.cnnbrasil.com.br/economia/macroeconomia/spotify-paga-recorde-de-r-16-bi-a-artistas-brasileiros-em-2024/",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "Figures from Spotify's own Loud & Clear transparency report — platform self-reporting. Spotify has financial incentive to highlight artist payments, but the absolute figures are verifiable."
+  },
+  {
+    "id": "toda-criacao-campaign-billboard",
+    "title": "Caetano Veloso, Marisa Monte e mais se unem para regulamentação do uso de IA",
+    "publisher": "Billboard Brasil",
+    "datePublished": "2024-11-01",
+    "dateAccessed": "2026-04-28",
+    "url": "https://billboard.com.br/caetano-veloso-marisa-monte-e-mais-se-unem-para-regulamentacao-do-uso-de-ia/",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "Entertainment trade press. Covers campaign launch accurately; some artist quotes may be paraphrased summaries rather than verbatim transcripts."
+  },
+  {
+    "id": "music-ai-series-a-2025",
+    "title": "Music.AI Raises $40 Million in Series A Funding",
+    "publisher": "Digital Music News",
+    "datePublished": "2025-01-22",
+    "dateAccessed": "2026-04-28",
+    "url": "https://www.digitalmusicnews.com/2025/01/22/music-ai-raises-40-million-in-series-a-funding/",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil",
+      "Global"
+    ],
+    "reliability": "high",
+    "limitations": "Trade press reporting on a press release. Funding figures are company-announced and independently verified by VC trackers."
+  },
+  {
+    "id": "oxford-economics-mpa-brazil-2024",
+    "title": "The Economic Contribution of Brazil's Audiovisual Industry in 2024",
+    "publisher": "Oxford Economics / Motion Picture Association",
+    "datePublished": "2025-10-01",
+    "dateAccessed": "2026-04-28",
+    "url": "https://www.oxfordeconomics.com/resource/the-economic-contribution-of-brazils-audiovisual-industry-in-2024/",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "Commissioned by MPA (industry body) — potential framing bias toward favorable sector portrayal. Oxford Economics methodology is credible; multiplier figures should be treated as estimates."
+  },
+  {
+    "id": "dublagem-viva-ids-2024",
+    "title": "Brazilian Voice Actors Create 'Dublagem Viva' Movement to Call for Regulation of the Use of AI",
+    "publisher": "IDS — Instituto de Desenvolvimento de Software",
+    "datePublished": "2024-01-29",
+    "dateAccessed": "2026-04-28",
+    "url": "https://ids.org.br/en/news-post/brazilian-voice-actors-create-dublagem-viva-movement-to-call-for-regulation-of-the-use-of-ai/",
+    "sourceType": "ngo",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "IDS is a government-adjacent technical institute. Coverage is factual and contemporaneous."
+  },
+  {
+    "id": "cenp-kantar-2024",
+    "title": "Investimento em publicidade chega a R$ 64,7 bi em 2024, diz estudo conjunto de CENP e Kantar",
+    "publisher": "CENP — Conselho Executivo das Normas-Padrão",
+    "datePublished": "2025-03-01",
+    "dateAccessed": "2026-04-28",
+    "url": "https://www.cenp.com.br/post/investimento-em-publicidade-chega-a-r-64-7-bi-em-2024-diz-estudo-conjunto-de-cenp-e-kantar",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "Joint study by CENP (industry standards body) and Kantar — primary industry source for Brazilian advertising market size."
+  },
+  {
+    "id": "conar-elis-regina-case",
+    "title": "CONAR decide arquivar processo contra propaganda que recriou Elis Regina com IA",
+    "publisher": "Curto News",
+    "datePublished": "2023-08-15",
+    "dateAccessed": "2026-04-28",
+    "url": "https://curtonews.com/en/inteligenciaartificial/conar-decide-arquivar-processo-contra-propaganda-que-recriou-elis-regina-com-ia/",
+    "sourceType": "news",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "News coverage of CONAR decision. Multiple outlets covered the outcome consistently. CONAR's official decision documents are not publicly accessible but the outcome is well-documented."
+  },
+  {
+    "id": "abragames-national-survey-2023",
+    "title": "Second edition of the National Survey of Brazil's Games Industry",
+    "publisher": "Abragames / Apex-Brasil / GA Consulting",
+    "datePublished": "2023-06-01",
+    "dateAccessed": "2026-04-28",
+    "url": "https://www.gamespress.com/en-US/Second-edition-of-the-National-Survey-of-the-Game-Industry-reveals-a-3",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "343 of 1,042 studios participated (~33%). Revenue figures are extrapolated. Third edition expected 2024–25."
+  },
+  {
+    "id": "fgv-hotmart-creator-study-2024",
+    "title": "Creator Economy sees 30% growth in direct and indirect job creation in Brazil",
+    "publisher": "FGV Comunicação Rio (commissioned by Hotmart)",
+    "datePublished": "2024-11-01",
+    "dateAccessed": "2026-04-28",
+    "url": "https://comunicacao.fgv.br/en/news/creator-economy-sees-30-growth-direct-and-indirect-job-creation-brazil-according-study-fgv",
+    "sourceType": "academic",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "Commissioned by Hotmart — potential selection bias toward more established/successful creators. Sample: n=612 Hotmart digital product creators."
+  },
+  {
+    "id": "censo-criadores-2025",
+    "title": "Censo de Criadores 2025",
+    "publisher": "Wake.tech",
+    "datePublished": "2025-03-01",
+    "dateAccessed": "2026-04-28",
+    "url": "https://wake.tech/blog/censo-de-criadores-creator-economy-brasil/",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "Industry census by a creator marketing platform. Methodology not fully transparent. Demographics are directionally useful but should be verified against IBGE survey data."
+  },
+  {
+    "id": "cisac-senate-approval",
+    "title": "Creators Celebrate Brazil's Senate Approval of AI Bill, Prepare for Tougher Battle",
+    "publisher": "CISAC — Confédération Internationale des Sociétés d'Auteurs et Compositeurs",
+    "datePublished": "2024-12-11",
+    "dateAccessed": "2026-04-28",
+    "url": "https://www.cisac.org/Newsroom/society-news/creators-celebrate-brazils-senate-approval-ai-bill-prepare-tougher-battle",
+    "sourceType": "ngo",
+    "geography": [
+      "Brazil",
+      "Global"
+    ],
+    "reliability": "high",
+    "limitations": "CISAC is an advocacy body representing creators' rights — framing favors creator protections. Factual information about the Senate vote and bill provisions is reliable."
+  },
+  {
+    "id": "data-privacy-brasil-analysis",
+    "title": "The Artificial Intelligence Legislation in Brazil: Technical Analysis of the Text",
+    "publisher": "Data Privacy Brasil",
+    "datePublished": "2024-11-01",
+    "dateAccessed": "2026-04-28",
+    "url": "https://www.dataprivacybr.org/en/the-artificial-intelligence-legislation-in-brazil-technical-analysis-of-the-text-to-be-voted-on-in-the-federal-senate-plenary/",
+    "sourceType": "ngo",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "Technical legal analysis by a civil society research organization. Non-partisan; methodology is rigorous. Analysis is of the Senate version — Chamber amendments may change provisions."
+  },
+  {
+    "id": "folha-openai-daniel-law",
+    "title": "Brazil's First Generative AI Copyright Dispute: Folha de S.Paulo v. OpenAI",
+    "publisher": "Daniel Law (Brazilian IP law firm)",
+    "datePublished": "2025-08-27",
+    "dateAccessed": "2026-04-28",
+    "url": "https://www.daniel-ip.com/en/articles/brazils-first-generative-ai-copyright-dispute-folha-de-s-paulo-v-openai/",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "Law firm analysis — accurate for procedural facts. Not primary court documents. The case was later settled; see the Poder360 report of 25 May 2026."
+  },
+  {
+    "id": "hotmart-10b-press-release",
+    "title": "Hotmart Company Announces Record-Breaking $10 Billion in Global Creator Earnings",
+    "publisher": "Hotmart / PR Newswire",
+    "datePublished": "2024-03-01",
+    "dateAccessed": "2026-04-28",
+    "url": "https://www.prnewswire.com/news-releases/hotmart-company-home-to-teachable-announces-record-breaking-10-billion-in-global-creator-earnings-302094911.html",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil",
+      "Global"
+    ],
+    "reliability": "medium",
+    "limitations": "Company press release — self-reported GMV. Hotmart is private; figures are unaudited. Directionally credible given scale and market position."
+  },
+  {
+    "id": "conar-influencer-guidelines-2021",
+    "title": "CONAR Digital Influencer Advertising Guidelines (Annex to CBAP)",
+    "publisher": "CONAR — Conselho Nacional de Autorregulamentação Publicitária",
+    "datePublished": "2021-03-11",
+    "dateAccessed": "2026-04-28",
+    "url": "http://conar.org.br/pdf/CONAR_Digital-Influencer-Advertising-Guidelines_2021-03-11.pdf",
+    "sourceType": "government",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "Primary regulatory document. In Portuguese with English summary available. Binding for CONAR member companies."
+  },
+  {
+    "id": "loc-brazil-ai-bill",
+    "title": "Brazil: Senate Advances Discussions on Bill to Regulate AI Use",
+    "publisher": "Library of Congress — Global Legal Monitor",
+    "datePublished": "2025-05-23",
+    "dateAccessed": "2026-04-28",
+    "url": "https://www.loc.gov/item/global-legal-monitor/2025-05-23/brazil-senate-advances-discussions-on-bill-to-regulate-ai-use/",
+    "sourceType": "government",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "U.S. Library of Congress legal monitor — accurate for legislative status as of publication date. Bill status evolves; verify current Chamber progress."
+  },
+  {
+    "id": "cannes-brazil-country-honor-2025",
+    "title": "Brazil Named Country of Honor at 2025 Cannes Film Market",
+    "publisher": "Deadline",
+    "datePublished": "2025-05-01",
+    "dateAccessed": "2026-04-28",
+    "url": "https://deadline.com/2025/05/brazil-cannes-country-of-honor-2025-film-resurgence-1236385235/",
+    "sourceType": "news",
+    "geography": [
+      "Brazil",
+      "Global"
+    ],
+    "reliability": "high",
+    "limitations": "Entertainment trade press. Factual reporting on a confirmed market designation."
+  },
+  {
+    "id": "cade-google-probe-2026",
+    "title": "Brazil's Competition Watchdog Opens Google Probe Over Publisher Pay",
+    "publisher": "Tech Policy Press",
+    "datePublished": "2026-04-23",
+    "dateAccessed": "2026-04-28",
+    "url": "https://www.techpolicy.press/brazils-competition-watchdog-opens-google-probe-over-publisher-pay/",
+    "sourceType": "news",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "Technology policy journalism. CADE vote confirmed by multiple sources. Investigation outcome is pending."
+  },
+  {
+    "id": "caixin-kwai-brazil-2025",
+    "title": "Kuaishou's Kwai Conquers Brazil by Ditching the 'Time Machine' Strategy",
+    "publisher": "Caixin Global",
+    "datePublished": "2025-12-11",
+    "dateAccessed": "2026-04-28",
+    "url": "https://www.caixinglobal.com/2025-12-11/kuaishous-kwai-conquers-brazil-by-ditching-the-time-machine-strategy-102392161.html",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil",
+      "Global"
+    ],
+    "reliability": "medium",
+    "limitations": "Chinese financial media covering a Chinese tech company — potential framing bias. MAU figures (60M) are company-reported."
+  },
+  {
+    "id": "retratos-leitura-2024",
+    "title": "Retratos da Leitura no Brasil — 6ª Edição (2024)",
+    "publisher": "Instituto Pró-Livro / Fundação Itaú",
+    "datePublished": "2025-01-01",
+    "dateAccessed": "2026-04-28",
+    "url": "https://fundacaoitau.org.br/observatorio/biblioteca/retratos-da-leitura-no-brasil-6-edicao",
+    "sourceType": "academic",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "Well-established national survey (6th edition). 5,504 interviews, 208 municipalities. Methodology is transparent and consistent across editions."
+  },
+  {
+    "id": "cisac-brazil-coalition-2024",
+    "title": "CISAC backs Brazilian creative coalition urging Brazilian Senate to protect creators",
+    "publisher": "CISAC",
+    "datePublished": "2024-04-08",
+    "dateAccessed": "2026-04-28",
+    "url": "https://www.cisac.org/Newsroom/articles-lobbying/cisac-backs-brazilian-creative-coalition-urging-brazilian-senate-protect",
+    "sourceType": "ngo",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "Advocacy body press release. Organization names and demands are accurate; framing favors creator protection positions."
+  },
+  {
+    "id": "ibge-mei-cultural-2022",
+    "title": "Estatísticas dos Cadastros de Microempreendedores Individuais",
+    "publisher": "IBGE — Instituto Brasileiro de Geografia e Estatística",
+    "datePublished": "2023-01-01",
+    "dateAccessed": "2026-04-28",
+    "url": "https://www.ibge.gov.br/en/statistics/experimental-investigations/experimental-statistics/38051-estatisticas-dos-cadastros-de-microempreendedores-individuais-2.html",
+    "sourceType": "government",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "Primary government statistics. 2022 reference year. MEI registration data is administrative — highly reliable for counts, less so for active vs. dormant status."
+  },
+  {
+    "id": "publishing-perspectives-brazil-2025",
+    "title": "Brazil's Publishers Release Nielsen BookData Market Research",
+    "publisher": "Publishing Perspectives",
+    "datePublished": "2025-06-01",
+    "dateAccessed": "2026-04-28",
+    "url": "https://publishingperspectives.com/2025/06/brazils-publishers-release-nielsen-bookdata-market-research/",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "International trade press citing Nielsen BookData / CBL primary data. CBL is Brazil's primary book industry association — reliable for market figures."
+  },
+  {
+    "id": "minc-brasil-criativo-2024",
+    "title": "Ministério da Cultura lança Brasil Criativo — diretrizes da política pública",
+    "publisher": "Agência Gov (official Brazilian government news)",
+    "datePublished": "2024-08-01",
+    "dateAccessed": "2026-04-28",
+    "url": "https://agenciagov.ebc.com.br/noticias/202408/ministerio-da-cultura-lanca-brasil-criativo-diretrizes-da-politica-publica-para-fortalecer-a-economia-criativa",
+    "sourceType": "government",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "Official government press release — primary source for the Brasil Criativo policy framework. Naturally promotional in tone."
+  },
+  {
+    "id": "statista-influencer-brazil-2024",
+    "title": "Influencer Marketing in Brazil — Statistics & Facts",
+    "publisher": "Statista",
+    "datePublished": "2024",
+    "dateAccessed": "2026-04-28",
+    "url": "https://www.statista.com/topics/9465/influencer-marketing-in-brazil/",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "STUB — URL inferred from source ID. Statista aggregates third-party data; methodology varies by metric. Verify figures against primary sources."
+  },
+  {
+    "id": "netflix-senna-variety-2024",
+    "title": "Netflix's 'Senna' Is Most Expensive Brazilian Production Ever",
+    "publisher": "Variety",
+    "datePublished": "2024-11-01",
+    "dateAccessed": "2026-04-28",
+    "url": "https://variety.com/2024/film/global/netflix-senna-vicente-amorim-gullane-1236234382/",
+    "sourceType": "news",
+    "geography": [
+      "Brazil",
+      "Global"
+    ],
+    "reliability": "high",
+    "limitations": "STUB — URL inferred from sector brief. Entertainment trade press; production budget figures are company-reported."
+  },
+  {
+    "id": "streaming-bill-mattos-filho",
+    "title": "Regulation of Streaming Is Back on Brazil's Agenda",
+    "publisher": "Mattos Filho Advogados",
+    "datePublished": "2025-11-01",
+    "dateAccessed": "2026-04-28",
+    "url": "https://www.mattosfilho.com.br/en/unico/regulation-streaming-back-brazil-agenda/",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "STUB — URL inferred from sector brief. Brazilian law firm legal update — accurate for legislative status at time of publication."
+  },
+  {
+    "id": "iab-kantar-digital-2024",
+    "title": "Investimento em Publicidade Digital no Brasil cresce 8% e chega a R$ 37,9 bilhões em 2024",
+    "publisher": "IAB Brasil / Kantar (via E-Commerce Update)",
+    "datePublished": "2025-03-01",
+    "dateAccessed": "2026-04-28",
+    "url": "https://www.ecommerceupdate.com.br/en/investimento-em-publicidade-digital-no-brasil-cresce-8-e-chega-a-r-379-bilhoes-em-2024/",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "STUB — URL inferred from sector brief. Secondary reporting on IAB Brasil/Kantar joint study; primary report is the authoritative source."
+  },
+  {
+    "id": "google-ai-maturity-propmark",
+    "title": "Agências brasileiras avançam em maturidade de IA em avaliação do Google",
+    "publisher": "Propmark",
+    "datePublished": "2025-01-01",
+    "dateAccessed": "2026-04-28",
+    "url": "https://propmark.com.br/agencias-brasileiras-avancam-em-maturidade-de-ia-em-avaliacao-do-google/",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "STUB — URL inferred from sector brief. Brazilian advertising trade press reporting on Google's own maturity framework assessment."
+  },
+  {
+    "id": "tenjin-brazil-2025",
+    "title": "The State of Mobile Gaming in Brazil 2025: Data, Trends and Market Analysis",
+    "publisher": "Tenjin",
+    "datePublished": "2025-01-01",
+    "dateAccessed": "2026-04-28",
+    "url": "https://tenjin.com/blog/the-state-of-mobile-gaming-in-brazil-2025-data-trends-and-market-analysis/",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "STUB — URL inferred from sector brief. Mobile attribution platform report; data reflects their customer base and may not represent entire market."
+  },
+  {
+    "id": "multilingual-brazilian-gamers-2023",
+    "title": "Brazilian Gamers Get Local",
+    "publisher": "MultiLingual Magazine",
+    "datePublished": "2023-07-01",
+    "dateAccessed": "2026-04-28",
+    "url": "https://multilingual.com/issues/july-2023/brazilian-gamers-get-local/",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "STUB — URL inferred from sector brief. Localization industry trade press; figures on Brazilian Portuguese localization demand are directionally reliable."
+  },
+  {
+    "id": "google-cloud-ai-games-2025",
+    "title": "90% of Games Developers Already Using AI in Workflows",
+    "publisher": "Google Cloud Press Corner",
+    "datePublished": "2025-08-18",
+    "dateAccessed": "2026-04-28",
+    "url": "https://www.googlecloudpresscorner.com/2025-08-18-90-of-Games-Developers-Already-Using-AI-in-Workflows",
+    "sourceType": "industry",
+    "geography": [
+      "Global"
+    ],
+    "reliability": "medium",
+    "limitations": "STUB — URL inferred from sector brief. Google-commissioned survey; methodology and sample not fully disclosed. Global figure, not Brazil-specific."
+  },
+  {
+    "id": "bof-spfw-2024",
+    "title": "São Paulo Fashion Week 2024: What You Need to Know",
+    "publisher": "Business of Fashion",
+    "datePublished": "2024-04-01",
+    "dateAccessed": "2026-04-28",
+    "url": "https://www.businessoffashion.com/articles/global-markets/sao-paulo-fashion-week-2024/",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "STUB — URL approximate; verify exact article. Fashion industry trade press. SPFW coverage is generally factual for event details."
+  },
+  {
+    "id": "worldmetrics-fashion-2026",
+    "title": "Brazil Fashion Industry Statistics and Facts 2026",
+    "publisher": "Worldmetrics.org",
+    "datePublished": "2026-01-01",
+    "dateAccessed": "2026-04-28",
+    "url": "https://worldmetrics.org/brazil-fashion-industry-statistics/",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "STUB — URL approximate; verify exact article. Aggregator site compiling third-party statistics; verify all figures against primary sources before citing."
+  },
+  {
+    "id": "statista-apparel-brazil",
+    "title": "Apparel Market in Brazil — Statistics & Facts",
+    "publisher": "Statista",
+    "datePublished": "2024",
+    "dateAccessed": "2026-04-28",
+    "url": "https://www.statista.com/outlook/cmo/apparel/brazil",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "STUB — URL approximate; verify exact page. Statista aggregates third-party data; methodology varies by metric."
+  },
+  {
+    "id": "ecad-2023-record",
+    "title": "ECAD bate recorde histórico de arrecadação e distribuição em 2023",
+    "publisher": "ECAD — Escritório Central de Arrecadação e Distribuição",
+    "datePublished": "2024-02-01",
+    "dateAccessed": "2026-04-28",
+    "url": "https://www4.ecad.org.br/relatorios/",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "STUB — URL approximate; check ECAD relatorios page for exact 2023 results release. Primary institution self-reporting."
+  },
+  {
+    "id": "ids-ecad-streaming-ruling",
+    "title": "Brazilian Superior Court Rules Streaming Constitutes Public Performance for ECAD Royalties",
+    "publisher": "IDS — Instituto de Desenvolvimento de Software",
+    "datePublished": "2024-01-01",
+    "dateAccessed": "2026-04-28",
+    "url": "https://ids.org.br/en/news-post/",
+    "sourceType": "ngo",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "STUB — exact URL not verified. IDS is government-adjacent; coverage of court rulings is factual. Verify against STJ primary ruling."
+  },
+  {
+    "id": "agencia-gov-secretaria-criativa-2025",
+    "title": "Secretaria de Economia Criativa é recriada no Ministério da Cultura",
+    "publisher": "Agência Gov (official Brazilian government news)",
+    "datePublished": "2025-05-01",
+    "dateAccessed": "2026-04-28",
+    "url": "https://agenciagov.ebc.com.br/noticias/202505/secretaria-de-economia-criativa-e-recriada-no-ministerio-da-cultura",
+    "sourceType": "government",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "STUB — URL approximate; verify exact article on agenciagov.ebc.com.br. Official government news — primary source for the secretariat re-establishment."
+  },
+  {
+    "id": "hotmart-26m-users",
+    "title": "Hotmart atinge 26 milhões de usuários cadastrados",
+    "publisher": "Hotmart",
+    "datePublished": "2024-01-01",
+    "dateAccessed": "2026-04-28",
+    "url": "https://press.hotmart.com/",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil",
+      "Global"
+    ],
+    "reliability": "medium",
+    "limitations": "STUB — exact press release URL not verified. Company self-reported user count; Hotmart is private and figures are unaudited."
+  },
+  {
+    "id": "kiwify-getlatka",
+    "title": "Kiwify Revenue, Growth, and Funding Data",
+    "publisher": "GetLatka",
+    "datePublished": "2024-01-01",
+    "dateAccessed": "2026-04-28",
+    "url": "https://getlatka.com/companies/kiwify",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "STUB — URL approximate. GetLatka aggregates self-reported SaaS revenue data; figures are founder-reported and unaudited."
+  },
+  {
+    "id": "kiwify-pitchbook",
+    "title": "Kiwify Company Profile",
+    "publisher": "PitchBook",
+    "datePublished": "2024-01-01",
+    "dateAccessed": "2026-04-28",
+    "url": "https://pitchbook.com/profiles/company/kiwify",
+    "sourceType": "investor",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "STUB — URL approximate. PitchBook requires subscription; data is aggregated from filings and press releases. YC backing is confirmed via public YC directory."
+  },
+  {
+    "id": "moises-2025-year-review",
+    "title": "Moises / Music.AI: 2025 Year in Review",
+    "publisher": "Music.AI / Moises",
+    "datePublished": "2026-01-01",
+    "dateAccessed": "2026-04-28",
+    "url": "https://moises.ai/blog/",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil",
+      "Global"
+    ],
+    "reliability": "medium",
+    "limitations": "STUB — exact blog post URL not verified. Company self-published content; user and product figures are unaudited but consistent with independent coverage."
+  },
+  {
+    "id": "wildlife-contxto-unicorn",
+    "title": "Brazilian Mobile Gaming Startup Wildlife Studios Is the Newest Unicorn",
+    "publisher": "Contxto",
+    "datePublished": "2019-11-01",
+    "dateAccessed": "2026-04-28",
+    "url": "https://contxto.com/en/brazil/brazilian-mobile-gaming-startup-wildlife-studios-newest-unicorn/",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "STUB — URL inferred from sector brief. LATAM tech press; unicorn designation confirmed by multiple sources."
+  },
+  {
+    "id": "pro-musica-campaign-page",
+    "title": "Toda criação tem dono. Quem usa, paga. — Campaign Page",
+    "publisher": "Pro-Música Brasil / UBC",
+    "datePublished": "2024-01-01",
+    "dateAccessed": "2026-04-28",
+    "url": "https://www.promusica.org.br/",
+    "sourceType": "ngo",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "STUB — exact campaign page URL not verified. Primary source for campaign signatories and demands; advocacy framing expected."
+  },
+  {
+    "id": "dublagem-viva-btlaw",
+    "title": "Dublagem Viva: Brazilian Voice Actors Campaign Against AI Voice Cloning",
+    "publisher": "BT Law",
+    "datePublished": "2024-02-01",
+    "dateAccessed": "2026-04-28",
+    "url": "https://btlaw.com.br/en/dublagem-viva/",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "STUB — URL approximate. Brazilian law firm explainer; accurate for legal context and campaign facts."
+  },
+  {
+    "id": "dublagem-viva-irglobal",
+    "title": "Dublagem Viva: AI Voice Regulation Movement in Brazil",
+    "publisher": "IR Global",
+    "datePublished": "2024-03-01",
+    "dateAccessed": "2026-04-28",
+    "url": "https://irglobal.com/article/dublagem-viva/",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "STUB — URL approximate. International legal network coverage; accurate for campaign overview."
+  },
+  {
+    "id": "brazil-ai-act-tracker",
+    "title": "Brazil AI Act Legislative Tracker",
+    "publisher": "Future of Life Institute / AI Act Tracker",
+    "datePublished": "2026-01-01",
+    "dateAccessed": "2026-04-28",
+    "url": "https://aiacttracker.com/brazil",
+    "sourceType": "ngo",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "STUB — URL approximate; verify current tracker. Legislative status changes frequently; always verify against official Senado/Câmara records."
+  },
+  {
+    "id": "folha-openai-kluwer",
+    "title": "Folha de S.Paulo v. OpenAI: Brazil's First AI Copyright Case",
+    "publisher": "Kluwer IP Law Blog",
+    "datePublished": "2024-10-01",
+    "dateAccessed": "2026-04-28",
+    "url": "https://ipkitten.blogspot.com/",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "STUB — URL approximate; search Kluwer IP Law or IPKat for exact article. IP law blog analysis; accurate for procedural and legal framing."
+  },
+  {
+    "id": "latam-journalism-review-folha",
+    "title": "Major Brazilian Newsrooms Express Both Enthusiasm and Concern as AI Advances",
+    "publisher": "LatAm Journalism Review",
+    "datePublished": "2024-06-01",
+    "dateAccessed": "2026-04-28",
+    "url": "https://latamjournalismreview.org/articles/major-brazilian-newsrooms-express-both-enthusiasm-and-concern-as-ai-advances/",
+    "sourceType": "ngo",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "STUB — URL inferred from sector brief. Journalism review covering Brazilian newsroom AI practices; includes Globo AI use documentation."
+  },
+  {
+    "id": "02-spotify-brazil-loud-clear-2025",
+    "title": "How Spotify Continues To Supercharge Brazil's Music Industry",
+    "publisher": "Spotify Newsroom",
+    "datePublished": "2025-05-28",
+    "dateAccessed": "2026-04-28",
+    "url": "https://newsroom.spotify.com/2025-05-28/how-spotify-continues-to-supercharge-brazils-music-industry/",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "Company-published narrative; represents Spotify's preferred framing of its impact on Brazilian music. Revenue and royalty figures are Spotify-specific and do not include ECAD, YouTube, or other platforms. Brazil-specific data is selectively highlighted to support Spotify's market expansion narrative."
+  },
+  {
+    "id": "02-routenote-brazil-spotify-2025",
+    "title": "Brazil's music boom: Spotify reveals Brazilian artists earned $281m in royalties in 2024",
+    "publisher": "RouteNote Blog",
+    "datePublished": "2025-05-29",
+    "dateAccessed": "2026-04-28",
+    "url": "https://routenote.com/blog/brazils-music-boom-spotify-reveals-brazilian-artists-earned-281m-in-royalties-in-2024/",
+    "sourceType": "news",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "Secondary reporting on Spotify's own data release; does not independently verify figures. BRL/USD conversion may vary with exchange rate. Useful for directional context on scale of royalty flows to Brazilian artists."
+  },
+  {
+    "id": "02-music-ally-brazil-spotify-2025",
+    "title": "Brazilian artists' Spotify royalties grew by 31% last year",
+    "publisher": "Music Ally",
+    "datePublished": "2025-05-29",
+    "dateAccessed": "2026-04-28",
+    "url": "https://musically.com/2025/05/29/brazilian-artists-spotify-royalties-grew-by-31-last-year/",
+    "sourceType": "news",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "Trade press reporting on Spotify's data; Music Ally is a credible music industry publication but is still secondary to Spotify's primary release. Does not cover non-Spotify platforms. Useful as corroboration of Spotify's Brazil narrative."
+  },
+  {
+    "id": "02-hotmart-gmv-2024",
+    "title": "Hotmart Company announces record-breaking $10 billion in GMV",
+    "publisher": "Hotmart Press / Business Wire",
+    "datePublished": "2024",
+    "dateAccessed": "2026-04-28",
+    "url": "https://press.hotmart.com/hotmart-company-announces-record-breaking-10-billion-in-global-creator-earnings",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil",
+      "Latin America"
+    ],
+    "reliability": "medium",
+    "limitations": "Company-issued press release; GMV figure may include all transactions on the platform, not net creator earnings. No independent audit of figures. Nonetheless, Hotmart's scale is well-established and this order of magnitude is consistent with market position reporting."
+  },
+  {
+    "id": "02-fgv-creator-economy-2024",
+    "title": "Creator Economy sees 30% growth in direct and indirect job creation in Brazil, according to a study by FGV Comunicação Rio",
+    "publisher": "Fundação Getulio Vargas (FGV Comunicação Rio)",
+    "datePublished": "2024",
+    "dateAccessed": "2026-04-28",
+    "url": "https://comunicacao.fgv.br/en/news/creator-economy-sees-30-growth-direct-and-indirect-job-creation-brazil-according-study-fgv",
+    "sourceType": "academic",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "Covers formal employment linkages; informal creator activity (the majority) is structurally undercounted. Employment figures may use broad definitions of 'creator economy' adjacent jobs. Published 2024 — the fastest-growing period, so data may understate current scale."
+  },
+  {
+    "id": "02-ids-ecad-ai-ruling-2025",
+    "title": "Brazilian State Court rules, in a preliminary injunction, that ECAD can collect fees for the public performance of music generated by artificial intelligence",
+    "publisher": "IDS — Instituto Dannemann Siemsen (English edition)",
+    "datePublished": "2025",
+    "dateAccessed": "2026-04-28",
+    "url": "https://ids.org.br/en/news-post/brazilian-state-court-rules-in-a-preliminary-injunction-that-ecad-can-collect-fees-for-the-public-performance-of-music-generated-by-artificial-intelligence/",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "Preliminary injunction only — not final precedent-setting ruling. Santa Catarina state court decision; may not be upheld on appeal or replicated nationally. Published by a law firm with IP practice interest in the topic. The legal landscape is actively evolving."
+  },
+  {
+    "id": "02-ids-ecad-streaming-ruling",
+    "title": "Superior Court of Justice Decides that ECAD Can Collect Royalties from Streaming Services",
+    "publisher": "IDS — Instituto Dannemann Siemsen (English edition)",
+    "datePublished": "2023",
+    "dateAccessed": "2026-04-28",
+    "url": "https://ids.org.br/en/superior-court-of-justice-decides-that-ecad-can-collect-royalties-from-streaming-services/",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "This covers a final STJ ruling — a higher-confidence legal source than the preliminary AI injunction. Still interpreted by a law firm; cite the underlying STJ ruling for legal proceedings. Streaming-ECAD collection is now settled law in Brazil."
+  },
+  {
+    "id": "02-molina-creator-tax-reform-2025",
+    "title": "Creator Economy: O Impacto da Reforma Tributária no setor dos Influenciadores Digitais",
+    "publisher": "Molina Advogados",
+    "datePublished": "2025-10",
+    "dateAccessed": "2026-04-28",
+    "url": "https://molina.adv.br/2025/10/creator-economy-o-impacto-da-reforma-tributaria-no-setor-dos-influenciadores-digitais/",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "Law firm blog post — provides useful practitioner synthesis of tax reform impacts on creators, but is not a primary legislative source and has an implied commercial interest in serving creator clients. Tax reform implementation timeline may have shifted since publication."
+  },
+  {
+    "id": "02-chambers-ai-brazil-2025",
+    "title": "Artificial Intelligence 2025 — Brazil: Trends and Developments",
+    "publisher": "Chambers and Partners",
+    "datePublished": "2025",
+    "dateAccessed": "2026-04-28",
+    "url": "https://practiceguides.chambers.com/practice-guides/artificial-intelligence-2025/brazil/trends-and-developments",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "Written by Brazilian law firms for Chambers; authoritative for regulatory landscape but reflects practitioner perspective. Does not cover creator-specific applications. AI regulation status as of mid-2025 — PL 2338 status may have evolved by publication of this case study."
+  },
+  {
+    "id": "02-kiwify-ycombinator-2024",
+    "title": "Kiwify: Create & sell online courses — Y Combinator Company Profile",
+    "publisher": "Y Combinator",
+    "datePublished": "2024",
+    "dateAccessed": "2026-04-28",
+    "url": "https://www.ycombinator.com/companies/kiwify",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "YC company profile is a brief marketing summary, not a detailed business report. Confirms YC investment and founding details but does not include revenue, user count, or market share data. Useful as provenance and credibility signal."
+  },
+  {
+    "id": "02-instaninja-creator-platforms-2026",
+    "title": "Best Digital Product Platform 2026: Hotmart, Eduzz, Monetizze or Kiwify?",
+    "publisher": "InstaNinja Blog",
+    "datePublished": "2026",
+    "dateAccessed": "2026-04-28",
+    "url": "https://www.instaninja.com.br/en/blog/best-digital-product-platform-hotmart-eduzz-monetizze-kiwify-2026/",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "low",
+    "limitations": "Comparison blog post with likely affiliate relationships to platforms compared; methodology not disclosed. Useful for qualitative platform differentiation but do not treat fee structures or user claims as independently verified. Cross-reference with platform Terms of Service for fee accuracy."
+  },
+  {
+    "id": "02-songtrust-brazil-pay-sources",
+    "title": "A Guide to Key Pay Sources in Brazil",
+    "publisher": "Songtrust Blog",
+    "datePublished": "2024",
+    "dateAccessed": "2026-04-28",
+    "url": "https://blog.songtrust.com/guide-to-key-pay-sources-in-brazil",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "Written by a publishing administrator with commercial interest in Brazilian rights collection; directionally accurate on ECAD structure and PRO landscape but may overstate complexity to encourage use of their services. Good practitioner-level overview of the Brazilian music rights landscape."
+  },
+  {
+    "id": "02-electroiq-chatgpt-stats-2025",
+    "title": "ChatGPT Statistics By Market, User, Price And Performance (2025)",
+    "publisher": "ElectroIQ",
+    "datePublished": "2025",
+    "dateAccessed": "2026-04-28",
+    "url": "https://electroiq.com/stats/chatgpt-statistics/",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil",
+      "Global"
+    ],
+    "reliability": "low",
+    "limitations": "Aggregates third-party analytics data from Semrush, SimilarWeb, and others; methodology not independently verified. User counts are web traffic estimates, not confirmed user registrations. Brazil's #3 global ranking is consistent across multiple sources and is treated as directionally reliable."
+  },
+  {
+    "id": "02-imarcgroup-brazil-creator-2025",
+    "title": "Brazil Creator Economy Market 2034",
+    "publisher": "IMARC Group",
+    "datePublished": "2025",
+    "dateAccessed": "2026-04-28",
+    "url": "https://www.imarcgroup.com/brazil-creator-economy-market",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "low",
+    "limitations": "Market research firm with undisclosed methodology. The '106 million creators' figure uses an extremely broad definition that likely includes any person who has posted content online — not professional or semi-professional creators. Treat market size projections as directional indicators only. Cross-reference against FGV data for credibility."
+  },
+  {
+    "id": "02-favikon-brazil-creator-2025",
+    "title": "Analysis of the Creator Economy in Brazil",
+    "publisher": "Favikon",
+    "datePublished": "2025",
+    "dateAccessed": "2026-04-28",
+    "url": "https://www.favikon.com/resources/analysis-of-the-creator-economy-in-brazil",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "Influencer analytics platform with commercial interest in the creator economy; analysis is based on tracked creators in their database, which skews toward larger, English-accessible creators. May underrepresent micro-creators and regional Brazilian content. Good for platform-level engagement benchmarks."
+  },
+  {
+    "id": "02-communipass-whatsapp-monetization-2026",
+    "title": "WhatsApp Channel Monetization Strategy 2026: The Proven Broadcast-to-Revenue Playbook",
+    "publisher": "Communipass Blog",
+    "datePublished": "2026",
+    "dateAccessed": "2026-04-28",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil",
+      "Global"
+    ],
+    "reliability": "low",
+    "limitations": "Published by a WhatsApp community management tool; individual case studies (e.g., the São Paulo finance coach) are anecdotal and unverified. Treat as illustrative of the monetization pattern, not as statistical evidence of scale. The general dynamic (WhatsApp paid groups + Pix) is corroborated by other sources."
+  },
+  {
+    "id": "02-capcut-statistics-2024",
+    "title": "CapCut: Revenue & User Growth Statistics (2026)",
+    "publisher": "SendShort",
+    "datePublished": "2026",
+    "dateAccessed": "2026-04-28",
+    "url": "https://sendshort.ai/statistics/capcut/",
+    "sourceType": "industry",
+    "geography": [
+      "Global",
+      "Brazil"
+    ],
+    "reliability": "low",
+    "limitations": "Aggregated statistics blog; methodology not disclosed. App store ranking data is directionally useful but may not reflect current post-U.S.-ban market dynamics. Brazil's inclusion among top CapCut download markets is corroborated by influencermarketinghub.com data."
+  },
+  {
+    "id": "02-influencermarketinghub-capcut-2024",
+    "title": "33 CapCut Statistics Breakdown & Video Editing Trends in 2024",
+    "publisher": "Influencer Marketing Hub",
+    "datePublished": "2024",
+    "dateAccessed": "2026-04-28",
+    "url": "https://influencermarketinghub.com/capcut-statistics/",
+    "sourceType": "industry",
+    "geography": [
+      "Global",
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "Influencer marketing trade publication; statistics sourced from app analytics platforms with limited methodology transparency. Brazil's top-3 Apple download country status for CapCut is the key Brazil-specific data point and is treated as reliable given corroboration across sources."
+  },
+  {
+    "id": "02-royaltyexchange-brazil-music-2024",
+    "title": "Brazil's Recorded Music Market Grows by 21% in First Half of 2024",
+    "publisher": "Royalty Exchange",
+    "datePublished": "2024",
+    "dateAccessed": "2026-04-28",
+    "url": "https://web.archive.org/web/20260206214745/https://royaltyexchange.com/blog/brazils-recorded-music-market-grows-in-first-half-of-2024",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "Royalty investment marketplace reporting on IFPI data; the 21.7% figure is from IFPI, a high-reliability primary source. Royalty Exchange's framing reflects their investment-focused angle. IFPI underlying data is treated as high-confidence."
+  },
+  {
+    "id": "02-portaldacomunicacao-creators-monetize-2022",
+    "title": "Creators têm dificuldades na hora de monetizar",
+    "publisher": "Portal da Comunicação",
+    "datePublished": "2022-10",
+    "dateAccessed": "2026-04-28",
+    "url": "https://portaldacomunicacao.com.br/2022/10/creators-tem-dificuldades-na-hora-e-monetizar/",
+    "sourceType": "news",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "low",
+    "limitations": "2022 publication — predates significant platform monetization expansion and Pix adoption growth. Directionally useful for structural creator pain points but quantitative claims may be outdated. Brazilian-Portuguese source; not widely cited in international coverage."
+  },
+  {
+    "id": "02-hubspot-ai-brasil-marketing",
+    "title": "4 ferramentas de IA mais usadas no Brasil para o marketing",
+    "publisher": "HubSpot Brasil Blog",
+    "datePublished": "2024",
+    "dateAccessed": "2026-04-28",
+    "url": "https://br.hubspot.com/blog/marketing/ferramentas-ia-mais-usadas",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "HubSpot has commercial interest in AI tool adoption narratives; the 96% intention-to-use figure is based on HubSpot-commissioned survey, not independent research. Treat as a directional signal on AI tool adoption momentum among Brazilian marketing professionals, not as precise consumer data."
+  },
+  {
+    "id": "03-lgpd-lei-13709",
+    "title": "Lei Geral de Proteção de Dados Pessoais (LGPD) — Lei nº 13.709/2018",
+    "publisher": "Governo Federal do Brasil / Planalto",
+    "datePublished": "2018-08-14",
+    "dateAccessed": "2026-04-29",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+    "sourceType": "legal",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "Primary statutory text. Application to AI training data is not explicitly addressed in the law; interpretation by ANPD and courts is ongoing and evolving. Enforcement practice is limited relative to GDPR precedent."
+  },
+  {
+    "id": "03-marco-civil-lei-12965",
+    "title": "Marco Civil da Internet — Lei nº 12.965/2014",
+    "publisher": "Governo Federal do Brasil / Planalto",
+    "datePublished": "2014-04-23",
+    "dateAccessed": "2026-04-29",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm",
+    "sourceType": "legal",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "Enacted 2014; predates generative AI. Platform liability sections under active legislative reform pressure as of 2025–2026. Does not address AI-specific harms, deepfakes, or synthetic media."
+  },
+  {
+    "id": "03-lei-direitos-autorais-9610",
+    "title": "Lei de Direitos Autorais — Lei nº 9.610/1998",
+    "publisher": "Governo Federal do Brasil / Planalto",
+    "datePublished": "1998-02-19",
+    "dateAccessed": "2026-04-29",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9610.htm",
+    "sourceType": "legal",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "1998 law; predates streaming, algorithmic distribution, and generative AI. AI-generated works, AI training data, and AI-assisted authorship are not addressed. Interpretation by IP practitioners varies on AI-specific questions."
+  },
+  {
+    "id": "03-codigo-civil-lei-10406",
+    "title": "Código Civil Brasileiro — Lei nº 10.406/2002 (Arts. 11–21: Direito da Personalidade)",
+    "publisher": "Governo Federal do Brasil / Planalto",
+    "datePublished": "2002-01-10",
+    "dateAccessed": "2026-04-29",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "sourceType": "legal",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "Primary statutory text for personality rights including image (Art. 20). Application to AI-generated likenesses and voice cloning has not been settled by courts. AI-specific guidance absent."
+  },
+  {
+    "id": "03-pl-2338-2023",
+    "title": "PL 2338/2023 — Projeto de Lei para Regulamentação de Inteligência Artificial no Brasil (texto aprovado pelo Senado em dezembro de 2024)",
+    "publisher": "Senado Federal do Brasil",
+    "datePublished": "2024-12-10",
+    "dateAccessed": "2026-04-29",
+    "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/157233",
+    "sourceType": "legal",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "Senate-approved version. As of April 2026 the bill is in the Chamber of Deputies (Câmara dos Deputados) for review and may be substantially amended. Text and scope may change before enactment. Not yet law — cite only as proposed regulation."
+  },
+  {
+    "id": "03-anpd-regulamento-2023",
+    "title": "Regulamento de Dosimetria e Aplicação de Sanções Administrativas — ANPD",
+    "publisher": "Autoridade Nacional de Proteção de Dados (ANPD)",
+    "datePublished": "2023-02-27",
+    "dateAccessed": "2026-04-29",
+    "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/resolucao-cd-anpd-no-4-de-24-de-fevereiro-de-2023-publicada",
+    "sourceType": "government",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "Covers ANPD administrative sanction process. Does not specifically address AI or creative data; useful as context for LGPD enforcement posture. ANPD has issued limited formal AI-specific guidance as of April 2026."
+  },
+  {
+    "id": "03-anpd-ia-nota-tecnica-2024",
+    "title": "Nota Técnica ANPD — Inteligência Artificial e Proteção de Dados Pessoais",
+    "publisher": "Autoridade Nacional de Proteção de Dados (ANPD)",
+    "datePublished": "2024",
+    "dateAccessed": "2026-04-29",
+    "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-nota-tecnica-sobre-inteligencia-artificial",
+    "sourceType": "government",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "ANPD technical note on AI and data protection. Provides regulatory orientation but is not binding enforcement guidance; the ANPD has not yet issued a formal resolution specifically governing AI training data or generative AI. URL is approximate — verify current ANPD publication list."
+  },
+  {
+    "id": "03-ids-ecad-ai-injunction-2025",
+    "title": "Brazilian State Court Rules, in a Preliminary Injunction, that ECAD Can Collect Fees for the Public Performance of Music Generated by Artificial Intelligence",
+    "publisher": "IDS — Instituto Dannemann Siemsen (English edition)",
+    "datePublished": "2025",
+    "dateAccessed": "2026-04-29",
+    "url": "https://ids.org.br/en/news-post/brazilian-state-court-rules-in-a-preliminary-injunction-that-ecad-can-collect-fees-for-the-public-performance-of-music-generated-by-artificial-intelligence/",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "CRITICAL CAVEAT: This is a PRELIMINARY INJUNCTION from a Santa Catarina state court — not a final ruling, not a Supreme Court decision, not settled law. May be overturned on appeal. Published by a law firm with IP practice interests. Not nationally binding. Do not cite as settled precedent."
+  },
+  {
+    "id": "03-ids-ecad-streaming-stj-2023",
+    "title": "Superior Court of Justice Decides that ECAD Can Collect Royalties from Streaming Services",
+    "publisher": "IDS — Instituto Dannemann Siemsen (English edition)",
+    "datePublished": "2023",
+    "dateAccessed": "2026-04-29",
+    "url": "https://ids.org.br/en/superior-court-of-justice-decides-that-ecad-can-collect-royalties-from-streaming-services/",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "Covers a final STJ (Superior Court of Justice) ruling — Brazil's highest court for non-constitutional matters. This IS settled law. Law firm analysis is accurate for this ruling. The streaming-ECAD collection is now established Brazilian law."
+  },
+  {
+    "id": "03-cisac-senate-approval-2024",
+    "title": "Creators Celebrate Brazil's Senate Approval of AI Bill, Prepare for Tougher Battle",
+    "publisher": "CISAC — Confédération Internationale des Sociétés d'Auteurs et Compositeurs",
+    "datePublished": "2024-12-11",
+    "dateAccessed": "2026-04-29",
+    "url": "https://www.cisac.org/Newsroom/society-news/creators-celebrate-brazils-senate-approval-ai-bill-prepare-tougher-battle",
+    "sourceType": "ngo",
+    "geography": [
+      "Brazil",
+      "Global"
+    ],
+    "reliability": "high",
+    "limitations": "CISAC is an advocacy body representing creators' rights — framing favors creator protections. Factual reporting on the Senate vote, bill provisions, and creator coalition positions is accurate. Does not represent industry or platform perspectives."
+  },
+  {
+    "id": "03-data-privacy-brasil-analysis-2024",
+    "title": "The Artificial Intelligence Legislation in Brazil: Technical Analysis of the Text",
+    "publisher": "Data Privacy Brasil",
+    "datePublished": "2024-11-01",
+    "dateAccessed": "2026-04-29",
+    "url": "https://www.dataprivacybr.org/en/the-artificial-intelligence-legislation-in-brazil-technical-analysis-of-the-text-to-be-voted-on-in-the-federal-senate-plenary/",
+    "sourceType": "ngo",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "Technical legal analysis of the Senate-version bill text by a civil society research organization. Rigorous and non-partisan. Covers the text before the December 2024 Senate vote; verify against final Senate text for any last-minute amendments."
+  },
+  {
+    "id": "03-folha-openai-daniel-law-2024",
+    "title": "Brazil's First Generative AI Copyright Dispute: Folha de S.Paulo v. OpenAI",
+    "publisher": "Daniel Law (Brazilian IP law firm)",
+    "datePublished": "2025-08-27",
+    "dateAccessed": "2026-04-29",
+    "url": "https://www.daniel-ip.com/en/articles/brazils-first-generative-ai-copyright-dispute-folha-de-s-paulo-v-openai/",
+    "sourceType": "legal",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "Law firm analysis of the Folha de S.Paulo v. OpenAI case — procedurally accurate. Not primary court documents. The case was later settled; see the Poder360 report of 25 May 2026. This is the first major generative AI copyright dispute in Brazil."
+  },
+  {
+    "id": "03-conar-elis-regina-2023",
+    "title": "CONAR decide arquivar processo contra propaganda que recriou Elis Regina com IA",
+    "publisher": "Curto News",
+    "datePublished": "2023-08-15",
+    "dateAccessed": "2026-04-29",
+    "url": "https://curtonews.com/en/inteligenciaartificial/conar-decide-arquivar-processo-contra-propaganda-que-recriou-elis-regina-com-ia/",
+    "sourceType": "news",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "News coverage of CONAR's decision to archive the complaint against the Volkswagen/Elis Regina AI ad. Multiple outlets covered the outcome consistently. CONAR is a self-regulatory advertising body — its decisions are not legally binding courts rulings, and do not establish IP or personality-rights precedent."
+  },
+  {
+    "id": "03-dublagem-viva-ids-2024",
+    "title": "Brazilian Voice Actors Create 'Dublagem Viva' Movement to Call for Regulation of the Use of AI",
+    "publisher": "IDS — Instituto de Desenvolvimento de Software",
+    "datePublished": "2024-01-29",
+    "dateAccessed": "2026-04-29",
+    "url": "https://ids.org.br/en/news-post/brazilian-voice-actors-create-dublagem-viva-movement-to-call-for-regulation-of-the-use-of-ai/",
+    "sourceType": "ngo",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "IDS is a government-adjacent technical institute. Coverage of the Dublagem Viva campaign is contemporaneous and factual. Represents the voice actors' advocacy position, not a legal ruling."
+  },
+  {
+    "id": "03-toda-criacao-campaign-billboard-2024",
+    "title": "Caetano Veloso, Marisa Monte e mais se unem para regulamentação do uso de IA",
+    "publisher": "Billboard Brasil",
+    "datePublished": "2024-11-01",
+    "dateAccessed": "2026-04-29",
+    "url": "https://billboard.com.br/caetano-veloso-marisa-monte-e-mais-se-unem-para-regulamentacao-do-uso-de-ia/",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "Entertainment trade press. Covers Toda Criação campaign launch and signatories accurately. Artist quotes may be summarized rather than verbatim transcripts. Represents the creator advocacy position."
+  },
+  {
+    "id": "03-chambers-ai-brazil-2025",
+    "title": "Artificial Intelligence 2025 — Brazil: Trends and Developments",
+    "publisher": "Chambers and Partners",
+    "datePublished": "2025",
+    "dateAccessed": "2026-04-29",
+    "url": "https://practiceguides.chambers.com/practice-guides/artificial-intelligence-2025/brazil/trends-and-developments",
+    "sourceType": "legal",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "Written by Brazilian law firms for Chambers annual guide; authoritative practitioner-level summary of regulatory landscape. Covers through mid-2025. PL 2338/2023 status and Chamber of Deputies progress may have evolved since publication."
+  },
+  {
+    "id": "03-loc-brazil-ai-bill-2025",
+    "title": "Brazil: Senate Advances Discussions on Bill to Regulate AI Use",
+    "publisher": "Library of Congress — Global Legal Monitor",
+    "datePublished": "2025-05-23",
+    "dateAccessed": "2026-04-29",
+    "url": "https://www.loc.gov/item/global-legal-monitor/2025-05-23/brazil-senate-advances-discussions-on-bill-to-regulate-ai-use/",
+    "sourceType": "government",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "U.S. Library of Congress legal monitor — accurate for legislative status at time of publication. The bill status evolves; verify current Chamber of Deputies progress against official Senado/Câmara records before citing."
+  },
+  {
+    "id": "03-ebia-mcti-2024",
+    "title": "Estratégia Brasileira de Inteligência Artificial (EBIA) — Revisão 2024",
+    "publisher": "Ministério da Ciência, Tecnologia e Inovações (MCTI)",
+    "datePublished": "2024",
+    "dateAccessed": "2026-04-29",
+    "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/transformacaodigital/inteligencia-artificial",
+    "sourceType": "government",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "Strategy document, not binding regulation. Sets AI investment and policy priorities for the Brazilian government. Does not address creative sector or creator rights specifically. Implementation pace subject to political and budgetary change."
+  },
+  {
+    "id": "03-cisac-brazil-coalition-2024",
+    "title": "CISAC Backs Brazilian Creative Coalition Urging Brazilian Senate to Protect Creators",
+    "publisher": "CISAC",
+    "datePublished": "2024-04-08",
+    "dateAccessed": "2026-04-29",
+    "url": "https://www.cisac.org/Newsroom/articles-lobbying/cisac-backs-brazilian-creative-coalition-urging-brazilian-senate-protect",
+    "sourceType": "ngo",
+    "geography": [
+      "Brazil",
+      "Global"
+    ],
+    "reliability": "high",
+    "limitations": "Advocacy body press release. Organization names and demands are accurately reported. Framing reflects the creator-protection side of the AI regulation debate; does not represent platform or tech industry perspectives."
+  },
+  {
+    "id": "03-sindicato-dubladores-ai-campaign-2024",
+    "title": "Dublagem Viva: Brazilian Voice Actors Campaign Against AI Voice Cloning",
+    "publisher": "BT Law",
+    "datePublished": "2024-02-01",
+    "dateAccessed": "2026-04-29",
+    "url": "https://btlaw.com.br/en/dublagem-viva/",
+    "sourceType": "legal",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "Brazilian law firm explainer covering the Dublagem Viva campaign. Accurate for legal context and campaign facts. Law firm has commercial interest in the creator-rights space. URL is approximate — verify on BT Law's site."
+  },
+  {
+    "id": "03-molina-tax-reform-creators-2025",
+    "title": "Creator Economy: O Impacto da Reforma Tributária no Setor dos Influenciadores Digitais",
+    "publisher": "Molina Advogados",
+    "datePublished": "2025-10",
+    "dateAccessed": "2026-04-29",
+    "url": "https://molina.adv.br/2025/10/creator-economy-o-impacto-da-reforma-tributaria-no-setor-dos-influenciadores-digitais/",
+    "sourceType": "legal",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "Law firm blog post — practitioner synthesis of tax reform impacts on digital creators. Not a primary legislative source. Has implied commercial interest in serving creator clients. Tax reform implementation timeline (full effect by 2033) may shift."
+  },
+  {
+    "id": "03-ecad-relatorio-2024",
+    "title": "ECAD registra crescimento de 12% na arrecadação e distribuição de direitos autorais em 2024",
+    "publisher": "ECAD — Escritório Central de Arrecadação e Distribuição",
+    "datePublished": "2025-02-01",
+    "dateAccessed": "2026-04-29",
+    "url": "https://www4.ecad.org.br/relatorios/ecad-registra-crescimento-de-12-na-arrecadacao-e-distribuicao-de-direitos-autorais-em-2024/",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "Primary institution self-reporting. ECAD is the sole Brazilian PRO; these are its official annual results. ECAD has a financial interest in portraying its role favorably. No third-party audit of figures. AI-generated music figures not broken out separately."
+  },
+  {
+    "id": "03-ibge-mei-data-2023",
+    "title": "Estatísticas dos Cadastros de Microempreendedores Individuais",
+    "publisher": "IBGE — Instituto Brasileiro de Geografia e Estatística",
+    "datePublished": "2023-01-01",
+    "dateAccessed": "2026-04-29",
+    "url": "https://www.ibge.gov.br/en/statistics/experimental-investigations/experimental-statistics/38051-estatisticas-dos-cadastros-de-microempreendedores-individuais-2.html",
+    "sourceType": "government",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "Primary government statistics (2022 reference year). MEI registration data is administrative — highly reliable for counts, less accurate for active vs. dormant status. Does not segment creators from other MEI registrants."
+  },
+  {
+    "id": "04-datareportal-brazil-2025",
+    "title": "Digital 2025: Brazil",
+    "publisher": "DataReportal / We Are Social / Meltwater",
+    "datePublished": "2025-02",
+    "dateAccessed": "2026-04-29",
+    "url": "https://datareportal.com/reports/digital-2025-brazil",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "Aggregate estimates compiled from platform-reported figures; methodology varies by platform. User numbers reflect registered accounts, not necessarily active unique individuals. Annual snapshot — behavioral trends may shift between publications."
+  },
+  {
+    "id": "04-bcb-pix-annual-2024",
+    "title": "Pix: Estatísticas do Sistema de Pagamentos — Relatório Anual 2024",
+    "publisher": "Banco Central do Brasil",
+    "datePublished": "2025-01",
+    "dateAccessed": "2026-04-29",
+    "url": "https://www.bcb.gov.br/estabilidadefinanceira/pix",
+    "sourceType": "government",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "Official BCB data covers registered Pix keys, transaction volume, and value. Does not segment transactions by use case (P2P, B2C, creator commerce). Cannot distinguish consumer-to-creator payments from consumer-to-merchant or family transfers."
+  },
+  {
+    "id": "04-ibge-pnad-tic-2022",
+    "title": "Pesquisa Nacional por Amostra de Domicílios Contínua — Tecnologia da Informação e Comunicação (PNAD Contínua TIC) 2022",
+    "publisher": "IBGE (Instituto Brasileiro de Geografia e Estatística)",
+    "datePublished": "2023-11",
+    "dateAccessed": "2026-04-29",
+    "url": "https://www.ibge.gov.br/estatisticas/sociais/educacao/9173-pesquisa-nacional-por-amostra-de-domicilios-continua.html",
+    "sourceType": "government",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "2022 survey is the most recent PNAD TIC available as of 2025; internet penetration and device access figures are likely conservative given continued smartphone expansion 2023–2025. Strong methodological rigor but 2–3 year lag on fast-moving behavioral data."
+  },
+  {
+    "id": "04-wearesocial-global-2025",
+    "title": "Digital 2025: Global Overview Report",
+    "publisher": "We Are Social / Meltwater",
+    "datePublished": "2025-01",
+    "dateAccessed": "2026-04-29",
+    "url": "https://wearesocial.com/uk/blog/2025/01/digital-2025/",
+    "sourceType": "industry",
+    "geography": [
+      "Global",
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "Global aggregation; Brazil-specific figures derived from platform reporting and panel estimates. Methodology is not fully transparent. Useful for cross-country comparisons but individual country figures should be treated as estimates rather than census-quality data."
+  },
+  {
+    "id": "04-bcb-open-finance-report-2024",
+    "title": "Open Finance Brasil: Relatório de Implementação e Adoção 2024",
+    "publisher": "Banco Central do Brasil",
+    "datePublished": "2024-12",
+    "dateAccessed": "2026-04-29",
+    "url": "https://www.bcb.gov.br/estabilidadefinanceira/openfinance",
+    "sourceType": "government",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "Covers API connection and consent data; does not report on specific use cases or third-party application adoption. Open Finance is still expanding — adoption data from late 2024 may understate current reach."
+  },
+  {
+    "id": "04-meta-brazil-business-2024",
+    "title": "WhatsApp Business in Brazil: Platform Usage and Commerce Insights",
+    "publisher": "Meta",
+    "datePublished": "2024",
+    "dateAccessed": "2026-04-29",
+    "url": "https://www.meta.com/business/news/",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "Company-published data; Meta has commercial interest in presenting WhatsApp Business favorably. Specific figures (e.g., percentage of users who message businesses) represent Meta's self-reported statistics without independent verification. Brazil-specific breakouts are selectively disclosed."
+  },
+  {
+    "id": "04-gsma-mobile-economy-latam-2024",
+    "title": "The Mobile Economy Latin America and Caribbean 2024",
+    "publisher": "GSMA Intelligence",
+    "datePublished": "2024-06",
+    "dateAccessed": "2026-04-29",
+    "url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-economy/latin-america/",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil",
+      "Latin America"
+    ],
+    "reliability": "high",
+    "limitations": "GSMA data on smartphone adoption and mobile connectivity is among the most reliable for the region, though methodology relies on operator reporting. Macro-level data; limited granularity on creator or specific use-case behavior."
+  },
+  {
+    "id": "04-emarketer-brazil-digital-2024",
+    "title": "Brazil Digital Ad Spending and Social Media Forecast 2024–2027",
+    "publisher": "eMarketer / Insider Intelligence",
+    "datePublished": "2024-09",
+    "dateAccessed": "2026-04-29",
+    "url": "https://www.emarketer.com/forecasts/",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "eMarketer forecasts are model-based projections with commercial intent; absolute user numbers and ad spend figures are estimates, not census data. Brazil-specific forecasts have less precision than US/EU markets due to data scarcity. Useful for directional trends."
+  },
+  {
+    "id": "04-restofworld-kwai-brazil-2024",
+    "title": "Kwai: The Viral Short-Video App Targeting Brazil's Working Class",
+    "publisher": "Rest of World",
+    "datePublished": "2024-03",
+    "dateAccessed": "2026-04-29",
+    "url": "https://restofworld.org/2024/kwai-brazil-kuaishou/",
+    "sourceType": "news",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "Journalism-quality reporting with on-the-ground interviews; not based on audited platform statistics. Kwai user figures cited are company-disclosed and not independently verified. Strong on qualitative behavioral context, weaker on precise quantitative claims."
+  },
+  {
+    "id": "04-statista-whatsapp-brazil-2025",
+    "title": "Number of WhatsApp users in Brazil 2019–2029",
+    "publisher": "Statista",
+    "datePublished": "2025",
+    "dateAccessed": "2026-04-29",
+    "url": "https://www.statista.com/statistics/804782/number-whatsapp-users-brazil/",
+    "sourceType": "dataset",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "Statista aggregates and models platform estimates; figures are not from Meta directly and represent Statista's proprietary forecast model. The 147M user figure for 2024 is widely cited by secondary sources but not audited. Useful as a directional benchmark."
+  },
+  {
+    "id": "04-folha-pix-criadores-2024",
+    "title": "Criadores de conteúdo usam Pix para receber de fãs sem depender de plataformas",
+    "publisher": "Folha de S.Paulo",
+    "datePublished": "2024-08",
+    "dateAccessed": "2026-04-29",
+    "url": "https://www.folha.uol.com.br/tec/",
+    "sourceType": "news",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "Journalistic feature based on creator interviews; sample size not disclosed. Describes observed behavior among a non-representative subset of Brazilian creators. Strong for qualitative patterns, not generalizable as population-level data."
+  },
+  {
+    "id": "04-hotmart-annual-report-2024",
+    "title": "Hotmart Platform Report 2024: Creator Economy in Latin America",
+    "publisher": "Hotmart",
+    "datePublished": "2024-11",
+    "dateAccessed": "2026-04-29",
+    "url": "https://hotmart.com/en/blog/",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil",
+      "Latin America"
+    ],
+    "reliability": "medium",
+    "limitations": "Company-published report; Hotmart has a commercial interest in showing platform growth and creator success. Figures represent activity on Hotmart only and do not account for other digital product platforms (Kiwify, Eduzz, etc.). Creator income figures may overrepresent top earners."
+  },
+  {
+    "id": "04-youtube-culture-trends-brazil-2024",
+    "title": "YouTube Culture & Trends: Brazil 2024",
+    "publisher": "Google / YouTube",
+    "datePublished": "2024-10",
+    "dateAccessed": "2026-04-29",
+    "url": "https://www.youtube.com/trends/",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "Google-published narrative around YouTube's role in Brazilian culture; not a methodology-disclosed research study. YouTube viewing time and creator economy claims reflect Google's platform interest. Useful for directional context on content trends."
+  },
+  {
+    "id": "04-bcb-pix-segmentacao-2024",
+    "title": "Pix: Perfil dos Usuários e Segmentação por Tipo de Transação",
+    "publisher": "Banco Central do Brasil",
+    "datePublished": "2024-09",
+    "dateAccessed": "2026-04-29",
+    "url": "https://www.bcb.gov.br/publicacoes/pixrelatorios",
+    "sourceType": "government",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "BCB transaction segmentation does not include a 'creator economy' category. P2P, P2B, and B2B breakdowns exist but do not isolate creator-fan or creator-tool transactions. Inference from existing categories requires caution."
+  },
+  {
+    "id": "04-kuaishou-investor-report-2024",
+    "title": "Kuaishou Technology 2024 Annual Results: Overseas Market Performance",
+    "publisher": "Kuaishou Technology",
+    "datePublished": "2025-03",
+    "dateAccessed": "2026-04-29",
+    "url": "https://ir.kuaishou.com/",
+    "sourceType": "investor",
+    "geography": [
+      "Brazil",
+      "Global"
+    ],
+    "reliability": "medium",
+    "limitations": "Investor reports disclose Kwai (Kuaishou's Brazil-market brand) DAU and growth metrics at a high level; Brazil-specific user numbers are not separately audited. Company has financial incentive to present strong growth narratives. Brazil demographic breakdowns are not included in public filings."
+  },
+  {
+    "id": "04-restofworld-brazil-creators-2025",
+    "title": "Inside Brazil's Creator Economy: How Millions Build Businesses on Social Platforms",
+    "publisher": "Rest of World",
+    "datePublished": "2025-02",
+    "dateAccessed": "2026-04-29",
+    "url": "https://restofworld.org/2025/brazil-creator-economy/",
+    "sourceType": "news",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "Qualitative journalism based on creator interviews; useful for behavioral context but not statistically representative. Creator income and tool usage figures are anecdotal rather than surveyed."
+  },
+  {
+    "id": "04-banco-inter-pix-commerce-2024",
+    "title": "Relatório de Pagamentos Digitais e Comportamento do Consumidor Brasileiro 2024",
+    "publisher": "Banco Inter",
+    "datePublished": "2024-07",
+    "dateAccessed": "2026-04-29",
+    "url": "https://investors.inter.co/",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "Based on Inter's own customer transaction data; skews toward Inter's fintech-forward user base, which may not represent Brazil's full banking population. Pix adoption rates for Inter users are likely higher than the national average."
+  },
+  {
+    "id": "04-spotify-brazil-2025",
+    "title": "Loud & Clear: How Spotify Continues to Supercharge Brazil's Music Industry",
+    "publisher": "Spotify Newsroom",
+    "datePublished": "2025-05",
+    "dateAccessed": "2026-04-29",
+    "url": "https://newsroom.spotify.com/",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "Company-published; selectively highlights Spotify's positive impact. $281M royalty figure covers only Spotify-platform royalties, not total market. Free-tier vs. paid subscriber split is not disclosed in this report."
+  },
+  {
+    "id": "04-ebitda-ecommerce-brasil-2024",
+    "title": "Relatório Webshoppers 51 — E-commerce Brasil",
+    "publisher": "Ebit / Nielsen / ABCOMM",
+    "datePublished": "2024-06",
+    "dateAccessed": "2026-04-29",
+    "url": "https://www.nielsen.com/intl/en/insights/",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "Covers formal e-commerce transactions; does not capture informal social commerce (WhatsApp catalog sales, DM-based transactions). Pix payment data is included as a payment method within formal e-commerce and does not reflect off-platform creator sales."
+  },
+  {
+    "id": "04-agenciabrasil-anatel-internet-2024",
+    "title": "Brasil tem 192 milhões de internautas — acesso por celular supera computador",
+    "publisher": "Agência Brasil / ANATEL",
+    "datePublished": "2024-04",
+    "dateAccessed": "2026-04-29",
+    "url": "https://agenciabrasil.ebc.com.br/economia/",
+    "sourceType": "government",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "ANATEL broadband and mobile data is reliable for connectivity infrastructure; internet 'user' definition includes anyone who accessed the internet in the reference period (last 3 months), which may overcount casual users. Does not segment by platform or use case."
+  },
+  {
+    "id": "07-hotmart-press-2024",
+    "title": "Hotmart: empresa atinge R$10 bilhões em GMV e consolida posição no mercado de infoprodutos",
+    "publisher": "Hotmart Press / NeoFeed",
+    "datePublished": "2024",
+    "dateAccessed": "2026-04-30",
+    "url": "https://www.hotmart.com/en/blog/hotmart-numbers",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil",
+      "Global"
+    ],
+    "reliability": "medium",
+    "limitations": "Company-reported GMV figure; not independently audited. Hotmart operates primarily in Brazil and Portuguese-speaking markets. Global user count (25M+) includes all registered accounts, not active sellers or buyers."
+  },
+  {
+    "id": "07-kiwify-yc-2022",
+    "title": "Kiwify — Y Combinator Company Profile (S22)",
+    "publisher": "Y Combinator",
+    "datePublished": "2022-07",
+    "dateAccessed": "2026-04-30",
+    "url": "https://www.ycombinator.com/companies/kiwify",
+    "sourceType": "investor",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "YC profile reflects founding information and investment stage. Product details and GMV figures are company-reported and may be updated independently. Does not include post-S22 growth metrics."
+  },
+  {
+    "id": "07-mlabs-about-2024",
+    "title": "mLabs: Sobre a empresa — gestão de redes sociais para o Brasil",
+    "publisher": "mLabs",
+    "datePublished": "2024",
+    "dateAccessed": "2026-04-30",
+    "url": "https://www.mlabs.com.br/sobre",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "Company-produced content; marketing framing. Platform support claims (which networks are integrated) should be verified against product changelog as integrations change frequently. No independent user-count verification available."
+  },
+  {
+    "id": "07-reportei-about-2024",
+    "title": "Reportei: Relatórios de Social Media para Agências",
+    "publisher": "Reportei",
+    "datePublished": "2024",
+    "dateAccessed": "2026-04-30",
+    "url": "https://reportei.com/sobre",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "Company-produced content. Agency customer count and pricing are subject to change. No independent verification of user base or market share."
+  },
+  {
+    "id": "07-contabilizei-press-2021",
+    "title": "Contabilizei levanta R$50 milhões em rodada Série A liderada pelo Softbank",
+    "publisher": "Startups.com.br / Valor Econômico",
+    "datePublished": "2021-05",
+    "dateAccessed": "2026-04-30",
+    "url": "https://startups.com.br/noticias/contabilizei-levanta-r-50-milhoes-em-rodada-serie-a-liderada-pelo-softbank/",
+    "sourceType": "news",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "Funding announcement from 2021; subsequent rounds may have occurred. Company positioning and product scope may have evolved since this article. Funding figures are reported at announcement, not post-close verified."
+  },
+  {
+    "id": "07-conta-simples-press-2024",
+    "title": "Conta Simples: banco digital para empresas e MEIs",
+    "publisher": "Conta Simples / Exame",
+    "datePublished": "2024",
+    "dateAccessed": "2026-04-30",
+    "url": "https://www.contasimples.com.br",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "Primary source is company website. Independent coverage of Conta Simples exists in Brazilian fintech press but specific user metrics for MEI/freelancer segments are not publicly disclosed."
+  },
+  {
+    "id": "07-clicksign-press-2024",
+    "title": "Clicksign: assinatura eletrônica para contratos digitais",
+    "publisher": "Clicksign",
+    "datePublished": "2024",
+    "dateAccessed": "2026-04-30",
+    "url": "https://www.clicksign.com/blog/mercado-de-assinatura-eletronica",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "Company-produced blog content. Market size figures are company-reported estimates, not independently verified. Creator-specific use case is inferred from general SMB and freelance use, not documented separately."
+  },
+  {
+    "id": "07-squid-about-2024",
+    "title": "Squid: Plataforma de Influencer Marketing no Brasil",
+    "publisher": "Squid",
+    "datePublished": "2024",
+    "dateAccessed": "2026-04-30",
+    "url": "https://www.squid.com.br",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "Company website is a marketing source. Creator count and brand partnership figures are self-reported. Platform-side tools (for creators) are less developed than brand-side tools; creator experience claims require independent verification."
+  },
+  {
+    "id": "07-winnin-press-2024",
+    "title": "Winnin: inteligência cultural e de criadores para marcas",
+    "publisher": "Winnin / Meio & Mensagem",
+    "datePublished": "2024",
+    "dateAccessed": "2026-04-30",
+    "url": "https://www.winnin.com",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "Winnin serves brands and agencies, not creators directly. Creator-side product implications are inferred from the analytics data Winnin aggregates. Independent assessment of data methodology not available."
+  },
+  {
+    "id": "07-memberkit-press-2024",
+    "title": "Memberkit: plataforma de membros e comunidades para criadores",
+    "publisher": "Memberkit",
+    "datePublished": "2024",
+    "dateAccessed": "2026-04-30",
+    "url": "https://www.memberkit.com.br",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "Company website. No independent coverage of user metrics or market share. Competitive differentiation from Hotmart/Kiwify in the membership segment is claimed but not independently verified."
+  },
+  {
+    "id": "07-youpix-valor-influencia-2024",
+    "title": "Valor de Influência 2024: O estado do mercado de influência no Brasil",
+    "publisher": "Youpix / Box1824",
+    "datePublished": "2024",
+    "dateAccessed": "2026-04-30",
+    "url": "https://youpix.com.br/pesquisas/valor-de-influencia",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "Annual industry survey methodology varies year to year. Sample is self-selected from Youpix community, which skews toward more digitally engaged creators. Brand investment figures are aggregate estimates from survey, not financial disclosures. Most authoritative Brazil-specific influencer marketing research available."
+  },
+  {
+    "id": "07-karat-crunchbase-2024",
+    "title": "Karat Financial — Crunchbase Company Profile",
+    "publisher": "Crunchbase",
+    "datePublished": "2024",
+    "dateAccessed": "2026-04-30",
+    "url": "https://www.crunchbase.com/organization/karat-financial",
+    "sourceType": "investor",
+    "geography": [
+      "United States"
+    ],
+    "reliability": "medium",
+    "limitations": "Crunchbase data is crowd-sourced and may lag actual funding rounds. Financial services for creators segment is U.S.-centric; Brazil localization status requires direct product research. Creator banking product details are from company-reported sources."
+  },
+  {
+    "id": "07-linktree-press-2024",
+    "title": "Linktree reaches 50 million users globally",
+    "publisher": "Linktree Press",
+    "datePublished": "2024",
+    "dateAccessed": "2026-04-30",
+    "url": "https://linktr.ee/blog",
+    "sourceType": "industry",
+    "geography": [
+      "Global",
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "Company-reported user count. Brazil-specific penetration is not separately disclosed. User count reflects registered accounts, not monthly active users. Brazil presence inferred from visible use on Brazilian creator Instagram profiles, not from platform-reported geo data."
+  },
+  {
+    "id": "07-beacons-techcrunch-2022",
+    "title": "Beacons raises $25M Series A to build creator operating system",
+    "publisher": "TechCrunch",
+    "datePublished": "2022-09",
+    "dateAccessed": "2026-04-30",
+    "url": "https://techcrunch.com/2022/09/beacons-series-a",
+    "sourceType": "news",
+    "geography": [
+      "United States"
+    ],
+    "reliability": "high",
+    "limitations": "Funding announcement from 2022; product and business model have evolved. Brazil market presence not addressed in original coverage. 'Creator operating system' positioning is aspirational framing in funding context, not an independently verified product assessment."
+  },
+  {
+    "id": "07-stan-store-techcrunch-2023",
+    "title": "Stan Store raises $30M to serve as creator commerce layer",
+    "publisher": "TechCrunch",
+    "datePublished": "2023",
+    "dateAccessed": "2026-04-30",
+    "url": "https://techcrunch.com/2023/stan-store",
+    "sourceType": "news",
+    "geography": [
+      "United States"
+    ],
+    "reliability": "high",
+    "limitations": "U.S.-focused product; Brazil presence not documented. Funding-round reporting reflects investor thesis, not market validation. Stan Store's positioning as 'link-in-bio plus commerce' overlaps with Hotmart/Kiwify functionality for Brazilian creators but serves a very different payment infrastructure."
+  },
+  {
+    "id": "07-bonsai-techcrunch-2022",
+    "title": "Bonsai raises $17M to help freelancers manage business in one place",
+    "publisher": "TechCrunch",
+    "datePublished": "2022",
+    "dateAccessed": "2026-04-30",
+    "url": "https://techcrunch.com/2022/bonsai",
+    "sourceType": "news",
+    "geography": [
+      "United States"
+    ],
+    "reliability": "high",
+    "limitations": "U.S.-designed product; Brazil and nota fiscal compliance not addressed. Contract and invoicing features assume U.S. legal and tax frameworks. Coverage reflects 2022 product state; Brazilian creator segment is not mentioned in any available coverage."
+  },
+  {
+    "id": "07-distrito-infoprodutos-2024",
+    "title": "Mercado de Infoprodutos no Brasil: análise do ecossistema 2024",
+    "publisher": "Distrito Dataminer",
+    "datePublished": "2024",
+    "dateAccessed": "2026-04-30",
+    "url": "https://distrito.me/dataminer/relatorios",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "Distrito reports are widely cited in Brazilian startup ecosystem coverage but methodology is proprietary. Startup database may undercount bootstrapped and early-stage companies. Infoproduto platform landscape is captured at company-reported user and GMV levels, not independently audited transaction data."
+  },
+  {
+    "id": "07-ibge-trabalho-autonomo-2023",
+    "title": "Pesquisa Nacional por Amostra de Domicílios Contínua — Trabalho por conta própria 2023",
+    "publisher": "IBGE",
+    "datePublished": "2024-03",
+    "dateAccessed": "2026-04-30",
+    "url": "https://www.ibge.gov.br/estatisticas/sociais/trabalho/9173-pesquisa-nacional-por-amostra-de-domicilios-continua.html",
+    "sourceType": "government",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "PNAD data captures self-employment broadly; does not distinguish digital content creators from other self-employed categories. Creator-specific labor statistics must be inferred or sourced from industry research. Quarterly data has 3–6 month publication lag."
+  },
+  {
+    "id": "07-creative-juice-techcrunch-2022",
+    "title": "Creative Juice raises $15M for creator-focused banking",
+    "publisher": "TechCrunch",
+    "datePublished": "2022-02",
+    "dateAccessed": "2026-04-30",
+    "url": "https://techcrunch.com/2022/02/creative-juice",
+    "sourceType": "news",
+    "geography": [
+      "United States"
+    ],
+    "reliability": "medium",
+    "limitations": "Funding announcement from 2022; subsequent company trajectory uncertain. Creator banking segment saw consolidation 2023–2025. Brazil localization not addressed. Company may have pivoted or reduced scope since coverage."
+  },
+  {
+    "id": "07-lavca-latam-tech-2024",
+    "title": "LAVCA Latin American Tech Investment Report 2024",
+    "publisher": "LAVCA (Latin America Venture Capital Association)",
+    "datePublished": "2024-07",
+    "dateAccessed": "2026-04-30",
+    "url": "https://lavca.org/research/latam-tech-report-2024/",
+    "sourceType": "investor",
+    "geography": [
+      "Brazil",
+      "Latin America"
+    ],
+    "reliability": "high",
+    "limitations": "Covers VC-backed companies; bootstrapped or angel-funded creator tools are underrepresented. Sector categorizations may not align with creator-specific operational definitions. Investment data focuses on funding flows, not product market fit or creator adoption. Brazil dominates LATAM totals, which can obscure regional variation."
+  },
+  {
+    "id": "07-metricool-about-2024",
+    "title": "Metricool: herramienta de gestión de redes sociales — presença no Brasil",
+    "publisher": "Metricool",
+    "datePublished": "2024",
+    "dateAccessed": "2026-04-30",
+    "url": "https://metricool.com/pt",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil",
+      "Global"
+    ],
+    "reliability": "medium",
+    "limitations": "Spanish-origin tool with Portuguese localization. Brazil-specific user data is not publicly disclosed. Pricing is in USD with BRL conversion, not native BRL pricing. Market share in Brazil relative to mLabs is not documented in any independent source."
+  },
+  {
+    "id": "07-influency-press-2024",
+    "title": "Influency.me: marketplace de influenciadores digitais",
+    "publisher": "Influency.me",
+    "datePublished": "2024",
+    "dateAccessed": "2026-04-30",
+    "url": "https://www.influency.me",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "Company website as primary source. Creator and brand user counts are self-reported. No independent assessment of brand deal match quality or creator earnings generated through the platform available."
+  },
+  {
+    "id": "07-contazul-about-2024",
+    "title": "ContaAzul: sistema de gestão para pequenas empresas",
+    "publisher": "ContaAzul",
+    "datePublished": "2024",
+    "dateAccessed": "2026-04-30",
+    "url": "https://contaazul.com",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "medium",
+    "limitations": "General SMB accounting software; creator-specific features are not documented. Cited here as representative of incumbent Brazilian accounting tools that are not adapted for creator workflows. Company was acquired by Locaweb in 2020."
+  },
+  {
+    "id": "07-hubspot-creator-economy-2024",
+    "title": "The Creator Economy: How the $250 Billion Industry is Reshaping Business",
+    "publisher": "HubSpot / NeoReach",
+    "datePublished": "2024",
+    "dateAccessed": "2026-04-30",
+    "url": "https://www.hubspot.com/creator-economy-report",
+    "sourceType": "industry",
+    "geography": [
+      "Global",
+      "United States"
+    ],
+    "reliability": "medium",
+    "limitations": "U.S.-centric market sizing; Brazil-specific figures not included. 'Creator economy' definition encompasses both professional and casual creators, making TAM figures difficult to apply to Brazilian mid-tier creator operations market. Methodology is vendor-produced (marketing purpose)."
+  },
+  {
+    "id": "salesforce-ai-readiness-2025",
+    "title": "Global AI Readiness Index",
+    "publisher": "Salesforce",
+    "datePublished": "2025-11-17",
+    "dateAccessed": "2026-10-23",
+    "url": "https://www.salesforce.com/br/blog/global-ai-readiness/",
+    "sourceType": "industry",
+    "geography": [
+      "Brazil",
+      "Latin America"
+    ],
+    "reliability": "medium",
+    "limitations": "Vendor-produced index covering 16 economies and only three Latin American markets (Brazil, Mexico, Argentina). Brazil leads those three but ranks 13th of 16 overall."
+  },
+  {
+    "id": "fgv-geografia-pix-2024",
+    "title": "Geografia do Pix",
+    "publisher": "FGV EAESP (FGVCemif)",
+    "datePublished": "n.d. (covers 2024)",
+    "dateAccessed": "2026-10-23",
+    "url": "https://eaesp.fgv.br/node/10564",
+    "sourceType": "academic",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "Reports the share of the whole population that were monthly active Pix users in 2024 (over 60%), not the share of adults, and does not separate P2P from other payments."
+  },
+  {
+    "id": "folha-openai-settlement-poder360-2026",
+    "title": "OpenAI, Folha e UOL fecham acordo de uso de conteúdo no ChatGPT",
+    "publisher": "Poder360",
+    "datePublished": "2026-05-25",
+    "dateAccessed": "2026-10-23",
+    "url": "https://www.poder360.com.br/poder-midia/openai-folha-e-uol-fecham-acordo-de-uso-de-conteudo-no-chatgpt/",
+    "sourceType": "news",
+    "geography": [
+      "Brazil"
+    ],
+    "reliability": "high",
+    "limitations": "News report of the commercial agreement announced 25 May 2026, which ends the suit Folha filed in 2025. Contract terms were not disclosed."
+  }
+]

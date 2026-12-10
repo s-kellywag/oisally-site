@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://oisally.com/sitemap-index.xml

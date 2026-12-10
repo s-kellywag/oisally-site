@@ -1,0 +1,2829 @@
+[
+  {
+    "id": "whatsapp-business-br",
+    "name": "WhatsApp Business",
+    "nodeType": "platform",
+    "country": "Brazil",
+    "region": "National",
+    "userServed": [
+      "consumer",
+      "creator",
+      "brand"
+    ],
+    "workflowStage": [
+      "distribution",
+      "monetization",
+      "publishing",
+      "operations"
+    ],
+    "aiCapability": [
+      "automation",
+      "recommendation"
+    ],
+    "creativeSector": [
+      "music",
+      "audiovisual",
+      "advertising",
+      "social-commerce",
+      "education"
+    ],
+    "brazilSpecificRelevance": "WhatsApp reaches 147+ million Brazilians — near-total adult internet population — and functions as a primary channel for creators to run paid fan communities, distribute exclusive content via broadcast lists, and collect Pix payments directly, with no platform cut.",
+    "usComparison": "In the U.S., WhatsApp is a niche messaging app used primarily by diaspora communities; in Brazil it is the operating layer for a significant portion of direct creator-to-fan commerce that does not appear in platform analytics.",
+    "productImplication": "Any creator tool or monetisation product for Brazil must integrate with or account for WhatsApp as a primary channel — not an edge case — otherwise it misses the channel where substantial direct fan commerce actually flows.",
+    "confidenceLevel": "high",
+    "sourceIds": [
+      "datareportal-brazil-2025",
+      "whatsapp-business-latam-2024"
+    ]
+  },
+  {
+    "id": "pix-payment-system",
+    "name": "Pix",
+    "nodeType": "monetization-rail",
+    "country": "Brazil",
+    "region": "National",
+    "userServed": [
+      "consumer",
+      "creator",
+      "brand",
+      "agency",
+      "creative-professional"
+    ],
+    "workflowStage": [
+      "monetization",
+      "operations"
+    ],
+    "aiCapability": [],
+    "creativeSector": [
+      "music",
+      "audiovisual",
+      "design",
+      "advertising",
+      "education",
+      "social-commerce"
+    ],
+    "brazilSpecificRelevance": "Brazil's central-bank-operated instant payment system processes billions of transactions per month at zero cost to individuals, enabling creators to receive direct fan payments with no platform intermediary and no transaction fee — a monetisation infrastructure with no U.S. equivalent.",
+    "usComparison": "Venmo and CashApp are the nearest U.S. analogues, but both charge fees, lack universal bank integration, and have not achieved Pix's near-total population adoption. No U.S. creator tool can assume a zero-fee, universally-accessible direct payment rail the way Brazilian products can.",
+    "productImplication": "Creator monetisation products in Brazil should treat Pix as a native first-class payment method; inserting a fee-extracting intermediary between creators and Pix payments will face significant market resistance unless clear value-add justifies the cost.",
+    "confidenceLevel": "high",
+    "sourceIds": [
+      "bcb-pix-report-2024"
+    ]
+  },
+  {
+    "id": "canva-brazil",
+    "name": "Canva",
+    "nodeType": "tool",
+    "country": "Brazil",
+    "region": "National",
+    "userServed": [
+      "creator",
+      "brand",
+      "agency",
+      "creative-professional"
+    ],
+    "workflowStage": [
+      "ideation",
+      "production",
+      "editing",
+      "publishing"
+    ],
+    "aiCapability": [
+      "generation",
+      "editing",
+      "automation"
+    ],
+    "creativeSector": [
+      "advertising",
+      "design",
+      "social-commerce",
+      "education",
+      "publishing"
+    ],
+    "brazilSpecificRelevance": "Canva has achieved extremely high penetration among Brazilian SMBs and informal creators who cannot afford or access professional design software; it serves as many Brazilian creators' primary AI-augmented design tool and is one of the most-used productivity applications in the country.",
+    "usComparison": "In the U.S., Canva competes with Adobe Express and professional tools like Figma and Illustrator; in Brazil, Canva often IS the design stack for the majority of creators and small businesses, due to its free tier, Portuguese interface, and templates tuned to Brazilian visual culture.",
+    "productImplication": "Any design AI product entering Brazil will compete with Canva as the default incumbent; differentiation requires either genre-specific capabilities (e.g., sertanejo album art templates, funk flyer design), deeper Pix integration, or workflow features beyond static graphics.",
+    "confidenceLevel": "high",
+    "sourceIds": [
+      "datareportal-brazil-2025"
+    ]
+  },
+  {
+    "id": "hotmart",
+    "name": "Hotmart",
+    "nodeType": "platform",
+    "country": "Brazil",
+    "region": "National",
+    "userServed": [
+      "creator",
+      "brand",
+      "consumer"
+    ],
+    "workflowStage": [
+      "publishing",
+      "distribution",
+      "monetization",
+      "analytics",
+      "operations"
+    ],
+    "aiCapability": [
+      "analytics",
+      "automation",
+      "recommendation"
+    ],
+    "creativeSector": [
+      "education",
+      "publishing",
+      "social-commerce"
+    ],
+    "brazilSpecificRelevance": "Hotmart is a Brazilian-born digital products platform that enables creators to sell online courses, ebooks, and memberships; it has grown to serve over 35 million users globally and is the dominant platform for the Brazilian digital creator and online education market.",
+    "usComparison": "Hotmart occupies a market position combining elements of Teachable, Kajabi, and Gumroad; unlike its U.S. counterparts, it was built natively for Brazilian payment infrastructure (Pix, boleto, Brazilian credit card installments) and informal creator business models.",
+    "productImplication": "Hotmart's success demonstrates that a Brazilian-native creator platform built on local payment infrastructure and designed for informal business owners can reach global scale; it is both a benchmark and a competitor for any new creator economy product targeting Brazil.",
+    "confidenceLevel": "high",
+    "sourceIds": [
+      "distrito-radar-2025",
+      "fgv-economia-criativa-2023"
+    ]
+  },
+  {
+    "id": "ecad-institution",
+    "name": "ECAD",
+    "nodeType": "institution",
+    "country": "Brazil",
+    "region": "National",
+    "userServed": [
+      "creator",
+      "institution",
+      "platform"
+    ],
+    "workflowStage": [
+      "rights-management",
+      "monetization",
+      "analytics"
+    ],
+    "aiCapability": [
+      "rights-management",
+      "attribution"
+    ],
+    "creativeSector": [
+      "music"
+    ],
+    "brazilSpecificRelevance": "ECAD holds a legal monopoly on public performance rights collection in Brazil, collects from every venue, broadcaster, and streaming service that publicly performs music, and distributes to affiliated composers and publishers — making it the central institutional actor in Brazilian music rights, with no opt-out for any entity that publicly performs music in Brazil.",
+    "usComparison": "ECAD functions like a mandatory combined ASCAP/BMI/SESAC — but unlike the U.S. system where multiple PROs compete and songwriters choose affiliations, ECAD is the sole collecting society with mandatory participation for all public performances in Brazilian territory.",
+    "productImplication": "Any music-adjacent AI product operating in Brazil must account for ECAD's jurisdiction; AI-generated music played publicly (in advertising, streaming, events) will fall under ECAD collection once legal clarity on AI authorship is established — product teams should not assume AI-generated works are outside ECAD's scope.",
+    "confidenceLevel": "high",
+    "sourceIds": [
+      "ecad-relatorio-2023",
+      "seae-mercado-musica-2021"
+    ]
+  },
+  {
+    "id": "pl-2338-ai-regulation",
+    "name": "PL 2338/2023 — AI Regulation Bill",
+    "nodeType": "policy",
+    "country": "Brazil",
+    "region": "National",
+    "userServed": [
+      "institution",
+      "platform",
+      "brand",
+      "creator"
+    ],
+    "workflowStage": [
+      "rights-management",
+      "operations",
+      "publishing"
+    ],
+    "aiCapability": [],
+    "creativeSector": [
+      "music",
+      "audiovisual",
+      "advertising",
+      "design",
+      "publishing"
+    ],
+    "brazilSpecificRelevance": "PL 2338/2023 is Brazil's draft AI regulation bill under Senate consideration as of 2026; it addresses high-risk AI systems, transparency requirements for AI-generated content, and liability frameworks that would directly affect AI creative tools operating in Brazil.",
+    "usComparison": "Unlike the U.S. approach of sector-specific guidance and voluntary standards, Brazil's bill — if passed — would create a comprehensive binding AI regulatory framework similar in ambition to the EU AI Act, which would impose compliance requirements on AI tools serving Brazilian users.",
+    "productImplication": "Product teams should monitor PL 2338 closely; if passed in its current form, AI-generated content tools serving Brazilian users would require disclosure mechanisms, impact assessments for high-risk uses, and potentially new consent frameworks for training data involving Brazilian creators.",
+    "confidenceLevel": "medium",
+    "sourceIds": [
+      "projetolei-ai-2338",
+      "brasil-ia-estrategia-2024"
+    ]
+  },
+  {
+    "id": "kwai-brazil",
+    "name": "Kwai (Kuaishou)",
+    "nodeType": "platform",
+    "country": "Brazil",
+    "region": "National",
+    "userServed": [
+      "consumer",
+      "creator"
+    ],
+    "workflowStage": [
+      "production",
+      "publishing",
+      "distribution",
+      "monetization"
+    ],
+    "aiCapability": [
+      "generation",
+      "editing",
+      "recommendation"
+    ],
+    "creativeSector": [
+      "audiovisual",
+      "music",
+      "social-commerce"
+    ],
+    "brazilSpecificRelevance": "Kwai, the Chinese short-video platform operated by Kuaishou, has achieved significant penetration in Brazil's Northeast and lower-income demographics — audiences that TikTok and Instagram have not reached as effectively — by aggressively incentivising creator payments and offering aggressive data packages, making it a key platform for creators targeting audiences outside Brazil's major urban centers.",
+    "usComparison": "Kwai has no meaningful U.S. market presence; it represents a category of Chinese-owned platforms (alongside TikTok) that are reshaping global short-video competition outside the U.S. market, with particular success in markets where aggressive creator monetisation incentives matter more than brand cache.",
+    "productImplication": "The coexistence of TikTok, Instagram Reels, YouTube Shorts, and Kwai in the Brazilian short-video market creates a multi-platform distribution reality that complicates the U.S. assumption of a clear winner-take-all dynamic; creator tools should support multi-platform publishing rather than assuming platform consolidation.",
+    "confidenceLevel": "medium",
+    "sourceIds": [
+      "datareportal-brazil-2025",
+      "kantar-ibope-digital-2024"
+    ]
+  },
+  {
+    "id": "suno-ai-music",
+    "name": "Suno AI",
+    "nodeType": "tool",
+    "country": "Global",
+    "userServed": [
+      "creator",
+      "brand",
+      "consumer"
+    ],
+    "workflowStage": [
+      "ideation",
+      "production"
+    ],
+    "aiCapability": [
+      "generation"
+    ],
+    "creativeSector": [
+      "music",
+      "audiovisual",
+      "advertising"
+    ],
+    "brazilSpecificRelevance": "AI music generation tools like Suno represent both an opportunity and a threat for Brazilian music creators: they can dramatically lower the cost of music production for independent sertanejo, funk, and forró creators, but they are currently trained primarily on global (U.S.-biased) music data and produce outputs that poorly approximate Brazilian genre conventions.",
+    "usComparison": "Suno and similar tools (Udio, ElevenLabs music) were built for and trained on predominantly English-language, Western music. Brazilian genres — sertanejo's baião rhythm, funk carioca's 150BPM bounce, forró's sanfona voicing — are underrepresented in current AI music training data, creating a quality gap that represents a market opportunity for Brazil-native AI music tools.",
+    "productImplication": "The first AI music tool that genuinely understands Brazilian genre conventions — not just replicates global pop with Portuguese lyrics — will have a significant first-mover advantage in the largest music market in Latin America.",
+    "confidenceLevel": "medium",
+    "sourceIds": [
+      "spotify-loud-clear-2024",
+      "seae-mercado-musica-2021"
+    ]
+  },
+  {
+    "id": "portuguese-ai-gap",
+    "name": "Portuguese-Native AI Opportunity",
+    "nodeType": "opportunity",
+    "country": "Brazil",
+    "region": "National",
+    "userServed": [
+      "creator",
+      "brand",
+      "agency",
+      "creative-professional"
+    ],
+    "workflowStage": [
+      "ideation",
+      "production",
+      "localization",
+      "publishing"
+    ],
+    "aiCapability": [
+      "generation",
+      "localization",
+      "editing"
+    ],
+    "creativeSector": [
+      "music",
+      "audiovisual",
+      "advertising",
+      "publishing",
+      "education",
+      "design"
+    ],
+    "brazilSpecificRelevance": "Generative AI models trained on predominantly English-language data produce outputs in Brazilian Portuguese that range from grammatically awkward to culturally incongruent; there is a significant unmet demand for AI tools purpose-built for Brazilian Portuguese creative workflows, cultural references, and genre conventions.",
+    "usComparison": "The gap between global AI tool outputs and Brazilian creative needs is not a translation problem — it reflects a genuine training data and fine-tuning deficit for Brazilian Portuguese, regional slang, and the cultural conventions of Brazil's dominant creative genres, which cannot be solved by localisation of English-language tools.",
+    "productImplication": "Building AI tools natively for Brazilian Portuguese creative workflows — whether in music, video, copywriting, or design — requires Brazil-specific training data investment and is not achievable by simply translating or localising existing U.S. products; this is a structural moat for any team willing to invest in it.",
+    "confidenceLevel": "medium",
+    "sourceIds": [
+      "distrito-radar-2025",
+      "brasil-ia-estrategia-2024"
+    ]
+  },
+  {
+    "id": "digital-content-creation-brazil",
+    "name": "Digital Content Creation",
+    "nodeType": "creative-sector",
+    "country": "Brazil",
+    "region": "National",
+    "userServed": [
+      "creator",
+      "consumer"
+    ],
+    "workflowStage": [
+      "production",
+      "distribution",
+      "monetization"
+    ],
+    "aiCapability": [
+      "generation",
+      "editing",
+      "analytics"
+    ],
+    "creativeSector": [
+      "social-commerce",
+      "education"
+    ],
+    "brazilSpecificRelevance": "Brazil is the world's 2nd-largest influencer market by sponsored post volume (14.5% of global). Three-platform ecosystem (Instagram, TikTok, Kwai) differs from Western markets. Kwai has 60M Brazilian MAU with no Western equivalent. 55% of monetising creators already use AI tools. Sector is NOT in FIRJAN's creative economy taxonomy — tracked separately by FGV/IAB Brasil.",
+    "usComparison": "U.S. market is larger in absolute terms but Brazil has comparable per-capita engagement and a more developed domestic monetisation infrastructure (Hotmart $10B GMV vs. U.S.-dominated Patreon/Gumroad). Brazil's Kwai platform has no U.S. counterpart at comparable scale.",
+    "productImplication": "AI tools must support Brazilian Portuguese natively, integrate with Kwai (not just Instagram/TikTok), handle MEI/autônomo invoicing, and auto-enforce CONAR's #publicidade disclosure requirements for sponsored content.",
+    "confidenceLevel": "high",
+    "sourceIds": [
+      "fgv-hotmart-creator-study-2024",
+      "censo-criadores-2025",
+      "statista-influencer-brazil-2024",
+      "conar-influencer-guidelines-2021"
+    ]
+  },
+  {
+    "id": "music-sector-brazil",
+    "name": "Music / Música",
+    "nodeType": "creative-sector",
+    "country": "Brazil",
+    "region": "National",
+    "userServed": [
+      "creator",
+      "creative-professional",
+      "consumer"
+    ],
+    "workflowStage": [
+      "production",
+      "distribution",
+      "monetization"
+    ],
+    "aiCapability": [
+      "generation",
+      "editing",
+      "analytics"
+    ],
+    "creativeSector": [
+      "music"
+    ],
+    "brazilSpecificRelevance": "World's 9th-largest recorded music market (R$3.4B / USD $567M, 2024). Brazil is Spotify's #2 global market by traffic. ECAD is a single national PRO covering 345,000+ rights-holders — more centralised than the U.S. ASCAP/BMI duopoly. The 'Toda criação tem dono. Quem usa, paga.' campaign mobilised artists including Caetano Veloso and Marisa Monte against AI training without compensation. Music.AI/Moises (founded in João Pessoa, Paraíba) reached 70M global users with a musician-first AI tool.",
+    "usComparison": "U.S. has competing PROs (ASCAP, BMI, SESAC); Brazil has one (ECAD). Brazilian music informality by genre (baile funk, gospel) is higher than in equivalent U.S. genres. U.S. AI music debate centres on Suno/Udio lawsuits; Brazilian debate centres on organised legislative lobbying with named artists at Senate sessions.",
+    "productImplication": "Any AI music product in Brazil must navigate ECAD's licensing system, have a clear position on training data provenance, and accommodate informal artists who lack ECAD registration or CNPJ. 'Musician-first' is not marketing — it is a commercial prerequisite in this market.",
+    "confidenceLevel": "high",
+    "sourceIds": [
+      "pro-musica-h1-2024",
+      "ecad-2024-results",
+      "spotify-brazil-royalties-2024",
+      "toda-criacao-campaign-billboard",
+      "music-ai-series-a-2025"
+    ]
+  },
+  {
+    "id": "audiovisual-sector-brazil",
+    "name": "Audiovisual (Film, TV, Streaming)",
+    "nodeType": "creative-sector",
+    "country": "Brazil",
+    "region": "National",
+    "userServed": [
+      "creator",
+      "creative-professional",
+      "consumer"
+    ],
+    "workflowStage": [
+      "production",
+      "distribution"
+    ],
+    "aiCapability": [
+      "generation",
+      "editing"
+    ],
+    "creativeSector": [
+      "audiovisual"
+    ],
+    "brazilSpecificRelevance": "R$70.2B GDP contribution; 608,970 jobs; wages 84% above national average (Oxford Economics, 2024). Free-to-air TV (led by Globo) = 47% of sector GDP — sector is broadcast-organised, not streaming-first. 'Dublagem Viva' voice actor campaign (nearly 100,000 signatures) is one of the world's first organised AI dubbing regulation movements. Brazil was Country of Honor at Cannes Film Market 2025. Streaming content quota bill (passed Chamber Nov 2025) would require Netflix/Amazon to commission more Brazilian content.",
+    "usComparison": "U.S. audiovisual sector is streaming-first; Brazil is still broadcast-led with Globo dominating. U.S. SAG-AFTRA addressed AI in 2023 contract; Brazil's voice actors launched an independent campaign predating equivalent U.S. action. Netflix invests more per capita in Brazil than most other non-English markets.",
+    "productImplication": "AI dubbing tools need explicit consent and attribution frameworks to operate in Brazil. The 11,100+ independent production companies need affordable tools — enterprise pricing misses this market. Streaming quota legislation, if passed, will create demand for production-cost-reducing AI.",
+    "confidenceLevel": "high",
+    "sourceIds": [
+      "oxford-economics-mpa-brazil-2024",
+      "dublagem-viva-ids-2024",
+      "netflix-senna-variety-2024",
+      "cannes-brazil-country-honor-2025",
+      "streaming-bill-mattos-filho"
+    ]
+  },
+  {
+    "id": "advertising-marketing-sector-brazil",
+    "name": "Advertising & Marketing / Publicidade e Marketing",
+    "nodeType": "creative-sector",
+    "country": "Brazil",
+    "region": "National",
+    "userServed": [
+      "creative-professional",
+      "institution"
+    ],
+    "workflowStage": [
+      "production",
+      "distribution"
+    ],
+    "aiCapability": [
+      "generation",
+      "editing",
+      "analytics"
+    ],
+    "creativeSector": [
+      "advertising"
+    ],
+    "brazilSpecificRelevance": "R$64.7B total ad market (2024), Latin America's largest. 348,000 formally employed professionals (FIRJAN 2023). 91% of agency leaders already use AI tools. Six Brazilian agencies reached Google's highest AI maturity level in 2025. Retail media growing at 41% (Mercado Livre, Magalu, Americanas as domestic operators). CONAR's Elis Regina deepfake case (2023) established consent-from-heirs as operative standard for AI likeness use.",
+    "usComparison": "Comparable AI maturity among leading agencies. Key difference: Brazil's retail media is dominated by domestic platforms (Mercado Livre, Magalu) rather than Amazon. CONAR is a stronger self-regulatory body than U.S. FTC for advertising; the Elis Regina precedent has no direct U.S. equivalent.",
+    "productImplication": "AI creative tools must integrate with Brazilian domestic retail media platforms (Mercado Livre Advertising API). The second-tier agency and large freelance population is the addressable market — leading agencies are already AI-saturated. CONAR compliance (consent, disclosure) must be built in, not bolted on.",
+    "confidenceLevel": "high",
+    "sourceIds": [
+      "cenp-kantar-2024",
+      "iab-kantar-digital-2024",
+      "google-ai-maturity-propmark",
+      "conar-elis-regina-case",
+      "firjan-mapeamento-2025"
+    ]
+  },
+  {
+    "id": "games-sector-brazil",
+    "name": "Games / Jogos",
+    "nodeType": "creative-sector",
+    "country": "Brazil",
+    "region": "National",
+    "userServed": [
+      "creator",
+      "creative-professional",
+      "consumer"
+    ],
+    "workflowStage": [
+      "production",
+      "distribution"
+    ],
+    "aiCapability": [
+      "generation",
+      "editing"
+    ],
+    "creativeSector": [
+      "games"
+    ],
+    "brazilSpecificRelevance": "World's 9th-largest gaming market (103–115M players, $2.8–3.8B). 1,042 registered game studios (+177% from 2018), 93% working on original IP. Brazilian Portuguese is the 4th most-requested game localisation language globally. Wildlife Studios (São Paulo) is a $3B unicorn with 4.5B+ downloads. Mobile = 53% of consumer revenue but developer community is distributed across platforms.",
+    "usComparison": "U.S. game industry is dominated by large publishers; Brazil's is overwhelmingly indie/small-studio. Brazilian Portuguese is a primary localisation requirement for any global title (CoD: Black Ops II saw 300% sales increase after localisation). Brazil's indie game infrastructure (Abragames, BIG Festival, IGDA chapters) is more organised than most comparable markets.",
+    "productImplication": "AI localisation tools with quality Brazilian Portuguese serve a global market (4th most-requested language), not just a local one. Micro-studio economics (5–20 person teams) require consumer-grade AI tool pricing. Abragames and BIG Festival are the entry points for developer relations.",
+    "confidenceLevel": "high",
+    "sourceIds": [
+      "abragames-national-survey-2023",
+      "tenjin-brazil-2025",
+      "multilingual-brazilian-gamers-2023",
+      "google-cloud-ai-games-2025"
+    ]
+  },
+  {
+    "id": "design-sector-brazil",
+    "name": "Design / Design",
+    "nodeType": "creative-sector",
+    "country": "Brazil",
+    "region": "National — São Paulo hub",
+    "userServed": [
+      "creator",
+      "creative-professional"
+    ],
+    "workflowStage": [
+      "production"
+    ],
+    "aiCapability": [
+      "generation",
+      "editing"
+    ],
+    "creativeSector": [
+      "design"
+    ],
+    "brazilSpecificRelevance": "105,000 formally employed designers (FIRJAN 2023). Design/creative services = 44.9% of all creative-sector MEI registrations — the largest single MEI category, suggesting a very large freelance cohort. AUTVIS (visual arts authors' society) is part of the 26-org coalition that signed the April 2024 open letter demanding AI training data protection. Large UX/product design community within Brazilian tech sector (Nubank, iFood, Mercado Livre).",
+    "usComparison": "Brazilian design sector is proportionally larger relative to economy than U.S. São Paulo functions as a regional design hub for LATAM advertising and branding. Brazilian freelance design market is served by domestic platforms (Workana, 99Freelas) rather than global ones.",
+    "productImplication": "44.9% MEI concentration in design means MEI-compatible invoicing is critical for this segment (unlike musicians, most designers can use MEI). AI design tools face an organised rights community via AUTVIS; training data consent frameworks are expected.",
+    "confidenceLevel": "medium",
+    "sourceIds": [
+      "firjan-mapeamento-2025",
+      "ibge-mei-cultural-2022",
+      "cisac-brazil-coalition-2024"
+    ]
+  },
+  {
+    "id": "fashion-sector-brazil",
+    "name": "Fashion / Moda",
+    "nodeType": "creative-sector",
+    "country": "Brazil",
+    "region": "National — São Paulo hub (60% of production)",
+    "userServed": [
+      "creator",
+      "creative-professional",
+      "consumer"
+    ],
+    "workflowStage": [
+      "production",
+      "distribution"
+    ],
+    "aiCapability": [
+      "generation",
+      "analytics"
+    ],
+    "creativeSector": [
+      "fashion"
+    ],
+    "brazilSpecificRelevance": "$35B market; 2M+ employed; 30,000+ companies. SPFW (São Paulo Fashion Week) is 5th-largest fashion week globally. 2024 SPFW notably elevated artisanal/indigenous makers as producers — not just inspiration — signaling tension between informal creative labor and formal fashion industry. Social commerce apparel = 30.77% of Brazil's social commerce market (fashion influencers driving live shopping).",
+    "usComparison": "Brazil's fashion industry has a stronger artisanal/regional craft component than U.S. fashion. SPFW has international standing comparable to Berlin or Milan Fashion Week. No Brazilian AI fashion startup has achieved significant visibility — the sector is adopting global tools rather than building local ones.",
+    "productImplication": "AI tools for artisanal makers (catalogue, pricing, presentation, e-commerce) address an underserved market segment that SPFW is actively spotlighting. The 30.77% social commerce share means live shopping AI tools have immediate fashion sector application.",
+    "confidenceLevel": "medium",
+    "sourceIds": [
+      "bof-spfw-2024",
+      "worldmetrics-fashion-2026",
+      "statista-apparel-brazil"
+    ]
+  },
+  {
+    "id": "publishing-sector-brazil",
+    "name": "Publishing / Editorial",
+    "nodeType": "creative-sector",
+    "country": "Brazil",
+    "region": "National — São Paulo hub",
+    "userServed": [
+      "creator",
+      "creative-professional",
+      "consumer"
+    ],
+    "workflowStage": [
+      "production",
+      "distribution"
+    ],
+    "aiCapability": [
+      "generation",
+      "editing"
+    ],
+    "creativeSector": [
+      "publishing"
+    ],
+    "brazilSpecificRelevance": "R$4.2B publisher sales (2024); ebooks +21.6%. Readership declining: 47% (2024) vs. 52% (2019) — net loss of 6.7M readers. Folha de S.Paulo filed Brazil's first generative AI copyright lawsuit against OpenAI (Aug 2025; settled May 2026). CADE opened antitrust probe of Google AI Overviews and publisher compensation (April 2026). CBL actively discussing AI in editorial market since 2023.",
+    "usComparison": "Brazilian ebook market is less mature than U.S. (9% of publisher revenue vs. ~20% in U.S.) but growing fast. Audiobook awareness is rising from 19% to 24% of population — gap is much larger than U.S. Brazil has active legal cases against AI that precede equivalent U.S. actions in some dimensions.",
+    "productImplication": "AI translation, audiobook generation, and catalogue optimisation tools have immediate application for a sector under revenue pressure. The Folha v. OpenAI case means any AI tool approaching Brazilian publishers must have a clear position on training data consent and compensation.",
+    "confidenceLevel": "high",
+    "sourceIds": [
+      "publishing-perspectives-brazil-2025",
+      "retratos-leitura-2024",
+      "folha-openai-daniel-law",
+      "cade-google-probe-2026"
+    ]
+  },
+  {
+    "id": "ecad-brazil",
+    "name": "ECAD — Escritório Central de Arrecadação e Distribuição",
+    "nodeType": "institution",
+    "country": "Brazil",
+    "region": "National",
+    "userServed": [
+      "creator",
+      "creative-professional"
+    ],
+    "workflowStage": [
+      "monetization"
+    ],
+    "aiCapability": [],
+    "creativeSector": [
+      "music"
+    ],
+    "brazilSpecificRelevance": "ECAD is Brazil's sole performing rights organisation — a centralised monopoly covering all public performance rights, unlike the U.S. ASCAP/BMI competitive structure. Collected R$1.83B in 2024, distributed R$1.483B to 345,000+ rights-holders. Digital services overtook live events as the largest collection segment for the first time in 2024. Brazil's Superior Court of Justice confirmed streaming = public performance, making streaming royalties ECAD-collectible.",
+    "usComparison": "U.S. has three competing PROs (ASCAP, BMI, SESAC). ECAD is a single entity covering the entire market — any AI music product must engage with one institution, not three, but that one institution has unchallenged authority.",
+    "productImplication": "AI-generated music with human co-authorship may be ECAD-registerable; fully autonomous AI works are not (no human author = no rights-holder). Any AI music tool generating commercial output in Brazil needs a clear ECAD registration pathway for the human contributors.",
+    "confidenceLevel": "high",
+    "sourceIds": [
+      "ecad-2024-results",
+      "ecad-2023-record",
+      "ids-ecad-streaming-ruling"
+    ]
+  },
+  {
+    "id": "minc-brasil-criativo",
+    "name": "MinC — Ministério da Cultura / Brasil Criativo",
+    "nodeType": "institution",
+    "country": "Brazil",
+    "region": "National",
+    "userServed": [
+      "creator",
+      "creative-professional",
+      "institution"
+    ],
+    "workflowStage": [
+      "production"
+    ],
+    "aiCapability": [],
+    "creativeSector": [
+      "music",
+      "audiovisual",
+      "fashion",
+      "publishing",
+      "design"
+    ],
+    "brazilSpecificRelevance": "Brazil's Ministry of Culture was restored as a full ministry in January 2023 after being downgraded to a secretariat in 2019. The 'Brasil Criativo' national policy framework (15 guidelines) was launched in August 2024. The Secretaria de Economia Criativa was re-established in May 2025. Margareth Menezes (musician) was appointed minister — first Black woman in the role. The Fundo Nacional de Cultura (R$5B budget) is the primary government creative economy funding mechanism.",
+    "usComparison": "No direct U.S. equivalent — NEA (National Endowment for the Arts) is much smaller in scope and budget. MinC has direct policy control over audiovisual regulation (ANCINE), music rights policy, and cultural heritage.",
+    "productImplication": "The Lula government's active rebuilding of creative economy infrastructure creates government procurement and partnership opportunities for AI companies that align with 'Brasil Criativo' policy goals.",
+    "confidenceLevel": "high",
+    "sourceIds": [
+      "minc-brasil-criativo-2024",
+      "agencia-gov-secretaria-criativa-2025"
+    ]
+  },
+  {
+    "id": "firjan-creative-mapping",
+    "name": "FIRJAN — Mapeamento da Indústria Criativa",
+    "nodeType": "institution",
+    "country": "Brazil",
+    "region": "National (Rio-based)",
+    "userServed": [
+      "institution"
+    ],
+    "workflowStage": [],
+    "aiCapability": [],
+    "creativeSector": [
+      "music",
+      "audiovisual",
+      "advertising",
+      "design",
+      "fashion",
+      "publishing"
+    ],
+    "brazilSpecificRelevance": "FIRJAN's annual Mapeamento da Indústria Criativa (8th edition, 2025) is the primary benchmark for Brazil's formal creative economy. 2023 data: R$393.3B GDP contribution (3.59% of GDP), 1.262M formally employed creative workers (+6.1% YoY vs. 3.6% for the broader economy). Uses 13-segment taxonomy across 4 areas (Consumption, Media, Culture, Technology). Counts only CLT formal employment via RAIS — excludes MEI, autônomo, and informal workers.",
+    "usComparison": "No direct U.S. equivalent. The closest analogue is the BLS Occupational Employment Statistics for arts/entertainment, but FIRJAN's taxonomy is broader (includes R&D, ICT, Architecture) and more institutionally authoritative within Brazil.",
+    "productImplication": "FIRJAN data is the credible source for formal creative employment statistics. The gap between FIRJAN (1.26M formal) and IBGE (5.9M total) represents the informal/freelance creative workforce — the most AI-tool-relevant segment, because formal employees already have institutional resources.",
+    "confidenceLevel": "high",
+    "sourceIds": [
+      "firjan-mapeamento-2025",
+      "agencia-brasil-firjan-r393b"
+    ]
+  },
+  {
+    "id": "itau-cultural-observatory",
+    "name": "Observatório Itaú Cultural",
+    "nodeType": "institution",
+    "country": "Brazil",
+    "region": "National (São Paulo-based)",
+    "userServed": [
+      "creator",
+      "institution"
+    ],
+    "workflowStage": [],
+    "aiCapability": [],
+    "creativeSector": [
+      "music",
+      "audiovisual",
+      "design",
+      "fashion",
+      "publishing"
+    ],
+    "brazilSpecificRelevance": "Itaú Cultural's Observatory publishes quarterly labor market bulletins on Brazil's creative economy using IBGE PNAD Contínua methodology — the most detailed ongoing labor market analysis of the sector. Key 2024 finding: 37% informality rate in creative economy (vs. ~25% economy-wide), growing faster than general labor market. Informality grew 7% in creative economy vs. 2% overall (Q3 2023–Q3 2024).",
+    "usComparison": "No direct U.S. equivalent for quarterly creative economy labor tracking. Itaú Cultural is funded by Brazil's largest private bank (Itaú Unibanco) — the data is credible and methodologically rigorous.",
+    "productImplication": "The 37% and growing informality rate is the structural argument for AI tools that help creative workers outside formal employment — the segment that is growing fastest and is most underserved by existing tools.",
+    "confidenceLevel": "high",
+    "sourceIds": [
+      "itau-cultural-q4-2023",
+      "itau-cultural-q3-2024"
+    ]
+  },
+  {
+    "id": "hotmart-platform",
+    "name": "Hotmart",
+    "nodeType": "platform",
+    "country": "Brazil",
+    "region": "National (Belo Horizonte-founded, global)",
+    "userServed": [
+      "creator",
+      "consumer"
+    ],
+    "workflowStage": [
+      "production",
+      "distribution",
+      "monetization"
+    ],
+    "aiCapability": [
+      "analytics"
+    ],
+    "creativeSector": [
+      "social-commerce",
+      "education"
+    ],
+    "brazilSpecificRelevance": "Hotmart is the dominant digital products marketplace in Brazil: 26M registered users, USD $10B in creator GMV (Hotmart, March 2024), products sold in 185+ countries. 42% of creator-sellers say it's their primary income source. Revenue doubles when creators formalise as a company (vs. operating as individuals). One in five economically active Brazilians has reportedly purchased a Hotmart product. Commissioned the FGV study on creator economy jobs (389K jobs, 30% growth).",
+    "usComparison": "Hotmart is Brazil's answer to Gumroad/Teachable/Patreon combined — a single platform for digital products, courses, memberships, and affiliates. Its scale ($10B GMV) dwarfs any single U.S. equivalent outside Amazon. The affiliate network (30M+ affiliates globally) has no direct U.S. parallel.",
+    "productImplication": "Hotmart is distribution infrastructure for a significant share of Brazil's digital creator economy. AI tools that integrate with or assist Hotmart creators have a direct distribution channel into the monetising creator cohort.",
+    "confidenceLevel": "high",
+    "sourceIds": [
+      "hotmart-10b-press-release",
+      "hotmart-26m-users",
+      "fgv-hotmart-creator-study-2024"
+    ]
+  },
+  {
+    "id": "kiwify-platform",
+    "name": "Kiwify",
+    "nodeType": "platform",
+    "country": "Brazil",
+    "region": "National",
+    "userServed": [
+      "creator",
+      "consumer"
+    ],
+    "workflowStage": [
+      "distribution",
+      "monetization"
+    ],
+    "aiCapability": [],
+    "creativeSector": [
+      "social-commerce",
+      "education"
+    ],
+    "brazilSpecificRelevance": "Kiwify is Hotmart's primary domestic competitor for digital product creators. Founded 2020, $39.5M revenue (2023), Y Combinator-backed. Charges lower fees than Hotmart (8.99% + R$2.49 vs. Hotmart's 9.99% + R$1). Focuses on simplified onboarding for courses, ebooks, subscriptions. Shows the digital products infrastructure is competitive and growing.",
+    "usComparison": "Kiwify is a Brazilian-built Gumroad/Teachable competitor. Its rapid growth ($0 to $39.5M in 3 years) and YC backing signals international investor confidence in Brazil's digital creator economy.",
+    "productImplication": "Kiwify's growth demonstrates that Hotmart does not have a monopoly on digital creator infrastructure in Brazil. AI tools targeting this market should integrate with both platforms.",
+    "confidenceLevel": "medium",
+    "sourceIds": [
+      "kiwify-getlatka",
+      "kiwify-pitchbook"
+    ]
+  },
+  {
+    "id": "music-ai-moises",
+    "name": "Music.AI / Moises",
+    "nodeType": "company",
+    "country": "Brazil",
+    "region": "João Pessoa, Paraíba (founded); global operations",
+    "userServed": [
+      "creator",
+      "creative-professional"
+    ],
+    "workflowStage": [
+      "production"
+    ],
+    "aiCapability": [
+      "editing",
+      "generation"
+    ],
+    "creativeSector": [
+      "music"
+    ],
+    "brazilSpecificRelevance": "Music.AI (operating as Moises) was founded in João Pessoa, Paraíba in 2019 — a major global AI company founded outside Brazil's typical São Paulo/Rio tech hubs. 70M global users; Apple App Store iPad App of the Year 2024; USD $50.2M total funding (seed + $40M Series A, Jan 2025). Core product: AI stem separation, vocal isolation, pitch/tempo. New: AI Studio for instrumental generation. Explicitly committed to paying rights-holders whose works are used in training — a direct response to the 'Toda criação tem dono' environment.",
+    "usComparison": "Music.AI/Moises is the leading Brazil-founded AI music company globally. It outperforms U.S.-founded AI music tools (Suno, Udio) in the musician-professional workflow segment by focusing on production tools rather than generation. Its 'musician-first' positioning was adopted specifically in response to Brazil's organised creator rights movement.",
+    "productImplication": "Music.AI proves a Brazil-founded, musician-centered AI company can reach global scale (70M users). The ethical positioning (rights-holder payments, musician-first) is a deliberate competitive strategy — and it works in this market.",
+    "confidenceLevel": "high",
+    "sourceIds": [
+      "music-ai-series-a-2025",
+      "moises-2025-year-review"
+    ]
+  },
+  {
+    "id": "wildlife-studios",
+    "name": "Wildlife Studios",
+    "nodeType": "company",
+    "country": "Brazil",
+    "region": "São Paulo",
+    "userServed": [
+      "consumer"
+    ],
+    "workflowStage": [
+      "production",
+      "distribution"
+    ],
+    "aiCapability": [
+      "generation"
+    ],
+    "creativeSector": [
+      "games"
+    ],
+    "brazilSpecificRelevance": "Wildlife Studios (founded São Paulo, 2011) is Brazil's premier gaming unicorn: $3B valuation (2020), 4.5B+ total game downloads globally, titles including Tennis Clash, Sniper 3D, Zooba, and War Machines. Became Brazil's 11th unicorn in 2019. Demonstrates that Brazilian mobile gaming companies can reach global scale from a São Paulo base.",
+    "usComparison": "Wildlife is the closest Brazilian equivalent to U.S. mobile gaming companies like King (Candy Crush) or Jam City — a mobile-first studio with global reach founded in an emerging market.",
+    "productImplication": "Wildlife's existence establishes a talent pipeline and investment ecosystem aspiration for the 1,042 smaller Brazilian studios. It also sets expectations for mobile quality in the Brazilian market.",
+    "confidenceLevel": "high",
+    "sourceIds": [
+      "wildlife-contxto-unicorn"
+    ]
+  },
+  {
+    "id": "toda-criacao-campaign",
+    "name": "'Toda criação tem dono. Quem usa, paga.' Campaign",
+    "nodeType": "opportunity",
+    "country": "Brazil",
+    "region": "National",
+    "userServed": [
+      "creator",
+      "creative-professional"
+    ],
+    "workflowStage": [
+      "monetization"
+    ],
+    "aiCapability": [],
+    "creativeSector": [
+      "music"
+    ],
+    "brazilSpecificRelevance": "Campaign launched by UBC (União Brasileira de Compositores) and Pro-Música Brasil with signatories including Caetano Veloso and Marisa Monte. Core demand: AI tools must disclose training data; rights-holders can authorize/prohibit; compensation must flow from commercial AI use. Led to copyright chapter being included in PL 2338/2023. Slogan: 'Every creation has an owner. Whoever uses it, pays.' Documented concrete harm: 'Beijo, Blues e Poesia' had AI-generated vocals added to YouTube, causing economic loss to rights-holders.",
+    "usComparison": "More organised and higher-profile than any single U.S. music industry AI response. Brazilian artists engaged directly with senators; the campaign is credited with getting copyright provisions into the AI bill.",
+    "productImplication": "This campaign defines the political and cultural environment for AI music tools in Brazil. Products that align with its principles (disclosure, opt-out, compensation) have institutional and reputational tailwind. Products that don't face organised opposition.",
+    "confidenceLevel": "high",
+    "sourceIds": [
+      "toda-criacao-campaign-billboard",
+      "pro-musica-campaign-page",
+      "cisac-senate-approval"
+    ]
+  },
+  {
+    "id": "dublagem-viva-movement",
+    "name": "'Dublagem Viva' Movement",
+    "nodeType": "opportunity",
+    "country": "Brazil",
+    "region": "National",
+    "userServed": [
+      "creative-professional"
+    ],
+    "workflowStage": [
+      "production"
+    ],
+    "aiCapability": [],
+    "creativeSector": [
+      "audiovisual"
+    ],
+    "brazilSpecificRelevance": "Campaign by Brazilian dubbing professionals against AI voice cloning, launched late 2023/early 2024. Collected nearly 100,000 signatures. Endorsed by Brazil's Culture Ministry Copyright Secretariat. Part of an international coalition (United Voice Artists, 20+ countries). Core demands: prohibition on AI reproducing actors' voices without consent; compliance with Copyright Law 9610/98. Provisions embedded in PL 2338/2023.",
+    "usComparison": "Predates or is concurrent with SAG-AFTRA AI provisions in their 2023 contract. Brazil's campaign was independent of any guild structure — organised by professionals directly, not through a union bargaining process.",
+    "productImplication": "Voice AI tools (dubbing, voice cloning, synthetic narration) entering Brazil need explicit consent, attribution, and — under the pending PL 2338/2023 — compensation frameworks. This is not optional; it is politically enforced.",
+    "confidenceLevel": "high",
+    "sourceIds": [
+      "dublagem-viva-ids-2024",
+      "dublagem-viva-btlaw",
+      "dublagem-viva-irglobal"
+    ]
+  },
+  {
+    "id": "pl-2338-2023-ai-bill",
+    "name": "PL 2338/2023 — Brazil's AI Regulation Bill",
+    "nodeType": "opportunity",
+    "country": "Brazil",
+    "region": "National",
+    "userServed": [
+      "creator",
+      "creative-professional",
+      "institution"
+    ],
+    "workflowStage": [
+      "production",
+      "distribution",
+      "monetization"
+    ],
+    "aiCapability": [
+      "generation"
+    ],
+    "creativeSector": [
+      "music",
+      "audiovisual",
+      "advertising",
+      "design",
+      "publishing"
+    ],
+    "brazilSpecificRelevance": "Approved by the Brazilian Senate on December 10, 2024. Currently under review by a Special Committee in the Chamber of Deputies (as of April 2026). Key copyright provisions: (1) AI developers must disclose which copyrighted works were used in training; (2) creators have right to prohibit use of their works for AI training; (3) regulatory body will establish a platform for creators and AI developers to negotiate remuneration. Stricter than EU AI Act on copyright. Non-compliance penalty: fines up to R$50M or 2% of revenue.",
+    "usComparison": "More protective of creator rights than EU AI Act (which requires transparency but not payment). Stricter than Japan (which has broad AI training exemptions). The payment licensing mechanism has no direct U.S. equivalent under current law.",
+    "productImplication": "AI products operating in Brazil are in a 12–24 month regulatory limbo. Compliance architecture must be modular. Products that proactively build training data disclosure, opt-out, and creator remuneration systems will have a structural compliance advantage when the bill passes.",
+    "confidenceLevel": "high",
+    "sourceIds": [
+      "cisac-senate-approval",
+      "data-privacy-brasil-analysis",
+      "loc-brazil-ai-bill",
+      "brazil-ai-act-tracker"
+    ]
+  },
+  {
+    "id": "conar-brazil",
+    "name": "CONAR — Conselho Nacional de Autorregulamentação Publicitária",
+    "nodeType": "institution",
+    "country": "Brazil",
+    "region": "National",
+    "userServed": [
+      "creative-professional",
+      "institution"
+    ],
+    "workflowStage": [
+      "distribution"
+    ],
+    "aiCapability": [],
+    "creativeSector": [
+      "advertising",
+      "social-commerce"
+    ],
+    "brazilSpecificRelevance": "Brazil's advertising self-regulatory body. Issued Digital Influencer Advertising Guidelines in March 2021 requiring #publicidade disclosure for all sponsored influencer content. The Elis Regina deepfake case (2023) established consent-from-heirs as the operative standard for AI-generated likeness in advertising. CONAR actively investigates complaints and can require campaign amendment or suspension.",
+    "usComparison": "CONAR has stronger enforcement authority than the FTC for advertising specifically — it can move faster than a regulator and its decisions are industry-binding. The consent-from-heirs precedent from the Elis Regina case is more explicit than any U.S. equivalent.",
+    "productImplication": "AI advertising tools must build in CONAR-compliant consent flows (for likeness use) and #publicidade auto-tagging (for influencer marketing). Non-compliance creates liability for both the tool provider and the brand/creator.",
+    "confidenceLevel": "high",
+    "sourceIds": [
+      "conar-influencer-guidelines-2021",
+      "conar-elis-regina-case"
+    ]
+  },
+  {
+    "id": "abragames-brazil",
+    "name": "Abragames — Associação Brasileira das Desenvolvedoras de Games",
+    "nodeType": "institution",
+    "country": "Brazil",
+    "region": "National",
+    "userServed": [
+      "creative-professional",
+      "institution"
+    ],
+    "workflowStage": [
+      "production"
+    ],
+    "aiCapability": [],
+    "creativeSector": [
+      "games"
+    ],
+    "brazilSpecificRelevance": "Abragames publishes the National Survey of Brazil's Games Industry (2nd edition, 2023 data): 1,042 studios, 13,225 professionals, USD $251.6M in revenues. Runs the Brazil Games export program with Apex-Brasil. Co-organises BIG Festival (now Gamescom Latam) — Latin America's largest indie games competition.",
+    "usComparison": "Analogous to ESA (Entertainment Software Association) but focused on development rather than publishing. More indie/SME-focused than ESA's large-publisher orientation.",
+    "productImplication": "Abragames is the primary institutional entry point for AI tools targeting Brazilian game developers. Developer relations programs that work through Abragames reach the full 1,042-studio ecosystem.",
+    "confidenceLevel": "high",
+    "sourceIds": [
+      "abragames-national-survey-2023"
+    ]
+  },
+  {
+    "id": "folha-openai-case-2024",
+    "name": "Folha de S.Paulo v. OpenAI (2025)",
+    "nodeType": "opportunity",
+    "country": "Brazil",
+    "region": "São Paulo",
+    "userServed": [
+      "institution"
+    ],
+    "workflowStage": [
+      "production"
+    ],
+    "aiCapability": [
+      "generation"
+    ],
+    "creativeSector": [
+      "publishing"
+    ],
+    "brazilSpecificRelevance": "Filed August 20, 2025 — Brazil's first generative AI copyright lawsuit. Folha alleges OpenAI used paywalled journalistic content for ChatGPT training without authorization, and that ChatGPT summaries undermine Folha's subscription model. Case is proceeding under Lei 9.610/98 (Brazilian Copyright Law). Settled via a commercial content agreement with OpenAI, announced 25 May 2026, which ended the suit before any ruling on AI training data liability.",
+    "usComparison": "Analogous to U.S. publisher lawsuits (NYT v. OpenAI), but proceeding under Brazilian copyright law, which has no explicit AI exception. Brazilian courts have no binding precedent to follow — the judge must apply existing authorship doctrine to novel facts.",
+    "productImplication": "The settlement leaves training data liability in Brazil untested in court ahead of PL 2338/2023. Any AI product using Brazilian-language content for training needs to maintain defensible provenance documentation.",
+    "confidenceLevel": "high",
+    "sourceIds": [
+      "folha-openai-daniel-law",
+      "folha-openai-kluwer",
+      "latam-journalism-review-folha",
+      "folha-openai-settlement-poder360-2026"
+    ]
+  },
+  {
+    "id": "chatgpt-brazil",
+    "name": "ChatGPT",
+    "nodeType": "tool",
+    "country": "Global",
+    "userServed": [
+      "creator",
+      "consumer",
+      "brand",
+      "agency",
+      "creative-professional"
+    ],
+    "workflowStage": [
+      "ideation",
+      "production",
+      "editing",
+      "publishing",
+      "operations"
+    ],
+    "aiCapability": [
+      "generation",
+      "editing",
+      "automation"
+    ],
+    "creativeSector": [
+      "advertising",
+      "publishing",
+      "education",
+      "design",
+      "audiovisual",
+      "social-commerce"
+    ],
+    "brazilSpecificRelevance": "Brazil ranks third globally for ChatGPT adoption with approximately 5% of global web traffic, and 96% of Brazilian marketing professionals report intending to use AI tools — making ChatGPT the de facto entry point for AI-assisted creative work across virtually every Brazilian creative sector.",
+    "usComparison": "U.S. ChatGPT adoption skews towards white-collar knowledge workers; in Brazil, adoption cuts across formal and informal creators, small business owners, and students, with Portuguese-language prompting a primary use case that the model supports reasonably but not perfectly.",
+    "productImplication": "Any AI product entering the Brazilian creative market competes with ChatGPT as the default 'AI tool' in creators' mental model; differentiation requires workflow integration or genre/language specificity that ChatGPT's generalist design cannot match.",
+    "confidenceLevel": "medium",
+    "sourceIds": [
+      "02-electroiq-chatgpt-stats-2025",
+      "02-hubspot-ai-brasil-marketing"
+    ]
+  },
+  {
+    "id": "capcut-brazil",
+    "name": "CapCut",
+    "nodeType": "tool",
+    "country": "Global",
+    "region": "Brazil priority market",
+    "userServed": [
+      "creator",
+      "consumer"
+    ],
+    "workflowStage": [
+      "production",
+      "editing",
+      "publishing"
+    ],
+    "aiCapability": [
+      "editing",
+      "generation",
+      "automation"
+    ],
+    "creativeSector": [
+      "audiovisual",
+      "music",
+      "social-commerce",
+      "advertising"
+    ],
+    "brazilSpecificRelevance": "CapCut is one of Brazil's top Apple App Store download markets and offered AI video generation (including Sora-powered features) in Brazil before many Western markets — a deliberate ByteDance strategy exploiting Brazil's weaker IP enforcement environment and the platform's outsized importance to short-video creators in Northeast and Southeast Brazil.",
+    "usComparison": "CapCut was banned from U.S. app stores in January 2025 due to ByteDance ownership concerns; Brazilian creators face no such restriction and continue to use it as a primary mobile editing tool, creating a divergence in the short-video toolchain between U.S. and Brazilian creators.",
+    "productImplication": "The CapCut-Brazil dynamic illustrates how geopolitical platform risk creates market opportunities: an alternative mobile video editor purpose-built for Brazilian creators (with Pix-native monetisation, Portuguese UI, and Brazilian genre templates) would find an audience among creators who want platform-independent tools.",
+    "confidenceLevel": "medium",
+    "sourceIds": [
+      "02-capcut-statistics-2024",
+      "02-influencermarketinghub-capcut-2024"
+    ]
+  },
+  {
+    "id": "elevenlabs-brazil",
+    "name": "ElevenLabs",
+    "nodeType": "tool",
+    "country": "Global",
+    "userServed": [
+      "creator",
+      "agency",
+      "creative-professional",
+      "brand"
+    ],
+    "workflowStage": [
+      "production",
+      "editing",
+      "localization"
+    ],
+    "aiCapability": [
+      "generation",
+      "localization",
+      "editing"
+    ],
+    "creativeSector": [
+      "audiovisual",
+      "education",
+      "publishing",
+      "advertising"
+    ],
+    "brazilSpecificRelevance": "ElevenLabs supports Brazilian Portuguese voice generation and cloning, enabling Brazilian creators to produce dubbing, voiceover, and podcast content at scale — a high-value capability in a market where video dubbing and educational audio content are major creator revenue streams.",
+    "usComparison": "In the U.S., ElevenLabs is used primarily for podcast production and accessibility tools; in Brazil, its highest-value use case is likely Portuguese-language dubbing and course narration, where the cost of human voice talent is a significant barrier for independent creators.",
+    "productImplication": "Voice AI for Brazilian Portuguese localisation is an under-served product category; ElevenLabs addresses it globally but a Brazil-native voice AI tuned to regional accents (paulistano, carioca, nordestino) and creator-specific workflows could differentiate meaningfully.",
+    "confidenceLevel": "medium",
+    "sourceIds": [
+      "02-hubspot-ai-brasil-marketing"
+    ]
+  },
+  {
+    "id": "monetizze-platform",
+    "name": "Monetizze",
+    "nodeType": "platform",
+    "country": "Brazil",
+    "userServed": [
+      "creator",
+      "brand",
+      "consumer"
+    ],
+    "workflowStage": [
+      "monetization",
+      "distribution",
+      "analytics",
+      "operations"
+    ],
+    "aiCapability": [
+      "analytics",
+      "automation"
+    ],
+    "creativeSector": [
+      "social-commerce",
+      "education",
+      "publishing"
+    ],
+    "brazilSpecificRelevance": "Monetizze differentiated from Hotmart and Eduzz by enabling sales of physical products alongside digital goods, serving Brazilian creators who blend infoproducts with physical merchandise — a common pattern in the Brazilian creator economy where audience trust built on content is monetised through branded physical goods.",
+    "productImplication": "The physical+digital blended creator business model is more common in Brazil than U.S. creator tool assumptions suggest; AI product teams should not assume a clean digital-only creator workflow and should account for inventory, logistics, and physical product operations in any creator operations tool.",
+    "confidenceLevel": "medium",
+    "sourceIds": [
+      "02-instaninja-creator-platforms-2026"
+    ]
+  },
+  {
+    "id": "adobe-firefly-brazil",
+    "name": "Adobe Firefly",
+    "nodeType": "tool",
+    "country": "Global",
+    "userServed": [
+      "creative-professional",
+      "agency",
+      "brand",
+      "creator"
+    ],
+    "workflowStage": [
+      "ideation",
+      "production",
+      "editing"
+    ],
+    "aiCapability": [
+      "generation",
+      "editing",
+      "automation"
+    ],
+    "creativeSector": [
+      "advertising",
+      "design",
+      "audiovisual",
+      "publishing"
+    ],
+    "brazilSpecificRelevance": "Adobe Firefly is the primary enterprise-tier AI creative tool for Brazilian advertising agencies and large brands, where Adobe's existing Creative Cloud penetration gives Firefly an institutional distribution advantage — but dollar-denominated Creative Cloud pricing (~$55/month) puts it out of reach for the majority of independent Brazilian creators.",
+    "usComparison": "In the U.S., Firefly competes on quality and workflow integration with Midjourney and DALL-E; in Brazil, its primary competitive dynamic is against Canva's free tier — most independent Brazilian creators use Canva because Firefly's price point is prohibitive at current BRL/USD exchange rates.",
+    "productImplication": "Adobe's pricing structure effectively segments the Brazilian market into two non-competing tiers: agency/enterprise (Firefly) and independent creator (Canva) — creating a gap for a mid-tier AI creative tool priced in BRL for the large segment of professional-leaning independent creators who have outgrown Canva but cannot afford Adobe.",
+    "confidenceLevel": "medium",
+    "sourceIds": [
+      "02-hubspot-ai-brasil-marketing"
+    ]
+  },
+  {
+    "id": "distrokid-tunecore-brazil",
+    "name": "DistroKid / TuneCore (music distribution gap)",
+    "nodeType": "opportunity",
+    "country": "Brazil",
+    "userServed": [
+      "creator",
+      "creative-professional"
+    ],
+    "workflowStage": [
+      "publishing",
+      "distribution",
+      "rights-management",
+      "analytics"
+    ],
+    "aiCapability": [
+      "analytics",
+      "rights-management"
+    ],
+    "creativeSector": [
+      "music"
+    ],
+    "brazilSpecificRelevance": "Global music distributors (DistroKid, TuneCore, CD Baby) serve Brazilian independent artists for streaming distribution but do not address ECAD registration, Brazilian performing rights collection, or the complexity of multi-layer royalty flows unique to Brazil — leaving independent artists with a fragmented rights management stack.",
+    "usComparison": "In the U.S., DistroKid + Songtrust covers most independent artist rights needs; in Brazil, artists additionally need ECAD affiliation management for public performance rights, creating a gap that no current tool bridges end-to-end for Brazilian independent creators.",
+    "productImplication": "An AI-powered rights and royalty management tool purpose-built for Brazilian independent artists — integrating streaming distribution, ECAD registration and tracking, and Pix-native royalty payouts — would address a genuine workflow gap with no current incumbent solution.",
+    "confidenceLevel": "medium",
+    "sourceIds": [
+      "02-songtrust-brazil-pay-sources",
+      "02-ids-ecad-streaming-ruling",
+      "02-spotify-brazil-loud-clear-2025"
+    ]
+  },
+  {
+    "id": "brazil-creator-tax-ops-gap",
+    "name": "Creator Business Operations Gap (Brazil)",
+    "nodeType": "opportunity",
+    "country": "Brazil",
+    "userServed": [
+      "creator"
+    ],
+    "workflowStage": [
+      "operations",
+      "monetization",
+      "analytics"
+    ],
+    "aiCapability": [
+      "automation",
+      "analytics"
+    ],
+    "creativeSector": [
+      "music",
+      "audiovisual",
+      "education",
+      "social-commerce",
+      "advertising"
+    ],
+    "brazilSpecificRelevance": "Brazilian creators face a uniquely complex compliance environment: the 2025 tax reform introduced new consumption tax rules affecting content service income; MEI registration carries revenue limits that popular creators quickly exceed; and platform ad revenue from Meta and YouTube is subject to withholding rules that vary by creator legal status — creating a widespread need for AI-assisted creator business operations tools tuned to Brazilian tax law.",
+    "usComparison": "U.S. creator operations tools (Bonsai, HoneyBook, QuickBooks Self-Employed) assume a simpler tax environment; Brazil's multi-tier tax system (federal income tax, ISS/IBS, CSLL, PIS/COFINS), combined with the creator-specific tax reform impact, requires fundamentally different tooling than localised versions of U.S. products.",
+    "productImplication": "The most defensible Brazilian creator operations product is one that treats Brazilian tax complexity as a core feature, not an edge case — automating MEI/CNPJ selection, ECAD royalty tracking, platform withholding reconciliation, and quarterly tax estimates for creators at different revenue tiers.",
+    "confidenceLevel": "medium",
+    "sourceIds": [
+      "02-molina-creator-tax-reform-2025",
+      "02-fgv-creator-economy-2024"
+    ]
+  },
+  {
+    "id": "whatsapp-analytics-blind-spot",
+    "name": "WhatsApp Creator Revenue Analytics Gap",
+    "nodeType": "opportunity",
+    "country": "Brazil",
+    "userServed": [
+      "creator"
+    ],
+    "workflowStage": [
+      "analytics",
+      "monetization",
+      "operations"
+    ],
+    "aiCapability": [
+      "analytics",
+      "automation"
+    ],
+    "creativeSector": [
+      "education",
+      "social-commerce",
+      "audiovisual",
+      "music"
+    ],
+    "brazilSpecificRelevance": "A significant portion of Brazilian creator revenue flows through WhatsApp paid communities via direct Pix transfers — transactions that are entirely invisible to every major creator analytics platform, making it impossible for creators to understand their true revenue, audience retention, or content ROI across their full business.",
+    "usComparison": "U.S. creator analytics tools (Beehiiv, Patreon analytics, YouTube Studio) assume all monetised activity flows through trackable platform APIs; in Brazil, WhatsApp-Pix revenue is off-platform by nature and requires a different data model — one that integrates with bank transaction feeds rather than platform webhooks.",
+    "productImplication": "A creator analytics product for Brazil that ingests Pix transaction data alongside platform API data would give Brazilian creators a unified revenue picture that no current tool provides; this requires Open Banking integration (Brazil's Open Finance framework, launched 2021) which is technically feasible and regulatory-compliant.",
+    "confidenceLevel": "medium",
+    "sourceIds": [
+      "02-communipass-whatsapp-monetization-2026",
+      "02-favikon-brazil-creator-2025"
+    ]
+  },
+  {
+    "id": "brazilian-funk-ai-music-opportunity",
+    "name": "Brazilian Funk / Genre-Native AI Music Opportunity",
+    "nodeType": "opportunity",
+    "country": "Brazil",
+    "userServed": [
+      "creator",
+      "creative-professional"
+    ],
+    "workflowStage": [
+      "ideation",
+      "production"
+    ],
+    "aiCapability": [
+      "generation"
+    ],
+    "creativeSector": [
+      "music",
+      "audiovisual",
+      "social-commerce"
+    ],
+    "brazilSpecificRelevance": "Brazilian funk was the fastest-growing genre on Spotify globally in 2024 (+36%), yet no major AI music generation tool is trained meaningfully on funk carioca, baile funk, or sertanejo — leaving creators in Brazil's largest and fastest-growing music genre without AI production tools that understand their sonic language.",
+    "usComparison": "U.S. AI music tools (Suno, Udio) are trained predominantly on Western pop, hip-hop, and rock datasets; Brazilian genre conventions — funk's 150 BPM bounce and specific drum patterns, sertanejo's viola caipira voicings, forró's baião rhythm — are structurally underrepresented, producing outputs that Brazilian creators describe as sonically 'wrong' for their audience.",
+    "productImplication": "The first AI music production tool trained specifically on Brazilian funk, sertanejo, and forró with genre-correct outputs would have a defensible first-mover position in the world's fastest-growing music market; this requires Brazil-specific training data acquisition — a meaningful but tractable investment.",
+    "confidenceLevel": "medium",
+    "sourceIds": [
+      "02-spotify-brazil-loud-clear-2025",
+      "02-routenote-brazil-spotify-2025"
+    ]
+  },
+  {
+    "id": "multi-platform-short-video-brazil",
+    "name": "Multi-Platform Short Video Publishing (Brazil)",
+    "nodeType": "workflow",
+    "country": "Brazil",
+    "userServed": [
+      "creator"
+    ],
+    "workflowStage": [
+      "publishing",
+      "distribution",
+      "analytics"
+    ],
+    "aiCapability": [
+      "automation",
+      "analytics"
+    ],
+    "creativeSector": [
+      "audiovisual",
+      "social-commerce",
+      "music"
+    ],
+    "brazilSpecificRelevance": "Brazilian short-video creators simultaneously maintain presence on TikTok, Instagram Reels, YouTube Shorts, and Kwai — a four-platform reality that no U.S.-designed publishing tool handles well, and that creates a significant operational burden for creators who must manually reformat, re-caption, and re-upload to each platform.",
+    "usComparison": "U.S. creators typically prioritise TikTok + Instagram Reels as the primary short-video duopoly; Brazil's inclusion of Kwai (strong in Northeast and lower-income demographics where TikTok has weaker penetration) and YouTube Shorts (strong monetisation) creates a distinctly more fragmented publishing workflow.",
+    "productImplication": "A Brazilian-market publishing tool that automates cross-posting to all four short-video platforms with platform-specific formatting (aspect ratio, caption length, hashtag strategy) and consolidated analytics would solve a real daily pain point for any Brazilian creator with more than one active platform.",
+    "confidenceLevel": "medium",
+    "sourceIds": [
+      "02-favikon-brazil-creator-2025",
+      "02-capcut-statistics-2024"
+    ]
+  },
+  {
+    "id": "eduzz-platform",
+    "name": "Eduzz",
+    "nodeType": "platform",
+    "country": "Brazil",
+    "userServed": [
+      "creator",
+      "brand",
+      "consumer"
+    ],
+    "workflowStage": [
+      "publishing",
+      "monetization",
+      "operations",
+      "analytics"
+    ],
+    "aiCapability": [
+      "analytics",
+      "automation"
+    ],
+    "creativeSector": [
+      "education",
+      "social-commerce",
+      "publishing"
+    ],
+    "brazilSpecificRelevance": "Eduzz positions itself as the all-in-one Brazilian creator platform with a strong focus on recurring subscription products — filling a gap between Hotmart's course-centric model and Brazilian creators who need subscription-first membership businesses, a monetisation model that Pix's instant recurring payment capability enables natively.",
+    "productImplication": "Eduzz's success in the subscription segment signals that Brazilian creators are moving beyond one-time course sales towards membership models — an architectural shift that creates demand for AI tools to support subscription content planning, retention analytics, and churn prediction tuned to the Brazilian creator market.",
+    "confidenceLevel": "low",
+    "sourceIds": [
+      "02-instaninja-creator-platforms-2026"
+    ]
+  },
+  {
+    "id": "ecad-ai-rights-gap",
+    "name": "ECAD + AI Music Rights Uncertainty",
+    "nodeType": "policy",
+    "country": "Brazil",
+    "region": "National",
+    "userServed": [
+      "creator",
+      "platform",
+      "brand",
+      "institution"
+    ],
+    "workflowStage": [
+      "rights-management",
+      "publishing",
+      "monetization"
+    ],
+    "aiCapability": [
+      "rights-management"
+    ],
+    "creativeSector": [
+      "music",
+      "audiovisual",
+      "advertising"
+    ],
+    "brazilSpecificRelevance": "A 2025 Santa Catarina state court preliminary injunction ruled that ECAD can collect public performance royalties on AI-generated music, creating immediate legal exposure for any Brazilian business using AI-generated background music — and establishing a precedent that AI music tools operating in Brazil must now account for ECAD compliance.",
+    "usComparison": "In the U.S., AI-generated music copyright status is governed by Copyright Office guidance (currently: no human authorship = no copyright protection); Brazil's ECAD ruling takes the opposite approach, asserting collection rights regardless of authorship origin — a structurally different risk environment for AI music product teams.",
+    "productImplication": "AI music tools deployed in Brazil should include ECAD compliance guidance for business customers, and any B2B AI music product (for advertising, retail, hospitality) must advise Brazilian clients on ECAD licensing exposure — this is a product liability issue, not just a legal one.",
+    "confidenceLevel": "medium",
+    "sourceIds": [
+      "02-ids-ecad-ai-ruling-2025",
+      "02-ids-ecad-streaming-ruling"
+    ]
+  },
+  {
+    "id": "open-finance-creator-opportunity",
+    "name": "Brazilian Open Finance for Creator Analytics",
+    "nodeType": "opportunity",
+    "country": "Brazil",
+    "region": "National",
+    "userServed": [
+      "creator"
+    ],
+    "workflowStage": [
+      "analytics",
+      "operations",
+      "monetization"
+    ],
+    "aiCapability": [
+      "analytics",
+      "automation"
+    ],
+    "creativeSector": [
+      "music",
+      "audiovisual",
+      "education",
+      "social-commerce"
+    ],
+    "brazilSpecificRelevance": "Brazil's Open Finance framework (launched 2021, expanded 2023) gives consumers the right to share their bank transaction data with third parties — creating a legal and technical pathway for creator analytics tools to ingest Pix income data from bank feeds, enabling the first true unified creator revenue dashboard for Brazil.",
+    "productImplication": "A creator analytics startup in Brazil could use Open Finance APIs to build a revenue aggregator that unifies Pix direct payments, platform payouts (YouTube, Spotify, Hotmart), and brand deal income in a single dashboard — a product that is technically impossible in the U.S. without equivalent open banking infrastructure.",
+    "confidenceLevel": "medium",
+    "sourceIds": [
+      "02-fgv-creator-economy-2024",
+      "02-molina-creator-tax-reform-2025"
+    ]
+  },
+  {
+    "id": "03-anpd-regulator",
+    "name": "ANPD — Autoridade Nacional de Proteção de Dados",
+    "nodeType": "institution",
+    "country": "Brazil",
+    "userServed": [
+      "platform",
+      "creator",
+      "institution"
+    ],
+    "workflowStage": [
+      "rights-management",
+      "operations"
+    ],
+    "aiCapability": [
+      "rights-management"
+    ],
+    "creativeSector": [
+      "music",
+      "audiovisual",
+      "publishing",
+      "advertising"
+    ],
+    "brazilSpecificRelevance": "The ANPD is the enforcement body for LGPD — Brazil's comprehensive data protection law. For AI products operating in Brazil, ANPD guidance shapes whether scraping creator content for training is legally defensible. Unlike the U.S. (no federal data regulator), every AI company handling Brazilian personal data must account for ANPD's evolving interpretations.",
+    "usComparison": "No direct U.S. equivalent. The FTC plays a partial analogous role on unfair data practices but lacks LGPD's comprehensive mandate. ANPD's authority is closer to EU data protection authorities.",
+    "productImplication": "AI product teams must monitor ANPD publications — particularly any formal guidance on AI training data, automated decision-making, and generative AI. Non-compliance with LGPD carries administrative fines up to 2% of Brazil revenue.",
+    "confidenceLevel": "high",
+    "evidenceStatus": "validated-claim",
+    "lastReviewed": "2026-04-29",
+    "sourceIds": [
+      "03-lgpd-lei-13709",
+      "03-anpd-regulamento-2023"
+    ]
+  },
+  {
+    "id": "03-ecad-institution",
+    "name": "ECAD — Escritório Central de Arrecadação e Distribuição",
+    "nodeType": "institution",
+    "country": "Brazil",
+    "userServed": [
+      "creator",
+      "platform",
+      "institution"
+    ],
+    "workflowStage": [
+      "rights-management",
+      "monetization"
+    ],
+    "aiCapability": [
+      "rights-management"
+    ],
+    "creativeSector": [
+      "music"
+    ],
+    "brazilSpecificRelevance": "ECAD holds a legal monopoly on public performance licensing in Brazil — streaming platforms must pay ECAD on top of their direct label deals (settled by STJ, 2023). A 2025 state court preliminary injunction extended this to AI-generated music, but is not nationally binding. ECAD has no public API; third-party product integration would require a direct commercial agreement with ECAD itself.",
+    "usComparison": "ASCAP, BMI, and SESAC are the U.S. equivalents — but they compete. Brazil's ECAD monopoly concentrates both rights management power and governance controversy in a single institution.",
+    "productImplication": "Music AI products in Brazil must account for ECAD's role — but should treat ECAD as a signal of Brazil's rights management culture, not a solved product integration. The AI-music preliminary injunction means the legal landscape for AI-generated music performance is actively unsettled.",
+    "confidenceLevel": "medium",
+    "evidenceStatus": "risk-constraint",
+    "lastReviewed": "2026-04-29",
+    "sourceIds": [
+      "03-ids-ecad-streaming-stj-2023",
+      "03-ids-ecad-ai-injunction-2025",
+      "03-ecad-relatorio-2024"
+    ],
+    "whatWouldChangeThis": "Legal review confirming a settled development around ECAD AI enforcement would change this from background signal to actionable infrastructure."
+  },
+  {
+    "id": "03-toda-criacao-campaign",
+    "name": "Toda Criação Campaign",
+    "nodeType": "institution",
+    "country": "Brazil",
+    "userServed": [
+      "creator"
+    ],
+    "workflowStage": [
+      "rights-management"
+    ],
+    "aiCapability": [
+      "attribution"
+    ],
+    "creativeSector": [
+      "music",
+      "audiovisual",
+      "publishing",
+      "advertising"
+    ],
+    "brazilSpecificRelevance": "Toda Criação ('Every creation has an owner') is a Brazilian creator coalition campaign launched in 2024 and backed by CISAC, uniting major artists including Caetano Veloso and Marisa Monte. It explicitly frames AI as a threat to attribution, dignity, and economic participation — and directly influenced the creator-protection provisions in the Senate version of PL 2338/2023. This campaign is the clearest evidence that Brazil's AI-and-creators discourse centers different values than the U.S.",
+    "productImplication": "The Toda Criação campaign signals that Brazilian creators and their institutions are organised, vocal, and politically effective on AI rights. Products that position themselves as supporting creator attribution and economic participation will find a receptive audience and potentially more favourable regulatory treatment.",
+    "confidenceLevel": "high",
+    "evidenceStatus": "validated-claim",
+    "lastReviewed": "2026-04-29",
+    "sourceIds": [
+      "03-toda-criacao-campaign-billboard-2024",
+      "03-cisac-senate-approval-2024",
+      "03-cisac-brazil-coalition-2024"
+    ]
+  },
+  {
+    "id": "03-dublagem-viva-movement",
+    "name": "Dublagem Viva Movement",
+    "nodeType": "institution",
+    "country": "Brazil",
+    "userServed": [
+      "creator"
+    ],
+    "workflowStage": [
+      "rights-management",
+      "production"
+    ],
+    "aiCapability": [
+      "attribution"
+    ],
+    "creativeSector": [
+      "audiovisual"
+    ],
+    "brazilSpecificRelevance": "Dublagem Viva is a Brazilian voice actor campaign launched in early 2024 demanding regulation of AI voice cloning. Brazil has one of the world's largest dubbing industries — major international productions are routinely dubbed into Brazilian Portuguese with dedicated voice casts. AI voice cloning threatens this established professional ecosystem in a way that has no direct U.S. parallel given the dominance of English originals there.",
+    "productImplication": "AI voice generation and cloning tools face organised professional opposition in Brazil's audiovisual sector. Products targeting the Brazilian dubbing or voiceover market must address consent and attribution proactively or risk legal and reputational exposure.",
+    "confidenceLevel": "high",
+    "evidenceStatus": "validated-claim",
+    "lastReviewed": "2026-04-29",
+    "sourceIds": [
+      "03-dublagem-viva-ids-2024",
+      "03-sindicato-dubladores-ai-campaign-2024"
+    ]
+  },
+  {
+    "id": "03-folha-openai-case",
+    "name": "Folha de S.Paulo v. OpenAI",
+    "nodeType": "institution",
+    "country": "Brazil",
+    "userServed": [
+      "institution"
+    ],
+    "workflowStage": [
+      "rights-management"
+    ],
+    "aiCapability": [
+      "rights-management"
+    ],
+    "creativeSector": [
+      "publishing"
+    ],
+    "brazilSpecificRelevance": "Brazil's first generative AI copyright dispute — Folha de S.Paulo (Brazil's largest newspaper) filed a copyright claim against OpenAI alleging unauthorized use of its journalism to train AI models. Filed in August 2025 and settled via a commercial agreement announced 25 May 2026, so there was no Brazilian court ruling on whether AI training on scraped published content constitutes copyright infringement under Lei 9.610/1998.",
+    "productImplication": "The Folha v. OpenAI settlement leaves the Brazilian AI training data landscape without a court ruling. Any AI product that trained on scraped Brazilian content should keep its provenance documentation defensible.",
+    "confidenceLevel": "medium",
+    "evidenceStatus": "open-question",
+    "lastReviewed": "2026-04-29",
+    "sourceIds": [
+      "03-folha-openai-daniel-law-2024",
+      "folha-openai-settlement-poder360-2026"
+    ]
+  },
+  {
+    "id": "03-mei-creator-infrastructure",
+    "name": "MEI Legal Framework for Creator Formalisation",
+    "nodeType": "policy",
+    "country": "Brazil",
+    "userServed": [
+      "creator"
+    ],
+    "workflowStage": [
+      "monetization",
+      "operations"
+    ],
+    "aiCapability": [],
+    "creativeSector": [
+      "music",
+      "audiovisual",
+      "advertising",
+      "publishing",
+      "social-commerce"
+    ],
+    "brazilSpecificRelevance": "Brazil's MEI (Microempreendedor Individual) registration framework is the legal backbone of creator economy formalisation. With over 15 million MEI registrants, it represents the primary route through which informal creators access CNPJ, nota fiscal capability, and basic social security. Creator AI tools must accommodate MEI-level users — assuming full business infrastructure misses the majority of the market.",
+    "usComparison": "No U.S. equivalent. U.S. creator tools assume LLC or sole proprietorship structures with bank accounts and EINs. Brazil's MEI system is simpler to access but more constrained in what it permits.",
+    "productImplication": "Creator tools for Brazil should be designed around MEI-level users: no assumption of corporate bank accounts, nota fiscal support built-in, and sensitivity to the income cap that limits how much MEI holders can earn before needing to restructure.",
+    "confidenceLevel": "high",
+    "evidenceStatus": "validated-claim",
+    "lastReviewed": "2026-04-29",
+    "sourceIds": [
+      "03-ibge-mei-data-2023",
+      "03-molina-tax-reform-creators-2025"
+    ]
+  },
+  {
+    "id": "04-whatsapp-brazil",
+    "name": "WhatsApp",
+    "nodeType": "platform",
+    "country": "Brazil",
+    "userServed": [
+      "consumer",
+      "creator",
+      "brand"
+    ],
+    "workflowStage": [
+      "distribution",
+      "monetization",
+      "operations"
+    ],
+    "aiCapability": [
+      "automation"
+    ],
+    "creativeSector": [
+      "social-commerce",
+      "education",
+      "publishing"
+    ],
+    "brazilSpecificRelevance": "Brazil is WhatsApp's largest market with ~147M users (2024), and the platform functions as a primary business and creator communication layer — not merely a messaging app. Creators use WhatsApp groups and broadcast lists for community management, course delivery, customer service, and direct Pix payment coordination in ways that have no U.S. equivalent.",
+    "usComparison": "In the U.S., iMessage and SMS are the dominant personal messaging tools; WhatsApp has ~80M U.S. users concentrated in immigrant communities. In Brazil, WhatsApp is universal across income classes, ages, and regions — the default channel for both personal and commercial communication.",
+    "productImplication": "AI products that ignore WhatsApp as a distribution and customer-service channel will miss the primary touchpoint between Brazilian creators and their audiences; WhatsApp Business API integration is a stronger go-to-market path than standalone app distribution for many creator tool categories.",
+    "confidenceLevel": "high",
+    "evidenceStatus": "validated-claim",
+    "lastReviewed": "2026-04-29",
+    "whatWouldChangeThis": "Evidence that a competing messaging platform had achieved comparable penetration across income classes; or BCB data showing WhatsApp-linked payment behaviour declining.",
+    "sourceIds": [
+      "04-datareportal-brazil-2025",
+      "04-statista-whatsapp-brazil-2025",
+      "04-meta-brazil-business-2024"
+    ]
+  },
+  {
+    "id": "04-pix-payment-rail",
+    "name": "Pix",
+    "nodeType": "monetization-rail",
+    "country": "Brazil",
+    "userServed": [
+      "consumer",
+      "creator",
+      "brand"
+    ],
+    "workflowStage": [
+      "monetization"
+    ],
+    "aiCapability": [],
+    "creativeSector": [
+      "social-commerce",
+      "music",
+      "audiovisual",
+      "education"
+    ],
+    "brazilSpecificRelevance": "Pix processed 6.7 billion transactions totaling R$24.9 trillion in 2024, with ~155M registered users — roughly 70% of Brazil's adult population. It is instant, free for individuals, and available 24/7 including weekends, making it the dominant payment rail for informal creator income. Creators receive direct fan payments, course fees, and brand micropayments via Pix in ways that are structurally invisible to platform analytics.",
+    "usComparison": "The U.S. has no equivalent: Venmo, Zelle, and CashApp are fragmented, fee-bearing for some use cases, and not universally adopted. Pix achieved in 3 years what the U.S. payments ecosystem has not achieved in a decade.",
+    "productImplication": "Any Brazil creator tool that handles payments must treat Pix as a first-class integration; products that only support Stripe or credit card will structurally exclude the majority of Brazilian creator transactions, especially in the informal economy.",
+    "confidenceLevel": "high",
+    "evidenceStatus": "validated-claim",
+    "lastReviewed": "2026-04-29",
+    "whatWouldChangeThis": "BCB data showing Pix adoption declining or a competing instant payment rail achieving comparable adoption; evidence that creator-specific Pix transaction volume is negligible compared to P2P family transfers.",
+    "sourceIds": [
+      "04-bcb-pix-annual-2024",
+      "04-bcb-pix-segmentacao-2024",
+      "04-banco-inter-pix-commerce-2024"
+    ]
+  },
+  {
+    "id": "04-youtube-brazil",
+    "name": "YouTube",
+    "nodeType": "platform",
+    "country": "Brazil",
+    "userServed": [
+      "consumer",
+      "creator",
+      "brand"
+    ],
+    "workflowStage": [
+      "distribution",
+      "monetization",
+      "publishing"
+    ],
+    "aiCapability": [
+      "recommendation",
+      "analytics"
+    ],
+    "creativeSector": [
+      "audiovisual",
+      "music",
+      "education",
+      "social-commerce"
+    ],
+    "brazilSpecificRelevance": "Brazil has ~144M YouTube users (2024), making it one of the top three markets globally. YouTube is both the dominant long-form video platform AND a primary music consumption channel — many Brazilians use YouTube as a free Spotify alternative. YouTube's monetisation program (AdSense) is among the most accessible platform revenue paths for Brazilian creators, with BRL payouts and a lower subscription-price barrier than Spotify.",
+    "usComparison": "In the U.S., YouTube competes with Netflix, Hulu, and TikTok for video consumption. In Brazil, YouTube is often the default video platform across age groups, particularly for music videos, educational content, and reaction/commentary genres where it significantly outperforms global benchmarks.",
+    "productImplication": "AI video production tools targeting Brazil must treat YouTube optimisation (thumbnails, chapters, descriptions in Portuguese) as a primary output target; the platform's dual role as video and music distribution makes it a higher-priority integration than in U.S.-centric tool design.",
+    "confidenceLevel": "high",
+    "evidenceStatus": "validated-claim",
+    "lastReviewed": "2026-04-29",
+    "whatWouldChangeThis": "TikTok or Instagram Reels surpassing YouTube in total time-spent among Brazilian users; or YouTube significantly restricting creator monetisation access in Brazil.",
+    "sourceIds": [
+      "04-datareportal-brazil-2025",
+      "04-youtube-culture-trends-brazil-2024"
+    ]
+  },
+  {
+    "id": "04-instagram-brazil",
+    "name": "Instagram",
+    "nodeType": "platform",
+    "country": "Brazil",
+    "userServed": [
+      "consumer",
+      "creator",
+      "brand"
+    ],
+    "workflowStage": [
+      "distribution",
+      "monetization",
+      "publishing"
+    ],
+    "aiCapability": [
+      "recommendation",
+      "analytics"
+    ],
+    "creativeSector": [
+      "social-commerce",
+      "fashion",
+      "advertising",
+      "audiovisual"
+    ],
+    "brazilSpecificRelevance": "Brazil has ~114M Instagram users (2024), making it the second or third largest market globally. Instagram functions as both a discovery platform and a direct commerce channel — Brazilian creators use DMs for customer service, Stories for flash sales coordinated with Pix payment links, and Reels for distribution. The platform's social commerce integration is more behaviourally embedded in Brazil than in the U.S. due to the absence of robust formal e-commerce infrastructure for small creators.",
+    "usComparison": "U.S. Instagram use is heavily oriented towards content consumption and brand advertising. In Brazil, Instagram functions more frequently as a transactional layer — creators negotiate brand deals in DMs, announce product drops in Stories, and direct fans to Pix payment instructions via bio links.",
+    "productImplication": "Creator tools must account for Instagram DM workflows as a legitimate business communication channel; AI assistants that manage Instagram DM volume (brand inquiry filtering, customer service automation) address a real pain point that U.S.-designed tools overlook.",
+    "confidenceLevel": "high",
+    "evidenceStatus": "validated-claim",
+    "lastReviewed": "2026-04-29",
+    "whatWouldChangeThis": "Meta restricting third-party Instagram DM API access; or a competing platform displacing Instagram for creator-commerce workflows in Brazil.",
+    "sourceIds": [
+      "04-datareportal-brazil-2025",
+      "04-meta-brazil-business-2024",
+      "04-restofworld-brazil-creators-2025"
+    ]
+  },
+  {
+    "id": "04-tiktok-brazil",
+    "name": "TikTok",
+    "nodeType": "platform",
+    "country": "Brazil",
+    "userServed": [
+      "consumer",
+      "creator",
+      "brand"
+    ],
+    "workflowStage": [
+      "distribution",
+      "monetization",
+      "publishing"
+    ],
+    "aiCapability": [
+      "recommendation",
+      "editing",
+      "generation"
+    ],
+    "creativeSector": [
+      "audiovisual",
+      "music",
+      "social-commerce",
+      "advertising"
+    ],
+    "brazilSpecificRelevance": "TikTok has ~98M Brazilian users (2024), the fourth-largest market globally. It is the dominant short-video discovery platform for urban audiences aged 18–34. TikTok's Creator Fund and TikTok Shop are active in Brazil, though monetisation rates are lower than YouTube and the platform is under regulatory scrutiny from Senado Federal. Unlike in the U.S., TikTok faces no ban risk in Brazil as of 2025.",
+    "usComparison": "TikTok was banned from U.S. federal devices in 2023 and faced app store removal in January 2025; Brazilian creators have no such regulatory exposure. However, TikTok's Brazilian market share is more constrained than in the U.S. due to Kwai's presence in lower-income demographics.",
+    "productImplication": "Short-video AI tools for Brazil must be multi-platform by design; TikTok-only optimisation misses significant creator audiences on YouTube Shorts, Instagram Reels, and Kwai.",
+    "confidenceLevel": "high",
+    "evidenceStatus": "validated-claim",
+    "lastReviewed": "2026-04-29",
+    "whatWouldChangeThis": "Brazilian regulatory action against TikTok; or Kwai surpassing TikTok in overall Brazilian user base.",
+    "sourceIds": [
+      "04-datareportal-brazil-2025",
+      "04-wearesocial-global-2025"
+    ]
+  },
+  {
+    "id": "04-kwai-brazil",
+    "name": "Kwai (Kuaishou Brazil)",
+    "nodeType": "platform",
+    "country": "Brazil",
+    "region": "Northeast Brazil priority",
+    "userServed": [
+      "consumer",
+      "creator"
+    ],
+    "workflowStage": [
+      "distribution",
+      "monetization"
+    ],
+    "aiCapability": [
+      "recommendation",
+      "editing"
+    ],
+    "creativeSector": [
+      "audiovisual",
+      "music",
+      "social-commerce"
+    ],
+    "brazilSpecificRelevance": "Kwai (Kuaishou's Brazil-market brand) has an estimated 45–60M Brazilian users, with disproportionate concentration in Northeast Brazil (Bahia, Ceará, Pernambuco, Maranhão) and among lower-income demographics (Classes C, D, E) that TikTok has not penetrated. Kwai explicitly pursued this underserved segment as a deliberate market-entry strategy. Creator monetisation on Kwai occurs primarily through virtual gifts in live streams and the Kwai Creator Fund — not through brand deals, which remain rare on the platform.",
+    "usComparison": "Kwai has no meaningful U.S. presence. It is a Brazil-specific platform differentiation — there is no U.S. equivalent of a major short-video platform specifically dominant in lower-income, non-metro demographics.",
+    "productImplication": "Creator tools that optimise only for TikTok and Instagram Reels will systematically miss Kwai's audience — which is specifically the lower-income, non-metro segment fastest-growing in Brazilian creator participation. Kwai integration is most valuable for tools targeting working-class creators, not professional creators in São Paulo or Rio.",
+    "confidenceLevel": "medium",
+    "evidenceStatus": "emerging-hypothesis",
+    "lastReviewed": "2026-04-29",
+    "whatWouldChangeThis": "Independent audited user data or qualitative validation of Kwai usage among specific creator segments would change this. Company-reported figures should not be treated as audited market share.",
+    "sourceIds": [
+      "04-restofworld-kwai-brazil-2024",
+      "04-kuaishou-investor-report-2024"
+    ]
+  },
+  {
+    "id": "04-spotify-brazil",
+    "name": "Spotify Brazil",
+    "nodeType": "platform",
+    "country": "Brazil",
+    "userServed": [
+      "consumer",
+      "creator"
+    ],
+    "workflowStage": [
+      "distribution",
+      "monetization"
+    ],
+    "aiCapability": [
+      "recommendation",
+      "analytics"
+    ],
+    "creativeSector": [
+      "music"
+    ],
+    "brazilSpecificRelevance": "Brazil is Spotify's third-largest market globally, with Brazilian artists earning $281M in royalties in 2024 (+31% YoY). However, the majority of Brazilian Spotify users are on the free ad-supported tier — a reflection of pricing sensitivity at ~R$22/month for individual plans. Brazilian genres (sertanejo, funk, forró, MPB) are among Spotify's fastest-growing globally, giving Brazil disproportionate influence on Spotify's editorial and algorithmic decisions.",
+    "usComparison": "U.S. Spotify users skew towards paid subscribers; Brazil's free-tier dominance means the monetisation model is structurally different. Brazilian artists also receive lower per-stream royalties in BRL terms due to currency exchange, creating an income gap relative to U.S. peers with equivalent stream counts.",
+    "productImplication": "AI music tools for Brazilian artists need to account for the multi-platform royalty landscape: Spotify royalties are one stream among several (ECAD, YouTube, physical), and the free-tier dominance means stream counts in Brazil are high but per-stream income is lower than U.S. benchmarks suggest.",
+    "confidenceLevel": "high",
+    "evidenceStatus": "validated-claim",
+    "lastReviewed": "2026-04-29",
+    "whatWouldChangeThis": "A significant shift in Spotify's Brazil free-to-paid conversion rate; or a competing platform (Amazon Music, Deezer) achieving comparable market share in Brazil.",
+    "sourceIds": [
+      "04-spotify-brazil-2025",
+      "04-datareportal-brazil-2025"
+    ]
+  },
+  {
+    "id": "04-hotmart-platform",
+    "name": "Hotmart",
+    "nodeType": "platform",
+    "country": "Brazil",
+    "userServed": [
+      "creator",
+      "consumer"
+    ],
+    "workflowStage": [
+      "monetization",
+      "distribution",
+      "operations"
+    ],
+    "aiCapability": [
+      "analytics",
+      "automation"
+    ],
+    "creativeSector": [
+      "education",
+      "publishing",
+      "social-commerce"
+    ],
+    "brazilSpecificRelevance": "Hotmart is Brazil's dominant digital product marketplace, enabling creators to sell courses, ebooks, and memberships with Pix-native checkout and BRL pricing. With ~25M global users (primarily Brazilian) and Pix integrated as a default payment method, Hotmart represents the closest thing to a 'creator monetisation infrastructure' layer that exists in Brazil — though it covers digital products only, not social tips or brand deals.",
+    "usComparison": "The closest U.S. equivalent is Teachable or Kajabi, but Hotmart is far more dominant in its market than either U.S. platform — and its Pix integration and BRL-native pricing make it structurally better suited to Brazilian creator economics.",
+    "productImplication": "AI tools targeting Brazilian education and course creators should treat Hotmart API integration as a priority distribution path; tools that only integrate with Teachable or Kajabi will miss the primary monetisation platform used by Brazilian creator-educators.",
+    "confidenceLevel": "high",
+    "evidenceStatus": "validated-claim",
+    "lastReviewed": "2026-04-29",
+    "whatWouldChangeThis": "Kiwify or a competing platform achieving market share parity with Hotmart in the Brazilian digital products space; or Hotmart expanding significantly beyond education into other creator sectors.",
+    "sourceIds": [
+      "04-hotmart-annual-report-2024",
+      "04-restofworld-brazil-creators-2025"
+    ]
+  },
+  {
+    "id": "04-kiwify-platform",
+    "name": "Kiwify",
+    "nodeType": "platform",
+    "country": "Brazil",
+    "userServed": [
+      "creator",
+      "consumer"
+    ],
+    "workflowStage": [
+      "monetization",
+      "distribution"
+    ],
+    "aiCapability": [
+      "analytics"
+    ],
+    "creativeSector": [
+      "education",
+      "social-commerce",
+      "publishing"
+    ],
+    "brazilSpecificRelevance": "Kiwify is Hotmart's main Brazilian competitor, charging 8.99% commission on sales (vs. Hotmart's tiered model) and attracting creators who prefer transaction-based pricing over monthly subscription fees. Its pay-on-success model is structurally better aligned with Brazilian creators' cash-flow constraints, and its Pix-native checkout is a baseline expectation. Kiwify's growth signals creator demand for lower upfront costs in digital product monetisation.",
+    "productImplication": "The Kiwify vs. Hotmart dynamic illustrates a key Brazil-specific pricing preference: transaction-based commission over SaaS subscription. AI tools that allow transaction-based pricing in addition to (or instead of) monthly subscriptions may see higher adoption among Brazilian creators.",
+    "confidenceLevel": "medium",
+    "evidenceStatus": "validated-claim",
+    "lastReviewed": "2026-04-29",
+    "whatWouldChangeThis": "Audited market share data showing Kiwify or Hotmart achieving clear dominance; or a major platform (Shopify, Kajabi) making significant inroads into Brazilian digital products.",
+    "sourceIds": [
+      "04-hotmart-annual-report-2024",
+      "04-restofworld-brazil-creators-2025"
+    ]
+  },
+  {
+    "id": "04-open-finance-brasil",
+    "name": "Open Finance Brasil",
+    "nodeType": "monetization-rail",
+    "country": "Brazil",
+    "userServed": [
+      "creator",
+      "consumer",
+      "institution"
+    ],
+    "workflowStage": [
+      "monetization",
+      "analytics",
+      "operations"
+    ],
+    "aiCapability": [
+      "analytics",
+      "automation"
+    ],
+    "creativeSector": [
+      "education",
+      "social-commerce",
+      "music",
+      "audiovisual"
+    ],
+    "brazilSpecificRelevance": "Brazil's Open Finance framework (mandated by BCB, launched 2021–2022) requires financial institutions to expose customer transaction data via standardised APIs with user consent. This creates the technical infrastructure for a creator to consolidate Pix receipts, platform payouts, and expense data into a single financial dashboard — a capability that does not exist natively in any current creator tool.",
+    "productImplication": "Open Finance APIs are the technical path for building a Brazil creator income dashboard that aggregates off-platform Pix income with platform payouts — a P2 product opportunity once creator adoption of Open Finance consent flows becomes more widespread.",
+    "confidenceLevel": "low",
+    "evidenceStatus": "open-question",
+    "lastReviewed": "2026-04-29",
+    "whatWouldChangeThis": "Qualitative validation of creator willingness to share financial data would upgrade this. Currently P2 priority.",
+    "sourceIds": [
+      "04-bcb-open-finance-report-2024",
+      "04-bcb-pix-annual-2024"
+    ]
+  },
+  {
+    "id": "04-twitch-brazil",
+    "name": "Twitch Brazil",
+    "nodeType": "platform",
+    "country": "Brazil",
+    "userServed": [
+      "consumer",
+      "creator"
+    ],
+    "workflowStage": [
+      "distribution",
+      "monetization"
+    ],
+    "aiCapability": [
+      "analytics"
+    ],
+    "creativeSector": [
+      "games",
+      "audiovisual"
+    ],
+    "brazilSpecificRelevance": "Brazil is consistently among Twitch's top three markets globally by hours watched, driven by a large gaming community and major Portuguese-language streamers. Brazilian Twitch streamers monetise through subscriptions, bits, and brand deals — but also heavily through Pix-linked donation tools (like StreamElements with Pix integration) that bypass Twitch's 50% revenue share on subscriptions.",
+    "usComparison": "U.S. Twitch monetisation is primarily subscription-led; Brazilian streamers supplement or replace subscriptions with Pix donations, which carry no platform fee. This creates a structurally different revenue mix than U.S. benchmarks suggest.",
+    "productImplication": "AI tools for live streaming creators in Brazil should integrate Pix donation flow management as a first-class feature, not an afterthought; stream highlight generation in Portuguese and gaming-specific content templates are higher-value AI capabilities than generic video editing.",
+    "confidenceLevel": "medium",
+    "evidenceStatus": "validated-claim",
+    "lastReviewed": "2026-04-29",
+    "whatWouldChangeThis": "YouTube Live or TikTok Live achieving comparable Brazilian live streaming market share; or Twitch changing monetisation terms in ways that neutralise the Pix donation workaround.",
+    "sourceIds": [
+      "04-datareportal-brazil-2025",
+      "04-restofworld-brazil-creators-2025"
+    ]
+  },
+  {
+    "id": "04-whatsapp-fragmented-ops",
+    "name": "WhatsApp + Pix Creator Operations Stack",
+    "nodeType": "workflow",
+    "country": "Brazil",
+    "userServed": [
+      "creator"
+    ],
+    "workflowStage": [
+      "monetization",
+      "operations",
+      "distribution"
+    ],
+    "aiCapability": [
+      "automation"
+    ],
+    "creativeSector": [
+      "education",
+      "social-commerce",
+      "publishing",
+      "music"
+    ],
+    "brazilSpecificRelevance": "The de facto creator operations stack for mid-tier Brazilian creators is not a SaaS platform — it is a manually bridged combination of WhatsApp groups (community), Instagram DMs (customer service), Google Forms (enrolment), Pix (payment), and Hotmart or Kiwify (delivery). This stack is fragmented, labor-intensive, and generates no unified analytics — representing an 'under-integrated' operations layer, not an empty market.",
+    "productImplication": "The AI product opportunity here is not 'build a platform' — it is 'automate the bridges' between tools creators already use. WhatsApp automation for enrolment confirmation, Pix payment verification, and course delivery scheduling represents a high-value, low-disruption AI integration path.",
+    "confidenceLevel": "medium",
+    "evidenceStatus": "emerging-hypothesis",
+    "lastReviewed": "2026-04-29",
+    "whatWouldChangeThis": "Qualitative interviews with Brazilian creators confirming this stack pattern as widespread vs. an artefact of a specific creator segment; or evidence that a single platform (Hotmart, Yampi) has successfully consolidated these workflows.",
+    "sourceIds": [
+      "04-restofworld-brazil-creators-2025",
+      "04-folha-pix-criadores-2024",
+      "04-hotmart-annual-report-2024"
+    ]
+  },
+  {
+    "id": "04-canva-brazil",
+    "name": "Canva Brazil",
+    "nodeType": "tool",
+    "country": "Brazil",
+    "userServed": [
+      "creator",
+      "consumer",
+      "brand"
+    ],
+    "workflowStage": [
+      "production",
+      "editing",
+      "publishing"
+    ],
+    "aiCapability": [
+      "generation",
+      "editing",
+      "automation"
+    ],
+    "creativeSector": [
+      "social-commerce",
+      "advertising",
+      "education",
+      "design"
+    ],
+    "brazilSpecificRelevance": "Canva is among the most widely used creator production tools in Brazil, with particular adoption among micro and nano creators who cannot afford Adobe Creative Suite. Its Magic AI features (text-to-image, background removal, Magic Write) are available in Portuguese and represent many Brazilian creators' primary exposure to generative AI tools in a production context.",
+    "usComparison": "In the U.S., Canva competes with Adobe Express and Figma for prosumer design; in Brazil, Canva is closer to being a default tool for informal and semi-professional creators, with limited awareness of alternatives.",
+    "productImplication": "Canva's Brazilian market penetration means any AI creative tool needs to either integrate with or clearly differentiate from Canva; competing against Canva head-on on general design is not a viable strategy for an independent AI product in Brazil.",
+    "confidenceLevel": "medium",
+    "evidenceStatus": "validated-claim",
+    "lastReviewed": "2026-04-29",
+    "whatWouldChangeThis": "Adobe making Creative Suite freely available in Brazil at BRL-accessible price points; or a Brazil-native design tool achieving significant creator adoption.",
+    "sourceIds": [
+      "04-restofworld-brazil-creators-2025",
+      "04-datareportal-brazil-2025"
+    ]
+  },
+  {
+    "id": "04-mercadolivre-commerce",
+    "name": "Mercado Livre / Mercado Pago",
+    "nodeType": "platform",
+    "country": "Brazil",
+    "userServed": [
+      "creator",
+      "consumer",
+      "brand"
+    ],
+    "workflowStage": [
+      "monetization",
+      "distribution"
+    ],
+    "aiCapability": [
+      "analytics",
+      "recommendation"
+    ],
+    "creativeSector": [
+      "social-commerce",
+      "fashion",
+      "design"
+    ],
+    "brazilSpecificRelevance": "Mercado Livre is Brazil's dominant e-commerce marketplace (~40% market share), and Mercado Pago is the country's largest independent fintech by transaction volume. Creators who sell physical merchandise or physical goods alongside digital products often use Mercado Livre for fulfilment and Mercado Pago for payment processing — making it a distribution layer for creator-commerce that has no direct U.S. equivalent in market concentration.",
+    "productImplication": "Creator commerce tools in Brazil must account for Mercado Livre/Pago as a primary physical goods sales channel alongside Hotmart for digital products; a tool that only handles digital content monetisation will miss a significant portion of Brazilian creator revenue streams.",
+    "confidenceLevel": "high",
+    "evidenceStatus": "validated-claim",
+    "lastReviewed": "2026-04-29",
+    "whatWouldChangeThis": "Amazon Brazil achieving market share parity with Mercado Livre; or Shopify making significant inroads in Brazilian creator-commerce.",
+    "sourceIds": [
+      "04-ebitda-ecommerce-brasil-2024",
+      "04-datareportal-brazil-2025"
+    ]
+  },
+  {
+    "id": "04-linkedin-brazil",
+    "name": "LinkedIn Brazil",
+    "nodeType": "platform",
+    "country": "Brazil",
+    "userServed": [
+      "creator",
+      "brand",
+      "agency"
+    ],
+    "workflowStage": [
+      "distribution",
+      "monetization"
+    ],
+    "aiCapability": [
+      "analytics",
+      "recommendation"
+    ],
+    "creativeSector": [
+      "education",
+      "advertising",
+      "publishing"
+    ],
+    "brazilSpecificRelevance": "Brazil has ~67M LinkedIn users (2024), the third-largest market globally. LinkedIn has experienced unusual growth in Brazil as a creator platform — Brazilian professionals use it for long-form content distribution in ways more similar to Medium or Substack than the U.S. LinkedIn use case. B2B creator monetisation (consulting leads, course sales via LinkedIn) is a growing segment that AI professional writing tools can serve.",
+    "productImplication": "LinkedIn content creation in Brazilian Portuguese — particularly for business, marketing, and professional development niches — is an underserved AI tool category; tone and register norms on Brazilian LinkedIn differ from both U.S. LinkedIn and other Brazilian social platforms.",
+    "confidenceLevel": "medium",
+    "evidenceStatus": "emerging-hypothesis",
+    "lastReviewed": "2026-04-29",
+    "whatWouldChangeThis": "Data showing LinkedIn creator engagement rates in Brazil declining relative to Instagram or YouTube for professional content; or evidence that LinkedIn's algorithm changes have reduced organic reach for Brazilian creators.",
+    "sourceIds": [
+      "04-datareportal-brazil-2025",
+      "04-wearesocial-global-2025"
+    ]
+  },
+  {
+    "id": "04-facebook-brazil",
+    "name": "Facebook Brazil",
+    "nodeType": "platform",
+    "country": "Brazil",
+    "userServed": [
+      "consumer",
+      "creator",
+      "brand"
+    ],
+    "workflowStage": [
+      "distribution",
+      "monetization"
+    ],
+    "aiCapability": [
+      "recommendation",
+      "analytics"
+    ],
+    "creativeSector": [
+      "social-commerce",
+      "education",
+      "publishing"
+    ],
+    "brazilSpecificRelevance": "Facebook retains ~116M Brazilian users (2024) despite global decline, with disproportionate retention among users over 35 and in lower-income and rural populations. Facebook Groups remain an active community infrastructure for Brazilian small business owners and content creators targeting older demographics — particularly in evangelical religious content, rural lifestyle, and small business niches.",
+    "productImplication": "Creator tools that dismiss Facebook as irrelevant are likely missing a significant audience segment: older Brazilian consumers, rural users, and the evangelical content niche — all of which over-index on Facebook relative to younger urban users.",
+    "confidenceLevel": "high",
+    "evidenceStatus": "validated-claim",
+    "lastReviewed": "2026-04-29",
+    "whatWouldChangeThis": "Continued user decline in the 35+ Brazilian demographic; or evidence that Facebook Group usage has shifted to WhatsApp communities for these niches.",
+    "sourceIds": [
+      "04-datareportal-brazil-2025",
+      "04-meta-brazil-business-2024"
+    ]
+  },
+  {
+    "id": "07-mlabs",
+    "name": "mLabs",
+    "nodeType": "tool",
+    "country": "Brazil",
+    "region": "São Paulo",
+    "userServed": [
+      "creator",
+      "agency",
+      "brand"
+    ],
+    "workflowStage": [
+      "publishing",
+      "analytics",
+      "operations"
+    ],
+    "aiCapability": [
+      "analytics",
+      "automation",
+      "recommendation"
+    ],
+    "creativeSector": [
+      "audiovisual",
+      "advertising",
+      "social-commerce",
+      "education"
+    ],
+    "brazilSpecificRelevance": "Brazil's leading native social media scheduling and analytics tool, with BRL pricing and a Portuguese-first UI. Covers TikTok, Instagram, and YouTube but lacks Kwai integration, structurally excluding the Northeast Brazil and lower-income demographic that represents Brazil's fastest-growing short-video audience.",
+    "usComparison": "Functionally comparable to Buffer or Later, but localised for Brazil's payment and language stack. Unlike U.S. tools, mLabs does not need to contend with Kwai; that gap is a Brazil-specific product failure.",
+    "productImplication": "mLabs demonstrates that Brazil-native pricing and Portuguese UX are necessary but not sufficient: the Kwai gap shows that localisation must extend to platform coverage, not just language and currency.",
+    "confidenceLevel": "high",
+    "evidenceStatus": "validated-claim",
+    "lastReviewed": "2026-04-30",
+    "whatWouldChangeThis": "Evidence that Kwai's Brazilian market share had declined significantly, making Kwai integration commercially unviable; or mLabs shipping native Kwai support.",
+    "qualitativeValidationNeeded": false,
+    "sourceIds": [
+      "07-mlabs-about-2024",
+      "07-youpix-valor-influencia-2024"
+    ]
+  },
+  {
+    "id": "07-reportei",
+    "name": "Reportei",
+    "nodeType": "tool",
+    "country": "Brazil",
+    "region": "São Paulo",
+    "userServed": [
+      "agency",
+      "brand",
+      "creator"
+    ],
+    "workflowStage": [
+      "analytics",
+      "operations"
+    ],
+    "aiCapability": [
+      "analytics",
+      "automation"
+    ],
+    "creativeSector": [
+      "advertising",
+      "audiovisual",
+      "social-commerce"
+    ],
+    "brazilSpecificRelevance": "Brazilian agency-focused social media analytics and reporting tool with BRL pricing and native Portuguese reports. Serves the marketing agency layer that sits between brands and creators — a structurally important intermediary in Brazil's influencer economy that U.S.-centric tools ignore.",
+    "usComparison": "Comparable to Sprout Social's reporting module, but priced and positioned for small Brazilian agencies rather than enterprise teams. Unlike global tools, Reportei is built around the agency-as-intermediary model that dominates Brazilian influencer marketing.",
+    "productImplication": "Reportei's existence confirms that agency-mediated creator analytics is a validated segment in Brazil. The tool does not surface creator income data beyond platform metrics — the Pix blind spot persists even in Brazil-native analytics products.",
+    "confidenceLevel": "high",
+    "evidenceStatus": "validated-claim",
+    "lastReviewed": "2026-04-30",
+    "whatWouldChangeThis": "Evidence that Reportei had added Open Finance / Pix income integration, or that a competitor had captured the agency analytics segment with a more complete revenue picture.",
+    "qualitativeValidationNeeded": false,
+    "sourceIds": [
+      "07-reportei-about-2024",
+      "07-youpix-valor-influencia-2024"
+    ]
+  },
+  {
+    "id": "07-contabilizei",
+    "name": "Contabilizei",
+    "nodeType": "company",
+    "country": "Brazil",
+    "region": "Curitiba, Paraná",
+    "userServed": [
+      "creator",
+      "creative-professional"
+    ],
+    "workflowStage": [
+      "operations"
+    ],
+    "aiCapability": [
+      "automation"
+    ],
+    "creativeSector": [
+      "music",
+      "audiovisual",
+      "advertising",
+      "design",
+      "publishing",
+      "education"
+    ],
+    "brazilSpecificRelevance": "Softbank-backed (R$50M Series A, 2021) online accounting platform for MEIs and micro-enterprises — the dominant category into which Brazilian creators formalise their income. Not creator-specific, but represents the closest existing Brazilian infrastructure for nota fiscal issuance, Simples Nacional tax compliance, and MEI management. Its existence confirms demand for digital-first accounting for self-employed Brazilians but also confirms the gap: no equivalent exists tailored to creator income patterns.",
+    "usComparison": "Comparable to QuickBooks Self-Employed or Bench Accounting in the U.S., serving the same self-employed segment. Unlike U.S. equivalents, Contabilizei addresses nota fiscal and Simples Nacional complexity that has no direct U.S. analogue.",
+    "productImplication": "Contabilizei demonstrates validated demand for digital-first MEI accounting in Brazil. Its non-creator-specific design signals the white space: a creator-specific fork that handles platform withholding, ECAD royalties, and Pix income reconciliation alongside standard MEI compliance.",
+    "confidenceLevel": "high",
+    "evidenceStatus": "validated-claim",
+    "lastReviewed": "2026-04-30",
+    "whatWouldChangeThis": "Evidence that Contabilizei or a direct competitor had launched a creator-specific tier with platform API integrations and Pix income reconciliation.",
+    "qualitativeValidationNeeded": true,
+    "sourceIds": [
+      "07-contabilizei-press-2021",
+      "07-ibge-trabalho-autonomo-2023"
+    ]
+  },
+  {
+    "id": "07-conta-simples",
+    "name": "Conta Simples",
+    "nodeType": "company",
+    "country": "Brazil",
+    "region": "São Paulo",
+    "userServed": [
+      "creator",
+      "creative-professional"
+    ],
+    "workflowStage": [
+      "operations",
+      "monetization"
+    ],
+    "aiCapability": [
+      "analytics",
+      "automation"
+    ],
+    "creativeSector": [
+      "music",
+      "audiovisual",
+      "advertising",
+      "design",
+      "education",
+      "social-commerce"
+    ],
+    "brazilSpecificRelevance": "Digital banking platform built for MEIs and small businesses with Pix-first infrastructure and BRL-native financial management. Represents the business banking layer available to creator-entrepreneurs in Brazil, but without features addressing creator-specific income patterns such as variable platform payouts, ECAD royalties, or direct Pix fan income. Inclusion here signals the gap between available fintech infrastructure and creator-specific financial tooling.",
+    "usComparison": "Comparable to Mercury or Relay for U.S. small businesses. Unlike U.S. neobanks serving creators (Karat, Creative Juice), Conta Simples has not built creator-specific features — it serves a broad MEI/SMB market rather than a creator vertical.",
+    "productImplication": "Creator-specific digital banking in Brazil would likely be built on top of infrastructure like Conta Simples rather than from scratch, given Brazil's Open Finance framework and banking-as-a-service providers. The absence of a creator-focused bank account product signals opportunity, not infrastructure gap.",
+    "confidenceLevel": "medium",
+    "evidenceStatus": "emerging-hypothesis",
+    "lastReviewed": "2026-04-30",
+    "whatWouldChangeThis": "Evidence that Conta Simples, Nubank, or another Brazilian neobank had launched a creator-specific banking tier with platform payout aggregation.",
+    "qualitativeValidationNeeded": true,
+    "sourceIds": [
+      "07-conta-simples-press-2024",
+      "07-ibge-trabalho-autonomo-2023"
+    ]
+  },
+  {
+    "id": "07-clicksign",
+    "name": "Clicksign",
+    "nodeType": "tool",
+    "country": "Brazil",
+    "region": "São Paulo",
+    "userServed": [
+      "creator",
+      "agency",
+      "brand"
+    ],
+    "workflowStage": [
+      "operations"
+    ],
+    "aiCapability": [
+      "automation"
+    ],
+    "creativeSector": [
+      "music",
+      "audiovisual",
+      "advertising",
+      "design",
+      "publishing"
+    ],
+    "brazilSpecificRelevance": "Brazil's leading digital signature platform, ICP-Brasil compliant and legally binding under Brazilian law. Represents the contract infrastructure available to creators for brand deals and service agreements — but provides no creator-specific contract templates, royalty clauses, or image rights management. Its existence confirms that digital contracting infrastructure is solved; what is missing is the creator-specific workflow layer on top.",
+    "usComparison": "Comparable to DocuSign or HelloSign in the U.S. Unlike Bonsai (U.S.), which bundles contracts with invoicing and project management for creatives, Clicksign is a pure digital signature tool. The product bundle that Bonsai offers does not exist in Brazil.",
+    "productImplication": "A Brazilian creator contracts product could integrate Clicksign as its signing infrastructure while building the creator-specific layer above it: contract templates for brand deals, deliverable tracking, and payment reconciliation via Pix.",
+    "confidenceLevel": "medium",
+    "evidenceStatus": "validated-claim",
+    "lastReviewed": "2026-04-30",
+    "whatWouldChangeThis": "Evidence of a Brazilian creator-specific contract platform that had built creator templates and Pix payment integration on top of a digital signature infrastructure.",
+    "qualitativeValidationNeeded": true,
+    "sourceIds": [
+      "07-clicksign-press-2024"
+    ]
+  },
+  {
+    "id": "07-squid",
+    "name": "Squid",
+    "nodeType": "platform",
+    "country": "Brazil",
+    "region": "São Paulo",
+    "userServed": [
+      "creator",
+      "brand",
+      "agency"
+    ],
+    "workflowStage": [
+      "monetization",
+      "operations",
+      "analytics"
+    ],
+    "aiCapability": [
+      "analytics",
+      "recommendation",
+      "automation"
+    ],
+    "creativeSector": [
+      "advertising",
+      "audiovisual",
+      "social-commerce",
+      "fashion"
+    ],
+    "brazilSpecificRelevance": "Brazil-native influencer marketing platform connecting brands with creators and managing campaign workflows. One of the few Brazilian platforms attempting to build the brand-deal infrastructure from both sides — brand campaign management and creator-side earnings tracking. Its Brazil-first positioning contrasts with U.S.-headquartered platforms (AspireIQ, Traackr) that treat Brazil as an incidental market.",
+    "usComparison": "Comparable to AspireIQ or Mavrck in the U.S. Unlike U.S. platforms, Squid is built around Brazilian payment norms (Pix, bank transfer) and Portuguese-language campaign workflows. U.S. platforms operating in Brazil typically require USD invoicing, excluding informal and MEI creators.",
+    "productImplication": "Squid's existence confirms that brand-deal management infrastructure is being built in Brazil, but the creator-side tools remain weaker than the brand-side. Creator earnings visibility, contract management, and tax documentation are not Squid's core focus.",
+    "confidenceLevel": "medium",
+    "evidenceStatus": "validated-claim",
+    "lastReviewed": "2026-04-30",
+    "whatWouldChangeThis": "Independently verified data on Squid's creator-side feature set and active creator base size; or evidence of an acquisition that absorbed Squid into a larger marketing technology stack.",
+    "qualitativeValidationNeeded": true,
+    "sourceIds": [
+      "07-squid-about-2024",
+      "07-youpix-valor-influencia-2024"
+    ]
+  },
+  {
+    "id": "07-memberkit",
+    "name": "Memberkit",
+    "nodeType": "platform",
+    "country": "Brazil",
+    "region": "São Paulo",
+    "userServed": [
+      "creator",
+      "consumer"
+    ],
+    "workflowStage": [
+      "monetization",
+      "operations",
+      "publishing"
+    ],
+    "aiCapability": [
+      "automation",
+      "analytics"
+    ],
+    "creativeSector": [
+      "education",
+      "publishing",
+      "social-commerce"
+    ],
+    "brazilSpecificRelevance": "Brazilian membership and recurring-revenue community platform targeting creators who want subscription-based income as an alternative or complement to Hotmart and Kiwify's one-time course model. Pix-native checkout and BRL pricing. Represents the Brazilian answer to the Kajabi / Mighty Networks product category but at a price point accessible to emerging creators.",
+    "usComparison": "Comparable to Mighty Networks or Kajabi in the U.S., but significantly lower cost and built for Brazilian regulatory and payment infrastructure. Unlike U.S. equivalents, Memberkit is not available in English and does not serve non-Portuguese-speaking markets.",
+    "productImplication": "Memberkit's existence in the recurring-revenue community segment indicates the market is not greenfield — it is fragmented between Hotmart, Kiwify, Memberkit, and WhatsApp-based informal communities. A product builder entering this space faces incumbent competition from at least three directions.",
+    "confidenceLevel": "medium",
+    "evidenceStatus": "validated-claim",
+    "lastReviewed": "2026-04-30",
+    "whatWouldChangeThis": "Independent user-count data for Memberkit vs. Hotmart's membership product; or evidence that WhatsApp-based informal community management had displaced both in the mid-tier creator segment.",
+    "qualitativeValidationNeeded": true,
+    "sourceIds": [
+      "07-memberkit-press-2024",
+      "07-distrito-infoprodutos-2024"
+    ]
+  },
+  {
+    "id": "07-winnin",
+    "name": "Winnin",
+    "nodeType": "tool",
+    "country": "Brazil",
+    "region": "São Paulo",
+    "userServed": [
+      "brand",
+      "agency"
+    ],
+    "workflowStage": [
+      "analytics",
+      "operations"
+    ],
+    "aiCapability": [
+      "analytics",
+      "recommendation"
+    ],
+    "creativeSector": [
+      "advertising",
+      "audiovisual",
+      "social-commerce"
+    ],
+    "brazilSpecificRelevance": "Brazilian AI-powered cultural intelligence platform that surfaces trending content formats and creator signals for brands and agencies — the demand-side analytics layer in Brazil's creator economy. Represents the brand-facing analytics infrastructure that creators are largely invisible to: Winnin tells brands what content is working, but does not give creators the same intelligence about their own positioning.",
+    "usComparison": "Comparable to Tubular Labs or Captiv8 in the U.S. Unlike global equivalents, Winnin is specifically trained on Brazilian cultural signals and platform behaviour, including Kwai content performance data that global tools do not capture.",
+    "productImplication": "Winnin's brand-facing analytics position signals a gap: a creator-facing mirror product — giving individual creators the same cultural-trend intelligence that brands pay for — does not exist in Brazil. This is an asymmetric information gap with product implications.",
+    "confidenceLevel": "medium",
+    "evidenceStatus": "validated-claim",
+    "lastReviewed": "2026-04-30",
+    "whatWouldChangeThis": "Evidence that Winnin had launched a creator-facing product tier; or that a competing Brazilian tool had built equivalent cultural intelligence for the creator side.",
+    "qualitativeValidationNeeded": true,
+    "sourceIds": [
+      "07-winnin-press-2024",
+      "07-youpix-valor-influencia-2024"
+    ]
+  },
+  {
+    "id": "07-influency",
+    "name": "Influency.me",
+    "nodeType": "platform",
+    "country": "Brazil",
+    "region": "São Paulo",
+    "userServed": [
+      "creator",
+      "brand",
+      "agency"
+    ],
+    "workflowStage": [
+      "monetization",
+      "operations"
+    ],
+    "aiCapability": [
+      "analytics",
+      "recommendation"
+    ],
+    "creativeSector": [
+      "advertising",
+      "audiovisual",
+      "social-commerce",
+      "fashion"
+    ],
+    "brazilSpecificRelevance": "Brazilian self-service influencer marketplace for direct brand-creator deal matching. Serves micro and mid-tier Brazilian creators who lack agents or agencies to negotiate brand deals — a large, underserved segment. BRL pricing and Portuguese-language workflows. Represents one of Brazil's attempts to formalise what is largely an informal, DM-based brand deal market.",
+    "usComparison": "Comparable to GRIN or CreatorIQ's self-serve tier in the U.S. Unlike U.S. platforms, Influency.me is specifically positioned for the long tail of Brazilian creators rather than enterprise brand campaigns.",
+    "productImplication": "The fragmentation between Squid, Influency.me, and informal DM-based brand deals confirms that brand deal management for Brazilian creators is fragmented rather than platform-dominated. No single platform has achieved consolidation. Creator-side tooling (contract generation, payment tracking, deliverable management) is consistently weaker than brand-side campaign management.",
+    "confidenceLevel": "medium",
+    "evidenceStatus": "validated-claim",
+    "lastReviewed": "2026-04-30",
+    "whatWouldChangeThis": "Survey data on what share of Brazilian mid-tier creator brand deals are mediated through platforms vs. direct DM negotiation; or evidence that one platform had achieved clear market leadership.",
+    "qualitativeValidationNeeded": true,
+    "sourceIds": [
+      "07-influency-press-2024",
+      "07-youpix-valor-influencia-2024"
+    ]
+  },
+  {
+    "id": "07-karat-financial",
+    "name": "Karat Financial",
+    "nodeType": "company",
+    "country": "United States",
+    "region": "San Francisco, CA",
+    "userServed": [
+      "creator"
+    ],
+    "workflowStage": [
+      "monetization",
+      "operations"
+    ],
+    "aiCapability": [
+      "analytics",
+      "automation"
+    ],
+    "creativeSector": [
+      "audiovisual",
+      "music",
+      "social-commerce"
+    ],
+    "brazilSpecificRelevance": "Karat offers creator-specific banking (charge cards, income smoothing, financial identity underwriting) built around U.S. platform payout data. It has no Brazil presence, accepts no BRL-denominated income, and its underwriting model depends on U.S. platform APIs. Its absence from Brazil is instructive: the product category it occupies — creator-specific financial services — has no Brazilian equivalent, despite a structurally similar demand signal from Brazilian creators whose income is variable, multi-source, and hard to document.",
+    "usComparison": "Karat is the U.S. benchmark for creator financial services. Its core product innovation — underwriting creators based on platform revenue rather than traditional credit signals — is the exact product gap that exists in Brazil, where platform + Pix income makes underwriting even harder.",
+    "productImplication": "Karat's U.S. success validates demand for creator-specific financial services. A Brazilian equivalent would require Pix income integration (Open Finance), MEI compliance features, and BRL-native credit underwriting — none of which Karat provides.",
+    "confidenceLevel": "high",
+    "evidenceStatus": "validated-claim",
+    "lastReviewed": "2026-04-30",
+    "whatWouldChangeThis": "Evidence that Karat had launched in Brazil or LATAM; or that a Brazilian fintech had built equivalent creator-specific underwriting.",
+    "qualitativeValidationNeeded": false,
+    "sourceIds": [
+      "07-karat-crunchbase-2024"
+    ]
+  },
+  {
+    "id": "07-linktree",
+    "name": "Linktree",
+    "nodeType": "tool",
+    "country": "Global",
+    "region": "Melbourne, Australia",
+    "userServed": [
+      "creator",
+      "brand"
+    ],
+    "workflowStage": [
+      "publishing",
+      "monetization",
+      "distribution"
+    ],
+    "aiCapability": [
+      "analytics",
+      "recommendation"
+    ],
+    "creativeSector": [
+      "music",
+      "audiovisual",
+      "advertising",
+      "social-commerce",
+      "fashion"
+    ],
+    "brazilSpecificRelevance": "Linktree is widely used by Brazilian creators as a link-in-bio aggregator, but it is not meaningfully localised for Brazil: USD pricing, no Pix checkout integration, no Portuguese-language analytics, and no native Hotmart or Kiwify commerce integration. Its widespread use in Brazil despite these gaps signals that Brazilian creators will adopt global tools that solve a basic workflow need, but also signals the localisation opportunity for a competing product.",
+    "usComparison": "Linktree is the global incumbent in the link-in-bio category with ~50M registered users. Its Brazil penetration is large in absolute terms but shallow in integration depth. Brazilian challengers (Stan Store equivalent: none exist natively) have not emerged.",
+    "productImplication": "Linktree's Brazil presence without localisation is a documented pattern: global tools capture top-of-funnel Brazilian creator adoption but leave deeper monetisation and workflow integration unserved. A Brazil-native link-in-bio with Hotmart/Kiwify/Pix checkout integration would compete on depth rather than reach.",
+    "confidenceLevel": "high",
+    "evidenceStatus": "validated-claim",
+    "lastReviewed": "2026-04-30",
+    "whatWouldChangeThis": "Evidence that Linktree had shipped native Pix checkout or Hotmart/Kiwify deep integration; or evidence that a Brazil-native competitor had reached comparable creator adoption.",
+    "qualitativeValidationNeeded": false,
+    "sourceIds": [
+      "07-linktree-press-2024"
+    ]
+  },
+  {
+    "id": "07-beacons",
+    "name": "Beacons",
+    "nodeType": "tool",
+    "country": "United States",
+    "region": "San Francisco, CA",
+    "userServed": [
+      "creator"
+    ],
+    "workflowStage": [
+      "publishing",
+      "monetization",
+      "analytics",
+      "operations"
+    ],
+    "aiCapability": [
+      "analytics",
+      "automation",
+      "recommendation"
+    ],
+    "creativeSector": [
+      "audiovisual",
+      "music",
+      "social-commerce",
+      "fashion"
+    ],
+    "brazilSpecificRelevance": "Beacons positions itself as a creator operating system — combining link-in-bio, storefront, email list, and brand deal management in a single product. It has no localisation for Brazil: no Pix support, no Portuguese UI, and no Hotmart/Kiwify integration. Its product scope is the most direct global analogue to the unmet Brazilian creator ops stack, which makes its absence from Brazil's market a strong signal of white space rather than evidence that the problem doesn't exist.",
+    "usComparison": "Beacons is the most complete global creator ops tool in terms of scope — closer to a full-stack creator business tool than Linktree or Stan Store. Its Brazil absence is more consequential than Linktree's because Beacons addresses the full operational stack, not just link aggregation.",
+    "productImplication": "Beacons maps almost exactly onto the Brazilian creator ops opportunity: a single tool for publishing, storefront, brand deal tracking, and analytics. The product category is validated in the U.S.; the localisation gap is the market entry vector for a Brazilian equivalent.",
+    "confidenceLevel": "high",
+    "evidenceStatus": "open-question",
+    "lastReviewed": "2026-04-30",
+    "whatWouldChangeThis": "Evidence that Beacons had shipped Pix payment support or a Portuguese-language version; or qualitative research confirming Brazilian creators were actively seeking a Beacons-equivalent product.",
+    "qualitativeValidationNeeded": true,
+    "sourceIds": [
+      "07-beacons-techcrunch-2022"
+    ]
+  },
+  {
+    "id": "07-stan-store",
+    "name": "Stan Store",
+    "nodeType": "tool",
+    "country": "United States",
+    "region": "Los Angeles, CA",
+    "userServed": [
+      "creator"
+    ],
+    "workflowStage": [
+      "monetization",
+      "publishing",
+      "operations"
+    ],
+    "aiCapability": [
+      "automation",
+      "analytics"
+    ],
+    "creativeSector": [
+      "audiovisual",
+      "education",
+      "social-commerce"
+    ],
+    "brazilSpecificRelevance": "Stan Store combines link-in-bio with a storefront for digital products and memberships. In the U.S. it competes directly with Linktree + Gumroad. It has no Brazil presence. Its product category — integrated link-in-bio plus digital product sales — overlaps significantly with Hotmart and Kiwify in the Brazilian market, but Hotmart and Kiwify serve as full-funnel platforms, not creator-controlled storefronts. The comparison surfaces a subtle positioning question: Brazilian creators give Hotmart/Kiwify platform control in exchange for distribution and trust; a Stan Store-equivalent product would give creators more ownership but less built-in distribution.",
+    "usComparison": "Stan Store is a challenger to Linktree + Gumroad as an integrated creator storefront. In Brazil, Hotmart/Kiwify have already won this segment with much deeper platform integration. Stan Store has no path to Brazil without a fundamentally different positioning.",
+    "productImplication": "Stan Store's U.S. positioning does not cleanly translate to Brazil where Hotmart and Kiwify are the de facto storefront infrastructure. A Brazilian creator ops product entering this segment would need a differentiated angle (operations, compliance, brand deals) rather than competing head-on with Hotmart.",
+    "confidenceLevel": "high",
+    "evidenceStatus": "validated-claim",
+    "lastReviewed": "2026-04-30",
+    "whatWouldChangeThis": "Evidence that Brazilian creators were actively seeking a Hotmart alternative with more creator ownership and less platform dependency.",
+    "qualitativeValidationNeeded": true,
+    "sourceIds": [
+      "07-stan-store-techcrunch-2023"
+    ]
+  },
+  {
+    "id": "07-bonsai",
+    "name": "Bonsai",
+    "nodeType": "tool",
+    "country": "United States",
+    "region": "San Francisco, CA",
+    "userServed": [
+      "creator",
+      "creative-professional"
+    ],
+    "workflowStage": [
+      "operations",
+      "monetization"
+    ],
+    "aiCapability": [
+      "automation"
+    ],
+    "creativeSector": [
+      "advertising",
+      "design",
+      "audiovisual",
+      "publishing"
+    ],
+    "brazilSpecificRelevance": "Bonsai bundles freelance contracts, invoicing, time tracking, and project management for creative professionals in a single product — the most complete analog to what Brazilian creator operations need. It has no Brazil localisation: no nota fiscal support, no boleto or Pix payment acceptance, no Portuguese interface, and no awareness of MEI vs. CNPJ entity structures. Its bundle of features maps almost directly onto the Brazilian creator ops gap, making it the clearest articulation of what a localised product would need to deliver.",
+    "usComparison": "Bonsai is the U.S. benchmark for creative professional operations tooling. Its feature set (contracts, invoicing, proposals, client management) is entirely unmet in the Brazilian creator market by any single native product.",
+    "productImplication": "A Brazilian creator ops product modelled on Bonsai's scope — but rebuilt for nota fiscal, MEI/CNPJ, Pix invoicing, and Brazilian contract law — is the clearest product opportunity that emerges from this landscape analysis. No existing Brazilian tool offers this bundle.",
+    "confidenceLevel": "high",
+    "evidenceStatus": "product-opportunity",
+    "lastReviewed": "2026-04-30",
+    "whatWouldChangeThis": "Evidence that Bonsai had shipped Brazilian localisation or that a Brazilian equivalent product had launched and gained traction.",
+    "qualitativeValidationNeeded": true,
+    "sourceIds": [
+      "07-bonsai-techcrunch-2022"
+    ]
+  },
+  {
+    "id": "07-creative-juice",
+    "name": "Creative Juice",
+    "nodeType": "company",
+    "country": "United States",
+    "region": "San Francisco, CA",
+    "userServed": [
+      "creator"
+    ],
+    "workflowStage": [
+      "monetization",
+      "operations"
+    ],
+    "aiCapability": [
+      "analytics",
+      "automation"
+    ],
+    "creativeSector": [
+      "audiovisual",
+      "music",
+      "social-commerce"
+    ],
+    "brazilSpecificRelevance": "Creative Juice raised $15M for creator-specific banking in 2022, offering FDIC-insured accounts, creator cash advances against future platform earnings, and financial management tools. Like Karat, it has no Brazil presence. Its 2022–2025 trajectory is uncertain following the broader correction in creator economy investment. Its inclusion here is as a U.S. market signal: creator-specific financial services attracted significant capital in the U.S. but have not translated to Brazilian infrastructure.",
+    "usComparison": "Creative Juice and Karat competed in U.S. creator banking. Creative Juice emphasised FDIC-insured accounts and community; Karat emphasised charge cards and income underwriting. Neither has addressed Brazil's structurally different creator banking problem (Pix + MEI + Open Finance).",
+    "productImplication": "The creator banking category's U.S. funding history validates the demand thesis. The absence of Brazilian equivalents is not explained by lack of demand but by the complexity of building on Brazilian financial infrastructure — which is an opportunity signal, not a deterrent, for a team with fintech capability.",
+    "confidenceLevel": "medium",
+    "evidenceStatus": "emerging-hypothesis",
+    "lastReviewed": "2026-04-30",
+    "whatWouldChangeThis": "Verified evidence that Creative Juice had discontinued operations or pivoted significantly; or that Brazilian creator banking had launched from a domestic fintech provider.",
+    "qualitativeValidationNeeded": false,
+    "sourceIds": [
+      "07-creative-juice-techcrunch-2022",
+      "07-karat-crunchbase-2024"
+    ]
+  },
+  {
+    "id": "07-instagram-creator-tools",
+    "name": "Instagram Creator Studio / Monetization Suite",
+    "nodeType": "platform",
+    "country": "Global",
+    "userServed": [
+      "creator",
+      "brand"
+    ],
+    "workflowStage": [
+      "monetization",
+      "analytics",
+      "publishing",
+      "operations"
+    ],
+    "aiCapability": [
+      "analytics",
+      "recommendation",
+      "automation"
+    ],
+    "creativeSector": [
+      "audiovisual",
+      "fashion",
+      "advertising",
+      "social-commerce"
+    ],
+    "brazilSpecificRelevance": "Instagram's creator monetisation tools (Reels bonuses, subscription, broadcast channels, paid partnerships label) are available in Brazil but unevenly adopted. Instagram DMs remain the primary brand-deal negotiation channel for Brazilian creators — an off-platform workflow that Instagram has not absorbed into its own tools. The platform-native monetisation layer is incomplete for Brazil's creator reality: it does not address Pix, nota fiscal, or the informal community commerce that flows through WhatsApp.",
+    "productImplication": "Instagram's creator tools represent the platform-dominated layer in Brazil's creator analytics and publishing segments. Third-party tools compete around the edges (multi-platform, deeper analytics, Pix integration) rather than against Instagram's core creator infrastructure, which has significant inertia.",
+    "confidenceLevel": "high",
+    "evidenceStatus": "validated-claim",
+    "lastReviewed": "2026-04-30",
+    "whatWouldChangeThis": "Evidence that Instagram had launched Pix-native payments or that its paid partnership features had absorbed a significant share of mid-tier Brazilian brand deal volume.",
+    "qualitativeValidationNeeded": false,
+    "sourceIds": [
+      "07-youpix-valor-influencia-2024",
+      "07-distrito-infoprodutos-2024"
+    ]
+  },
+  {
+    "id": "07-youtube-creator-tools",
+    "name": "YouTube Studio / Creator Economy Tools",
+    "nodeType": "platform",
+    "country": "Global",
+    "userServed": [
+      "creator"
+    ],
+    "workflowStage": [
+      "analytics",
+      "monetization",
+      "publishing",
+      "operations"
+    ],
+    "aiCapability": [
+      "analytics",
+      "recommendation",
+      "generation"
+    ],
+    "creativeSector": [
+      "audiovisual",
+      "music",
+      "education",
+      "social-commerce"
+    ],
+    "brazilSpecificRelevance": "Brazil is YouTube's third-largest global market. YouTube Studio provides the most complete native analytics available to Brazilian creators for the long-form video segment — BRL payouts, Portuguese-language interface, and clear revenue dashboards. However, YouTube's analytics do not address off-platform income (Pix, Hotmart, brand deals), and its rights management tools are built for U.S. copyright law, not ECAD compliance. YouTube's platform-native tools represent the closest thing to a complete creator operations product in Brazil for the video segment only.",
+    "productImplication": "YouTube's strong creator tool investment in Brazil raises the bar for third-party analytics in the video segment. Competing with YouTube Studio on video analytics alone is likely not viable; the product opportunity is in the cross-platform and off-platform layer that YouTube cannot address.",
+    "confidenceLevel": "high",
+    "evidenceStatus": "validated-claim",
+    "lastReviewed": "2026-04-30",
+    "whatWouldChangeThis": "Evidence that YouTube had integrated Open Finance or Pix income data into YouTube Studio; or that YouTube's creator analytics had expanded to cover cross-platform income.",
+    "qualitativeValidationNeeded": false,
+    "sourceIds": [
+      "07-youpix-valor-influencia-2024"
+    ]
+  },
+  {
+    "id": "07-tiktok-creator-marketplace",
+    "name": "TikTok Creator Marketplace",
+    "nodeType": "platform",
+    "country": "Global",
+    "userServed": [
+      "creator",
+      "brand"
+    ],
+    "workflowStage": [
+      "monetization",
+      "operations",
+      "analytics"
+    ],
+    "aiCapability": [
+      "analytics",
+      "recommendation"
+    ],
+    "creativeSector": [
+      "audiovisual",
+      "advertising",
+      "social-commerce",
+      "fashion"
+    ],
+    "brazilSpecificRelevance": "TikTok Creator Marketplace is available in Brazil and provides brand-creator deal matching with BRL payment support. Its existence creates platform-dominated infrastructure in the short-video brand deal segment, but it is only available to creators above follower thresholds and does not cover off-platform income, multi-platform brand deals, or Brazilian compliance requirements. TikTok's political risk in non-Brazil markets (U.S. ban) gives the Brazilian TikTok creator economy a structural divergence signal worth monitoring.",
+    "productImplication": "TikTok Creator Marketplace's availability in Brazil creates an incumbent in the platform-mediated brand deal segment for short-video. Third-party brand deal management tools must differentiate on cross-platform capability, smaller creator eligibility, or the compliance and documentation layer (nota fiscal, contracts) that TikTok does not provide.",
+    "confidenceLevel": "medium",
+    "evidenceStatus": "validated-claim",
+    "lastReviewed": "2026-04-30",
+    "whatWouldChangeThis": "Evidence that TikTok's Creator Marketplace had significantly expanded creator eligibility thresholds or added nota fiscal / Brazilian tax compliance features.",
+    "qualitativeValidationNeeded": true,
+    "sourceIds": [
+      "07-youpix-valor-influencia-2024",
+      "07-distrito-infoprodutos-2024"
+    ]
+  }
+]

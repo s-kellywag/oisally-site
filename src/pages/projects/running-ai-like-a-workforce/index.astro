@@ -1,0 +1,243 @@
+---
+import BaseLayout from "@layouts/BaseLayout.astro";
+import "@styles/running-ai.css";
+
+// -- Svelte island imports (one per interactive section)
+import HookToggle from "@components/running-ai/HookToggle.svelte";
+import FourTriggers from "@components/running-ai/FourTriggers.svelte";
+import VerifiedMiddle from "@components/running-ai/VerifiedMiddle.svelte";
+import StakesInversion from "@components/running-ai/StakesInversion.svelte";
+import ReviewQueue from "@components/running-ai/ReviewQueue.svelte";
+import NeverAutomate from "@components/running-ai/NeverAutomate.svelte";
+import MadeThisWay from "@components/running-ai/MadeThisWay.svelte";
+import WorkforceHero from "@components/running-ai/WorkforceHero.svelte";
+import { getImage } from "astro:assets";
+import robotClimb from "@/assets/running-ai/robot-climb.png";
+import robotClimbPole from "@/assets/running-ai/robot-climb-pole.png";
+import robotLedge from "@/assets/running-ai/robot-ledge.png";
+import robotWalkLav from "@/assets/running-ai/robot-walk-lav.png";
+import robotWalkAmber from "@/assets/running-ai/robot-walk-amber.png";
+import robotConfer from "@/assets/running-ai/robot-confer.png";
+import robotPost from "@/assets/running-ai/robot-post.png";
+
+// The opening's paintings as WebP at about 2x their rendered size (robots: 50-100px).
+const srcset = async (img: ImageMetadata, widths: number[]) => {
+  const out = await Promise.all(widths.map((w) => getImage({ src: img, width: w, format: "webp" })));
+  return { src: out[out.length - 1].src, srcset: out.map((o, i) => `${o.src} ${widths[i]}w`).join(", ") };
+};
+const robots = {
+  climb: await srcset(robotClimb, [130, 200]),
+  climbPole: await srcset(robotClimbPole, [130, 200]),
+  ledge: await srcset(robotLedge, [140, 220]),
+  walkLav: await srcset(robotWalkLav, [110, 170]),
+  walkAmber: await srcset(robotWalkAmber, [130, 200]),
+  confer: await srcset(robotConfer, [190, 290]),
+  post: await srcset(robotPost, [170, 260]),
+};
+
+// -- Static §6 roster (rendered directly in the page, not in the island)
+import { agentRoster } from "@data/running-ai/agent-roster";
+import { facts } from "@data/running-ai/facts";
+
+const pageTitle = "Running AI Like a Workforce — Sally Kellaway";
+const pageDescription =
+  "A point-of-view case study on running AI like a workforce — what I delegate, what I never will, and why.";
+---
+
+<BaseLayout title={pageTitle} description={pageDescription} ogImage="/images/og-running-ai-2026.jpg">
+  <script is:inline slot="head">document.documentElement.classList.add("wf-js")</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..400&family=Space+Mono:wght@400;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <a href="#rai-main" class="rai-skip">Skip to content</a>
+  <main id="rai-main" class="rai-page">
+
+    {/* ══ HERO ══════════════════════════════════════════ */}
+    {/* the opening: full screen, the study's own blueprint palette */}
+    <WorkforceHero client:load {robots} />
+
+    {/* ══ DETAILS STRIP — the shared case-study facts row, in the night palette ══ */}
+    <div class="rai-facts-band" id="wf-facts">
+      <dl class="rai-facts">
+        {facts.map((f) => <div class="rai-fact"><dt>{f.label}</dt><dd>{f.value}</dd></div>)}
+      </dl>
+    </div>
+
+    {/* ══ §1 — THE HOOK ═════════════════════════════════ */}
+    <section class="band band--paper" id="s1">
+      <div class="w su">
+        <div class="prose lg">
+          <p>In March 2026, I stopped asking AI for answers and started running it like a workforce. The shift came from an unlikely seat — a place of curiosity instead of a company-wide mandate. It wasn't a bigger model or a cleverer prompt. It was a flip in posture, from tool to team: I stopped typing into a chatbot and started staffing problems out instead. And I set one rule first — whatever the agents produce, I will never say: "Sorry, this was sent by Claude, I don't know why it said that."</p>
+        </div>
+
+        <HookToggle client:visible walker={robots.walkLav} />
+      </div>
+    </section>
+
+    {/* ══ §2 — THE FOUR TRIGGERS ════════════════════════ */}
+    <section class="band band--white" id="s2">
+      <div class="w su">
+        <div class="eyebrow-d">The inflection point</div>
+        <h2 class="sec">The four <span class="gw">triggers</span></h2>
+        <div class="prose" style="margin-top:18px">
+          <p>A chatbot stops scaling the moment the grindwork outgrows a single conversation. I actively judge four aspects to know when I've crossed that line — scale, complexity, the gap between the task and my own expertise, and sheer repetitiveness. Any one can tip me towards an agent team; usually it's a combination, the way a kitchen tips from one cook to a brigade when the orders, the courses, and the covers all climb at once. None of that, though, changes who owns the result.</p>
+        </div>
+        <div class="card" style="margin-top:24px"><div class="pad">
+          <FourTriggers client:visible />
+        </div></div>
+      </div>
+
+      <div class="pq-full">
+        <div class="gr"></div>
+        <blockquote>You can delegate the work. <span class="gw">You never delegate the ownership.</span></blockquote>
+        <div class="gr"></div>
+      </div>
+
+      <div class="w su">
+        <div class="prose">
+          <p>That's the engine under everything that follows. Over-automation is dangerous not because the model is bad, but because it tempts you to disown your own output — to treat the thing with your name on it as something that merely happened near you, rather than something you made. For me, accountability is an important professional value.</p>
+        </div>
+      </div>
+    </section>
+
+    {/* ══ §3 — THE VERIFIED MIDDLE ══════════════════════ */}
+    <section class="band band--paper" id="s3">
+      <div class="ghost" aria-hidden="true">TRUST</div>
+      <div class="w su">
+        <div class="eyebrow-d">Delegating into the blind spot</div>
+        <h2 class="sec">Delegating into the <span class="gw">blind</span> spot</h2>
+        <div class="prose" style="margin-top:18px">
+          <p>People tend to delegate hardest where they can least judge the result — precisely where blind delegation does the most damage. The fix isn't to delegate less. It's to decompose: a trusted human at the input, a comprehending human at the output, the agent working only the verified middle.</p>
+          <p>To use a specific project example: an executive-level report on system reliability. Real data checked by people I trust goes in — not whatever the model can scrape or guess. Nothing comes out until a human who understands the material has reviewed it, in a voice I've coached the system to write in. The middle is "verified" only because both ends are.</p>
+        </div>
+
+        <VerifiedMiddle client:visible confer={robots.confer} />
+      </div>
+    </section>
+
+    {/* ══ §4 — HOW HARD YOU WATCH ═══════════════════════ */}
+    <section class="band band--tint" id="s4">
+      <div class="w su">
+        <div class="eyebrow-d">Oversight & accountability</div>
+        <h2 class="sec">How hard you <span class="gw">watch</span></h2>
+        <div class="movehd">How hard you watch the middle</div>
+        <div class="prose">
+          <p>The gate to step further out of the loop isn't the agent getting better. It's the downstream humans understanding the artefact better. That reframes oversight entirely. Oversight is misinterpretation risk weighed against output quality — a communication problem AI amplifies, not a model problem. Humans misread human-made work too; the agent just produces more of it, faster — and with prettier formatting, it looks more believable.</p>
+          <p>Which creates an honest pain point. When most outputs from a single agentic pipeline look nearly identical, it's hard to find the needles in the haystack. So the first thing I coach the system to do is write in my voice, and flag its own discrepancies and questions — not to step out of the loop, but to make staying in it bearable. That coaching makes review easier. It does not, by itself, earn the agent more rope.</p>
+        </div>
+
+        <div class="rbot-host"><span class="rbot-glow rbot--xl" style="left:-130px;top:-20px;width:150px;height:140px"></span><img class="rbot rbot-post rbot--xl" src={robots.post.src} srcset={robots.post.srcset} sizes="84px" alt="" aria-hidden="true" decoding="async" /><ReviewQueue client:visible /></div>
+
+        <div class="movehd">Coach, then trust</div>
+        <div class="prose">
+          <p>The rope comes later, and it's a different stage. Agents are how I beat human-scale limits, yet I hold the output to a human-scale accountability standard — and reconciling those is a deliberate sequence: coach until review is easy, then, only where the stakes allow, extend trust and step back. Coach, then trust. Where the platform caps how much I can customise or coach an agent, I can't trust it as far, so I stay in heavier review — the tooling quietly sets the ceiling.</p>
+          <p>Let's explore a personal project: the pipeline I run for my own job-search materials is higher stakes than any work report, not lower. It represents me. It bends my career. It helped me understand exactly which work I'll never hand over.</p>
+        </div>
+
+        <StakesInversion client:visible />
+      </div>
+    </section>
+
+    {/* ══ §5 — WHAT I'LL NEVER AUTOMATE ═════════════════ */}
+    <section class="band band--paper" id="s5">
+      <div class="w su">
+        <div class="eyebrow-d">What I'll never automate</div>
+        <h2 class="sec">What I'll <span class="gw">never</span> automate</h2>
+        <div class="prose" style="margin-top:18px"><p>The line I won't cross isn't (AI) competence. It's care, it's representation. Three things stay human.</p></div>
+
+        <NeverAutomate client:visible />
+
+        <div class="prose" style="margin-top:22px"><p>An agent can't care, can't be me, or you, and can't become us through the work. And because the line of what these models can do keeps moving as the technology and the ethics around it move, the rules are going to stay provisional.</p>
+          <p>A working philosophy that can't change isn't a philosophy — it's a superstition. So this framework adapts as the technology does, and as the realities of ethics, alignment, and data privacy evolve underneath it.</p></div>
+      </div>
+    </section>
+
+    {/* ══ §6 — THE CONCLUSION: THE HUMAN MOVES UP ═══════ */}
+    <section class="band band--navy" id="s6">
+      <div class="bloom bl1"></div><div class="bloom bl2"></div>
+      <div class="w su">
+        <div class="closing">
+          <div class="eyebrow-d">The human moves up</div>
+          <p class="closing-body">As agents get better at execution, the value of human work doesn't shrink — it expands. We get more space and time to think deeply and design experiments. The human isn't automated away. The human moves up — more capable, more creative, more themselves.</p>
+          <div class="bars closing-bars">
+            <div class="barrow"><span class="lab">Before</span><div class="bartrack"><div class="seg-grind" style="width:75%">grind</div><div class="seg-dir" style="width:25%">direct</div></div></div>
+            <div class="barrow"><span class="lab">After</span><div class="bartrack"><div class="seg-grind" style="width:30%">grind</div><div class="seg-dir" style="width:70%">think · direct</div></div></div>
+          </div>
+          <blockquote class="closing-hero">Time to direct digitally-created projects, as opposed to having to grind through the work itself.</blockquote>
+        </div>
+      </div>
+    </section>
+
+    {/* ══ §7 — CODA: THIS PAGE WAS MADE THIS WAY (the proof, at a smaller scale) ══ */}
+    <section class="band coda" id="s7">
+      <div class="w su">
+        <div class="coda-panel">
+        <div class="eyebrow-d">This page was made this way</div>
+        <h2 class="sec coda-h">This page was made this way</h2>
+        <p style="color:rgba(255,255,255,.9);max-width:640px;margin-top:14px">So I made this one the way I work — grounded by a human interview (with me), engineered by a dedicated agent team, and gated by four required checkpoints where I reviewed the output, fed back, and changed it. <b>Not rubber-stamped — changed.</b> Tap a checkpoint.</p>
+
+        <MadeThisWay client:visible />
+
+        <div class="rbot-host rbot-teamline"><div style="font-family:var(--mono);color:rgba(255,255,255,.8);font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-top:26px">The agent team</div><span class="rbot-glow rbot--wide" style="left:150px;bottom:-10px;width:130px;height:110px"></span><img class="rbot rbot-walk rbot--wide" src={robots.walkAmber.src} srcset={robots.walkAmber.srcset} sizes="62px" alt="" aria-hidden="true" decoding="async" /></div>
+        <div class="roster">
+          {agentRoster.map((role) => <div class="rcard">{role}</div>)}
+        </div>
+
+        <div class="pq-full pq-ong" style="margin-top:40px">
+          <p class="pq-lead">The work here was delegated. The ownership never was. That's the whole reason I will never say:</p>
+          <blockquote>"Sorry, this was sent by Claude, I don't know why it said that."</blockquote>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    {/* ══ RAIL NAV ══════════════════════════════════════ */}
+    <nav class="rail" aria-label="Section progress">
+      <a href="#s1" class="on" aria-label="1 Hook"></a><a href="#s2" aria-label="2 Triggers"></a><a href="#s3" aria-label="3 Verified middle"></a><a href="#s4" aria-label="4 Oversight"></a><a href="#s5" aria-label="5 Never automate"></a><a href="#s6" aria-label="6 The human moves up"></a><a href="#s7" class="g6" aria-label="7 Made this way"></a>
+    </nav>
+
+    <footer>"Running AI like a workforce" · oisally.com</footer>
+
+  </main>
+
+  {/* Self-contained reveal-on-scroll + rail scroll-spy (the lit dot is the section crossing the viewport's middle) */}
+  <script is:inline>
+    (function () {
+      var io = new IntersectionObserver(
+        function (es) {
+          es.forEach(function (e) {
+            if (e.isIntersecting) e.target.classList.add("live");
+          });
+        },
+        { threshold: 0.12 }
+      );
+      document.querySelectorAll(".rai-page .su").forEach(function (s) {
+        io.observe(s);
+      });
+
+      var links = document.querySelectorAll(".rai-page .rail a");
+      var spy = new IntersectionObserver(
+        function (es) {
+          es.forEach(function (e) {
+            if (e.isIntersecting) {
+              var id = e.target.id;
+              links.forEach(function (l) {
+                l.classList.toggle("on", l.getAttribute("href") === "#" + id);
+              });
+            }
+          });
+        },
+        { rootMargin: "-50% 0px -50% 0px", threshold: 0 }
+      );
+      document.querySelectorAll(".rai-page section[id]").forEach(function (s) {
+        spy.observe(s);
+      });
+    })();
+  </script>
+
+</BaseLayout>

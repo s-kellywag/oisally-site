@@ -1,0 +1,1727 @@
+---
+import { BOOKING_URL, CONTACT_FORM_KEY } from "../../../lib/site-config";
+import BaseLayout from '@layouts/BaseLayout.astro';
+import { ClientRouter } from 'astro:transitions';
+import ExecHeroRoom from '@components/exec-assistant/ExecHeroRoom.svelte';
+import { getImage } from 'astro:assets';
+import salDesk from '@/assets/exec/sal-desk.png';
+import robot1 from '@/assets/exec/robot-1.png';
+import robot2 from '@/assets/exec/robot-2.png';
+import robot3 from '@/assets/exec/robot-3.png';
+import robot4 from '@/assets/exec/robot-4.png';
+import robot5 from '@/assets/exec/robot-5.png';
+import { roomScene } from '@components/exec-assistant/room-assets';
+
+// The opening: the layered painted room (src/assets/exec/room/, see its README)
+const SCENE_BASE = await roomScene({ sal: salDesk });
+// the painted post-its, as CSS variables for the body's section markers
+const NOTE_VARS = (SCENE_BASE.notes ?? []).map((n, i) => `--note-${i + 1}:url(${n.src})`).join(';');
+const ROBOTS = await Promise.all([robot1, robot2, robot3, robot4, robot5].map(async (r) => {
+  const im = await getImage({ src: r, height: 180, format: 'webp', quality: 82 });
+  return { src: im.src, ratio: r.width / r.height };
+}));
+// the five helper robots, for the section hand-offs (each used once)
+const ROOT_VARS = NOTE_VARS + ';' + ROBOTS.map((r, i) => `--robot-${i + 1}:url(${r.src});--robot-${i + 1}-r:${r.ratio.toFixed(4)}`).join(';');
+
+// The opening's five layers: number, name, line and panel tag, verbatim from the layer panels below.
+const HERO_LAYERS = [
+  {
+    "n": "1",
+    "name": "The Constitution",
+    "desc": "Standing instructions: who it is, how it works, what you never automate",
+    "tag": "Layer 1 · Foundation"
+  },
+  {
+    "n": "2",
+    "name": "Memory",
+    "desc": "Persistent, structured knowledge of you, your world, and your preferences",
+    "tag": "Layer 2 · Knowledge"
+  },
+  {
+    "n": "3",
+    "name": "Skills",
+    "desc": "Named, repeatable workflows that run the same way every time",
+    "tag": "Layer 3 · Repeatable work"
+  },
+  {
+    "n": "4",
+    "name": "Agent Team",
+    "desc": "Specialists it dispatches and runs in parallel for reach & complexity",
+    "tag": "Layer 4 · Delegation"
+  },
+  {
+    "n": "5",
+    "name": "Automation & Pipeline",
+    "desc": "The pipeline that produces the artefacts: one command, or none",
+    "tag": "Layer 5 · One command"
+  }
+];
+import '@styles/v2-hub.css';
+import '@styles/v2-exec-assistant.css';
+import '@styles/exec-restyle.css';
+
+// The assistant mascot — a friendly rounded square, recoloured to the SIGNAL
+// purple (the source artefact used a clay tone; this fits the palette and
+// avoids implying any specific vendor).
+---
+
+<BaseLayout
+  title="Building an AI Executive Assistant · Sally Kellaway"
+  description="A case study in applied AI: turning a general-purpose assistant into a persistent second brain. The reusable five-layer architecture, and an honest account of what works and what doesn't yet."
+  ogImage="/images/og-ai-exec-assistant-2026.jpg"
+>
+  <ClientRouter slot="head" />
+  <link slot="head" rel="preconnect" href="https://fonts.googleapis.com" />
+  <link slot="head" rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    slot="head"
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..400&family=Space+Mono:wght@400;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <div class="v2-root aea-r" style={ROOT_VARS}>
+    <a href="#why" class="v2-skip">Skip to the case</a>
+
+    <main>
+      <div class="aea-sheet">
+        <article class="aea">
+          {/* ── HERO — text LEFT / cover art RIGHT (272px) over the field ── */}
+          <ExecHeroRoom
+            client:load
+            seat="I was the glue between a dozen tools"
+            titleMain="Evolving beyond the"
+            titleEm="AI Vending Machine."
+            dek="Turning a general-purpose assistant into a persistent second brain: the reusable five-layer architecture, and an honest account of what works and what doesn't yet."
+            layers={HERO_LAYERS}
+            scene={{ ...SCENE_BASE, robots: ROBOTS }}
+            boardLabel="Five layers, foundation first"
+            scrollTo="why"
+            scrollLabel="Skip to the case"
+          />
+
+          {/* ── CHIP META ROW — Role · Org · Scope · When, on cream after the header ── */}
+          <dl class="aea-chiprow aea-facts">
+            <div class="aea-fact"><dt>Role</dt><dd>Builder / operator</dd></div>
+            <div class="aea-fact"><dt>Org</dt><dd>Personal project</dd></div>
+            <div class="aea-fact"><dt>Scope</dt><dd>Applied-AI assistant</dd></div>
+            <div class="aea-fact"><dt>When</dt><dd>July 2026</dd></div>
+          </dl>
+
+          {/* ── SUB-NAV (jump links) ── */}
+          <nav class="aea-subnav" aria-label="Sections">
+            <div class="aea-subnav-inner">
+              <span class="brand">AI Exec Assistant</span>
+              <a class="navlink" href="#why">The problem</a>
+              <a class="navlink" href="#example-intro">The setup</a>
+              <a class="navlink" href="#portfolio">What it runs</a>
+              <a class="navlink" href="#model">The five layers</a>
+              <a class="navlink" href="#usage">Using it</a>
+              <a class="navlink" href="#boundaries">Edges &amp; rules</a>
+              <a class="navlink" href="#build">Build your own</a>
+              <a class="navlink" href="#faq">Questions</a>
+              <a class="navlink" href="#workshop">Book a workshop</a>
+              <a class="navlink" href="#close">Where it leaves me</a>
+            </div>
+          </nav>
+
+          {/* ── WHY ── */}
+          <section class="aea-section" id="why">
+            <div class="aea-wrap">
+              <p class="aea-eyebrow">Why a chatbot isn't enough</p>
+              <h2>The problem with treating AI as a search box</h2>
+              <p class="intro">
+                Used as a search box, one question and one answer at a time, an assistant never learns
+                your world and how to support you. You stay the integration layer, holding all the
+                context and the plan yourself, and you get a fraction of the value on offer. I can't size
+                that fraction honestly, and I'm not going to pretend otherwise: the numbers further down
+                are my own estimates of specific tasks, not a measurement of what I left on the table.
+              </p>
+              <p>
+                The failure mode first. Out of the box, a chatbot-style assistant has amnesia: every
+                conversation (session) starts from zero. It never builds on yesterday, and can't be
+                trusted with anything that matters, because you have to re-explain everything (including
+                the rules of do and do not) every time.
+              </p>
+              <p>
+                To be fair, the better tools now ship some of this themselves: projects, files, context
+                that carries between sessions. That plumbing is real and it helps. But it arrives empty.
+                Nothing in it decides what's worth remembering, what your rules are, or what should
+                happen before you ask. That part is yours to build, and it's what the rest of this page
+                is about.
+              </p>
+              <div class="aea-grid2" style="margin-top:36px;">
+                <div class="aea-card">
+                  <div class="k">The chatbot weaknesses</div>
+                  <ul class="aea-list">
+                    <li>Amnesia: forgets your role, your team, your preferences between chats.</li>
+                    <li>You are the integration layer: copy-pasting context in and answers out.</li>
+                    <li>No repeatable process: the same task might be done five different ways day to day.</li>
+                    <li>One operator doing everything: no specialisation, no parallelism.</li>
+                    <li>Purely reactive: it only ever waits for you to ask.</li>
+                  </ul>
+                </div>
+                <div class="aea-card">
+                  <div class="k">An assistant that compounds</div>
+                  <ul class="aea-list">
+                    <li><b>Remembers</b>: who you are, how you like to work, what's happening this quarter. Everything down to specific rules you set together.</li>
+                    <li><b>Has skills</b>: named, repeatable workflows that run the same way every time. You define once, utilise when appropriate.</li>
+                    <li><b>Delegates</b>: hands work onwards to a team of specialists it can dispatch and run in parallel.</li>
+                    <li><b>Runs on its own</b>: scheduled work that produces artefacts before you ask.</li>
+                    <li><b>Improves</b>: every correction is captured, so you never repeat yourself.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <figure class="aea-modes" aria-label="Three ways to run the same request: single call, workflow, and agent team">
+                <figcaption class="aea-modes-cap">The same request, three ways to run it.</figcaption>
+                <div class="aea-modes-grid">
+
+                  <div class="aea-mode" style="--mc: var(--l-foundation)">
+                    <div class="aea-mode-hd"><span class="aea-mode-tag">Single call</span><span class="aea-mode-sub">a chat turn</span></div>
+                    <div class="aea-mode-flow">
+                      <div class="aea-node you">You</div>
+                      <div class="aea-conn">⇅</div>
+                      <div class="aea-node solid">model</div>
+                    </div>
+                    <p class="aea-mode-note">One turn, answer out. Nothing remembered, nothing delegated. (The vending machine.)</p>
+                  </div>
+
+                  <div class="aea-mode" style="--mc: var(--l-skills)">
+                    <div class="aea-mode-hd"><span class="aea-mode-tag">Workflow</span><span class="aea-mode-sub">skill / pipeline</span></div>
+                    <div class="aea-mode-flow">
+                      <div class="aea-triggers">
+                        <div class="aea-node you">You</div>
+                        <div class="aea-node sched">⏱ Scheduled</div>
+                      </div>
+                      <div class="aea-fan-label">two entry points</div>
+                      <div class="aea-conn">↓</div>
+                      <div class="aea-chain"><span class="st">ingest</span><span class="ar">→</span><span class="st">synth</span><span class="ar">→</span><span class="st">render</span><span class="ar">→</span><span class="st">publish</span></div>
+                      <div class="aea-conn">↓</div>
+                      <div class="aea-node ghost">one output</div>
+                    </div>
+                    <p class="aea-mode-note">A fixed chain, same shape every run. Kicked off on demand or on a schedule.</p>
+                  </div>
+
+                  <div class="aea-mode" style="--mc: var(--l-agents)">
+                    <div class="aea-mode-hd"><span class="aea-mode-tag">Agent team</span><span class="aea-mode-sub">orchestrated</span></div>
+                    <div class="aea-mode-flow">
+                      <div class="aea-node you">You</div>
+                      <div class="aea-conn">↓</div>
+                      <div class="aea-node solid">orchestrator</div>
+                      <div class="aea-conn">↓</div>
+                      <div class="aea-fan"><span class="ag">A</span><span class="ag">B</span><span class="ag">C</span></div>
+                      <div class="aea-fan-label">parallel · own context</div>
+                      <div class="aea-conn">↓</div>
+                      <div class="aea-node ghost">synthesis</div>
+                    </div>
+                    <p class="aea-mode-note">Orchestrator fans out to specialists, then synthesises one answer.</p>
+                  </div>
+
+                </div>
+              </figure>
+
+              <div class="aea-callout aea-slip">
+                <p>
+                  <b>The shift:</b> from a tool you <em>operate</em> to a system that <em>operates for
+                  you</em>. The rest of this case study is the architecture that gets you there: the one
+                  tool you start with, and the five layers that scaffold underneath it.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          {/* ── WORKED EXAMPLE INTRO ── */}
+          <section class="aea-section alt brk" id="example-intro">
+            <div class="aea-wrap">
+              <p class="aea-eyebrow">The worked example</p>
+              <h2>My two assistants, one method</h2>
+              <p class="intro">
+                This is my own system, so let me stop describing it from a distance. I'm a lead engineering program
+                manager, and before any of this existed, prepping for a meeting meant a frantic 15-minute
+                scramble through scattered query links. After an org reshuffle it got worse: I had to
+                rebuild the queries and the tracking from nothing. What I built isn't a dashboard or a bot, it's
+                <b>the assistant itself</b>: a consolidation layer, a second brain, one place holding the
+                context that was otherwise spread across a dozen tabs.
+              </p>
+
+              {/* ── WHY: the conditions that made this necessary ── */}
+              <div class="aea-grid3" style="margin-top:30px;">
+                <div class="aea-card">
+                  <div class="k">Where I was working from</div>
+                  <ul class="aea-list sm">
+                    <li>A program manager in a <b>reactive phase</b>: my weekly priorities were set for me</li>
+                    <li>Days spent bouncing between short tasks</li>
+                    <li>Executive meetings 2 to 3 times a week</li>
+                    <li>A manager who reviews me but sees little of the actual work</li>
+                    <li>And outside all that: I wanted to <b>build up a body of case studies</b> and worked examples, which meant driving steady progress across many parallel projects at once</li>
+                  </ul>
+                </div>
+                <div class="aea-card">
+                  <div class="k">The real pain point</div>
+                  <ul class="aea-list sm">
+                    <li>Context spread: scattered across dashboards, a bug database, wiki pages, chat threads</li>
+                    <li>Projects handed over or inherited with <b>no documentation</b></li>
+                    <li>I <em>was</em> the integration layer</li>
+                    <li>Moving too fast for a to-do list to stick. The need was blunt: <b>a second brain</b></li>
+                    <li>Too many threads running at once to hold the state of them all, so the ambitious work stalled while the reactive work ate the week</li>
+                  </ul>
+                </div>
+                <div class="aea-card">
+                  <div class="k">The artefacts (outputs, not the point)</div>
+                  <ul class="aea-list sm">
+                    <li>Deep wiki: used for grounding. Project &amp; program knowledge bases.</li>
+                    <li>PM wiki: "How to PM" and handoff knowledge bases, not project related.</li>
+                    <li>Functional documents: Discussion guides for meetings, reviews and other ad-hoc day-to-day documents for sharing.</li>
+                    <li>Analytical work: clustering &amp; explaining hundreds of tickets</li>
+                  </ul>
+                </div>
+              </div>
+
+              {/* ── WHAT I BUILT: the two-assistant split, as the answer to the above ── */}
+              <p style="max-width:730px; margin-top:34px;">
+                So here's what I built, and the one structural decision worth knowing up front because the
+                examples that follow come from both: <b>I run two assistants, not one.</b> Same method,
+                same five layers, deliberately separate spaces and separate memory. Work context never
+                mixes with personal.
+              </p>
+              <div class="aea-grid2" style="margin-top:22px;">
+                <div class="aea-card">
+                  <div class="k">🏢 The work one</div>
+                  <ul class="aea-list sm">
+                    <li>Program and project knowledge bases</li>
+                    <li>The tracker queries that matter, and what counts as a risk</li>
+                    <li>The executive brief, on a cadence</li>
+                    <li>Triage, analysis, and the scheduled daily pipeline</li>
+                  </ul>
+                  <p class="aea-endnote" style="margin-top:10px;">Replaced 40+ hours of manual reporting, and saves 2–4 hours a week on executive-meeting prep (my estimate).</p>
+                </div>
+                <div class="aea-card">
+                  <div class="k">🏠 The home one</div>
+                  <ul class="aea-list sm">
+                    <li>CV and achievements pipeline, job search</li>
+                    <li>Interview-story capture</li>
+                    <li>Case-study capture and sanitization</li>
+                    <li>A daily list of what's actually outstanding across the rest of life</li>
+                  </ul>
+                  <p class="aea-endnote" style="margin-top:10px;">Saves me about 6–8 hours a week.</p>
+                </div>
+              </div>
+              <p class="aea-endnote" style="margin-top:14px;">
+                The work one came first and carries most of the examples below. The home one came second,
+                once the method had proved itself. Each example is tagged <b>work</b> or <b>home</b> so
+                you always know which one you're looking at. Read "tracker" as your issue system, "wiki"
+                as your documentation hub, and "the executive" as whoever you brief. The layers don't
+                change.
+              </p>
+            </div>
+          </section>
+
+          {/* ── PORTFOLIO MAP ── */}
+          <section class="aea-section brk" id="portfolio">
+            <div class="aea-wrap">
+              <p class="aea-eyebrow">Everything they run</p>
+              <h2>One assistant per domain, not a tool per task</h2>
+              <p class="intro">
+                Here's the case for the assistant being the most useful place to start: each one is the
+                shared context layer under a whole portfolio, rather than a separate bot per job. These
+                are the archetypes they help run, generalised but the real shape. Two hubs, two walled-off
+                worlds.
+              </p>
+              <p style="max-width:730px;">
+                Concretely, what "shared" buys you: the same note describing how my executive wants risks
+                surfaced is what shapes the Recurring-intelligence brief <em>and</em> the way
+                Analytical-support explains a pile of tickets. Neither cluster keeps its own copy. Eight
+                separate bots would each have to be told that separately, and they'd drift apart the first
+                time it changed. That's the whole argument for one brain per domain: the context is
+                written once, and everything downstream inherits it.
+              </p>
+
+              <div class="aea-domains">
+                {/* ── WORK DOMAIN ── */}
+                <div class="aea-domain-col">
+                  <div class="aea-hub">
+                    <div class="node">
+                      <span class="badge">
+                        <img src={ROBOTS[0].src} alt="" aria-hidden="true" width={Math.round(44 * ROBOTS[0].ratio)} height="44" loading="lazy" decoding="async" style="display:block" />
+                      </span>
+                      <span><b>🏢 The work one</b><span class="node-sub">program context hub</span></span>
+                    </div>
+                  </div>
+                  <p class="aea-hub-link">↓&nbsp; holds context across &nbsp;↓</p>
+                  <div class="aea-pgrid">
+                    <div class="aea-pcard" style="--cc: var(--l-automation)">
+                      <h4>Recurring intelligence</h4>
+                      <p class="sub">The reporting engine</p>
+                      <ul class="aea-list sm">
+                        <li>Executive pre-meeting brief</li>
+                        <li>Org health dashboard</li>
+                        <li>Manager visibility doc</li>
+                        <li>Daily status briefs</li>
+                      </ul>
+                    </div>
+                    <div class="aea-pcard" style="--cc: var(--l-agents)">
+                      <h4>Program workstreams</h4>
+                      <p class="sub">The delivery work</p>
+                      <ul class="aea-list sm">
+                        <li>Legacy-product sunset roadmap</li>
+                        <li>New Feature Creation program</li>
+                        <li>Critical dependency logging</li>
+                        <li>Cross-program parity codebase</li>
+                      </ul>
+                    </div>
+                    <div class="aea-pcard" style="--cc: var(--l-memory)">
+                      <h4>Knowledge &amp; accountability</h4>
+                      <p class="sub">The documentation layer</p>
+                      <ul class="aea-list sm">
+                        <li>Project &amp; program knowledge bases</li>
+                        <li>Cross-team accountability KBs</li>
+                        <li>Handoff / inherited-context KBs</li>
+                        <li>Reference catalogues</li>
+                      </ul>
+                    </div>
+                    <div class="aea-pcard" style="--cc: var(--l-skills)">
+                      <h4>Analytical support</h4>
+                      <p class="sub">Delegated for expertise</p>
+                      <ul class="aea-list sm">
+                        <li>Ticket clustering &amp; explanation</li>
+                        <li>Administration</li>
+                        <li>Data &amp; metrics analytics</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+                {/* ── the wall between them ── */}
+                <div class="aea-domain-wall" aria-hidden="true"><span>separate spaces · separate memory</span></div>
+
+                {/* ── HOME DOMAIN ── */}
+                <div class="aea-domain-col">
+                  <div class="aea-hub">
+                    <div class="node home">
+                      <span class="badge">
+                        <img src={ROBOTS[4].src} alt="" aria-hidden="true" width={Math.round(44 * ROBOTS[4].ratio)} height="44" loading="lazy" decoding="async" style="display:block" />
+                      </span>
+                      <span><b>🏠 The home one</b><span class="node-sub">everything that isn't work</span></span>
+                    </div>
+                  </div>
+                  <p class="aea-hub-link">↓&nbsp; holds context across &nbsp;↓</p>
+                  <div class="aea-pgrid">
+                    <div class="aea-pcard sep" style="--cc: var(--l-memory)">
+                      <h4>Study</h4>
+                      <p class="sub">The degree, structured</p>
+                      <ul class="aea-list sm">
+                        <li>Structuring my MBA coursework and deadlines</li>
+                        <li>Working through the harder material</li>
+                        <li>Keeping a term's worth of threads straight</li>
+                      </ul>
+                    </div>
+                    <div class="aea-pcard sep" style="--cc: var(--l-agents)">
+                      <h4>Portfolio &amp; making</h4>
+                      <p class="sub">The body of work</p>
+                      <ul class="aea-list sm">
+                        <li>Building this portfolio site</li>
+                        <li>Interactive case studies, end to end</li>
+                        <li>Case-study capture and sanitization</li>
+                      </ul>
+                    </div>
+                    <div class="aea-pcard sep" style="--cc: var(--l-skills)">
+                      <h4>The job search</h4>
+                      <p class="sub">Agentic, and running daily</p>
+                      <ul class="aea-list sm">
+                        <li>Scanning the sources for new roles</li>
+                        <li>Tailoring the CV per application</li>
+                        <li>Interview-story capture</li>
+                        <li>Achievements pipeline</li>
+                      </ul>
+                    </div>
+                    <div class="aea-pcard sep" style="--cc: var(--l-foundation)">
+                      <h4>Life logistics</h4>
+                      <p class="sub">The rest of it</p>
+                      <ul class="aea-list sm">
+                        <li>Travel planning and bookings</li>
+                        <li>The daily "what's actually outstanding" list</li>
+                        <li>Other efforts that matter but slip</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <p class="aea-endnote">
+                The two are deliberately walled off from each other: separate grounded spaces, separate
+                memory, nothing crossing between them. Same method on both sides, and the same principle
+                as the work I'll never hand over, below.
+              </p>
+
+              <h3 style="font-size:1.45rem; margin:52px 0 6px;">Zoom in: three tasks, before and after</h3>
+              <p style="max-width:730px; color:var(--aea-ink-2); margin-bottom:6px;">
+                The map above is the <em>breadth</em>. This is the <em>leverage</em>: three tasks pulled
+                straight off those clusters (the tag on each shows which one), and the effort each moved
+                off me once memory, skills and the pipeline were carrying the middle. Program workstreams
+                aren't shown: the delivery work is where I stayed most hands-on, so there's no
+                before-and-after worth claiming.
+              </p>
+
+              <div class="aea-xhead">
+                <div class="h was">Was: high human effort</div>
+                <div class="h now">Now: with the assistant</div>
+              </div>
+              <div class="aea-xlate">
+                <div class="aea-xitem" style="--cc: var(--l-memory)">
+                  <div class="aea-xtask"><span class="ico">🤝</span> Cross-team accountability &amp; handoff <span class="ctag">Knowledge &amp; accountability</span></div>
+                  <div class="aea-xrow">
+                    <div class="aea-xcard was">
+                      <div class="metric">⏱ Hours a week, chasing &amp; re-typing <span class="basis">estimated</span></div>
+                      <ul class="aea-list sm">
+                        <li>Deflecting teams meant constant nagging and chasing</li>
+                        <li>A new team inherited undocumented code, with no handover</li>
+                        <li>Everything re-documented by hand, repeatedly</li>
+                      </ul>
+                    </div>
+                    <div class="aea-xarrow">→</div>
+                    <div class="aea-xcard now">
+                      <div class="metric">⏱ Minutes to update <span class="basis">estimated</span></div>
+                      <ul class="aea-list sm">
+                        <li>Accountability knowledge base pins who owns what</li>
+                        <li>Handoff knowledge bases capture the inherited context</li>
+                        <li>Re-used live as discussion guides in meetings</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="aea-xitem" style="--cc: var(--l-automation)">
+                  <div class="aea-xtask"><span class="ico">📊</span> Live counts for director / exec meetings <span class="aea-domain work">work</span> <span class="ctag">Recurring intelligence</span></div>
+                  <div class="aea-xrow">
+                    <div class="aea-xcard was">
+                      <div class="metric">⏱ 2–4 hours every week <span class="basis">estimated</span></div>
+                      <ul class="aea-list sm">
+                        <li>Numbers hand-copied into static wiki tables</li>
+                        <li>The "live" version took <em>days</em>: query languages didn't match</li>
+                        <li>Stale the moment it published</li>
+                      </ul>
+                    </div>
+                    <div class="aea-xarrow">→</div>
+                    <div class="aea-xcard now">
+                      <div class="metric">⏱ Minutes, on a schedule <span class="basis">estimated</span></div>
+                      <ul class="aea-list sm">
+                        <li>A scheduled skill re-queries and rewrites the page</li>
+                        <li>Taken straight into director meetings</li>
+                        <li>Always current, never manually copied</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="aea-xitem" style="--cc: var(--l-skills)">
+                  <div class="aea-xtask"><span class="ico">🔍</span> Analytical work (delegated for expertise) <span class="ctag">Analytical support</span></div>
+                  <div class="aea-xrow">
+                    <div class="aea-xcard was">
+                      <div class="metric">⏱ Hours of manual reading <span class="basis">estimated</span></div>
+                      <ul class="aea-list sm">
+                        <li>Reading hundreds of tickets to find patterns</li>
+                        <li>Planning fiddly component-administration changes</li>
+                        <li>Slow, exacting, easy to lose the thread</li>
+                      </ul>
+                    </div>
+                    <div class="aea-xarrow">→</div>
+                    <div class="aea-xcard now">
+                      <div class="metric">⏱ Minutes to a clustered set <span class="basis">estimated</span></div>
+                      <ul class="aea-list sm">
+                        <li>Clusters large ticket sets and explains them</li>
+                        <li>Drafts the administration change-plans</li>
+                        <li>Delegated for analytical reach, not scale</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="aea-callout aea-slip" style="margin-top:26px;">
+                <p>
+                  <b>Honest caveat: effort moved, human not removed.</b> Every row shifted effort
+                  <em>off</em> me; none of them deleted me. And read the times as ranges, not
+                  guarantees: they're my own estimates of before and after, not instrumented
+                  measurements, which is why each one says so. The biggest, most-used wins (the knowledge
+                  bases) are also the least "automated" of all: they're consolidation, not magic.
+                </p>
+              </div>
+
+              {/* ── RECEIPT STRIP (was the standalone #results section; the numbers now sit
+                     directly under the before/after evidence they summarise) ── */}
+              <div class="aea-rail-label" style="margin-top:34px;">And two the table doesn't show</div>
+              <div class="aea-receipt-strip two">
+                <div class="aea-receipt sm">
+                  <div class="fig">~25 notes · 5 layers · 6 specialists</div>
+                  <div class="cap">the size of the thing itself: memory · architecture · the agent roster</div>
+                </div>
+                <div class="aea-receipt caveat">
+                  <div class="fig">Unread for months, now in use</div>
+                  <div class="cap">the hard half was adoption, and the fix was in the artefact</div>
+                </div>
+              </div>
+
+            </div>
+          </section>
+
+          {/* ── THE MODEL + LAYERS ── */}
+          <section class="aea-section alt" id="model">
+            <div class="aea-wrap">
+              <p class="aea-eyebrow">The mental model</p>
+              <h2>Five layers, foundation first</h2>
+              <p class="intro">
+                Each layer stands alone and delivers value on its own. Stacked, they compound: memory
+                makes skills smarter, skills give agents something to do, automation runs the whole thing
+                on a schedule. Start with the foundation: you don't need all five to get value on day
+                one.
+              </p>
+              <p class="intro" style="margin-top:14px;">
+                The single call, workflow and agent-team modes from earlier are also a ladder of how much you hand over. A one-off ask stays a plain
+                conversation (a <b>single call</b>). Work you repeat becomes a <b>skill or pipeline</b>,
+                a fixed workflow you can trust to run the same way. Only the biggest, most varied jobs
+                justify an <b>agent team</b>. The craft is picking the lightest tier that does the job,
+                not the most autonomous one. For the worked version of that call — three real decisions,
+                and the tell for each — see
+                <a href="/projects/ai-exec-assistant/agent-vs-workflow">Team, skill, or just a session? →</a>
+              </p>
+
+              <p class="aea-stack-note" style="margin:34px 0 14px;">Select a layer below to see its detail</p>
+              <div class="aea-stack aea-board">
+                <button class="aea-layer active" style="--lc: var(--l-foundation)" data-goto="foundation">
+                  <span class="num">1</span>
+                  <span class="lt"><b>The Constitution</b><span>Standing instructions: who it is, how it works, what you never automate</span></span>
+                  <span class="go">Explore →</span>
+                </button>
+                <button class="aea-layer" style="--lc: var(--l-memory)" data-goto="memory">
+                  <span class="num">2</span>
+                  <span class="lt"><b>Memory</b><span>Persistent, structured knowledge of you, your world, and your preferences</span></span>
+                  <span class="go">Explore →</span>
+                </button>
+                <button class="aea-layer" style="--lc: var(--l-skills)" data-goto="skills">
+                  <span class="num">3</span>
+                  <span class="lt"><b>Skills</b><span>Named, repeatable workflows that run the same way every time</span></span>
+                  <span class="go">Explore →</span>
+                </button>
+                <button class="aea-layer" style="--lc: var(--l-agents)" data-goto="agents">
+                  <span class="num">4</span>
+                  <span class="lt"><b>Agent Team</b><span>Specialists it dispatches and runs in parallel for reach &amp; complexity</span></span>
+                  <span class="go">Explore →</span>
+                </button>
+                <button class="aea-layer" style="--lc: var(--l-automation)" data-goto="automation">
+                  <span class="num">5</span>
+                  <span class="lt"><b>Automation &amp; Pipeline</b><span>The pipeline that produces the artefacts: one command, or none</span></span>
+                  <span class="go">Explore →</span>
+                </button>
+              </div>
+
+              {/* Two findings that live inside the panels above but are too load-bearing to
+                  sit behind a click, so they're surfaced here as well. */}
+              <div class="aea-callout aea-slip" style="margin-bottom:30px;">
+                <p><b>Two things the layers taught me, before you open any of them:</b></p>
+                <ul class="aea-list" style="margin-top:10px;">
+                  <li><b>The agent team is the layer I under-use.</b> I ask for parallel specialists and often get solo, serial work instead. The teams that do fire live in separate, dedicated sessions, not in the daily flow.</li>
+                  <li><b>Automating the work was the easy half.</b> The brief published itself every morning for months while I didn't read it. What fixed that was iterating the artefact until it was worth opening, not trying harder.</li>
+                </ul>
+              </div>
+
+              {/* FOUNDATION */}
+              <div class="aea-panel active" id="p-foundation" style="--tc: var(--l-foundation)">
+                <div class="aea-panel-head"><h3>The Constitution</h3><span class="tag">Layer 1 · Foundation</span></div>
+                <p class="role">
+                  A standing set of instructions the assistant reads at the start of every conversation.
+                  It answers three questions before any work begins: <b>who am I, how do you want me to
+                  work, and what am I never allowed to do on my own?</b>
+                </p>
+                <div class="aea-split">
+                  <div>
+                    <h4>What goes in it</h4>
+                    <ul class="aea-list">
+                      <li><b>Identity &amp; scope</b>: the role it plays, whose world it operates in, what's in and out of bounds.</li>
+                      <li><b>Working and communication style</b>: dashboards vs prose, terse vs detailed, house formatting rules, pet peeves ("never use that word").</li>
+                      <li><b>Domain conventions</b>: the vocabulary, tools, and recurring formats specific to your world.</li>
+                      <li><b>Guardrails</b>: what always needs your sign-off; what it must never send, delete, or publish unprompted.</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h4>Why it matters</h4>
+                    <ul class="aea-list">
+                      <li>It's the difference between an assistant that sounds like <b>you</b> and one that sounds like generic AI.</li>
+                      <li>It removes the tax of re-explaining preferences in every chat.</li>
+                      <li>It encodes judgement, "confirm before anything outward-facing", so autonomy stays safe.</li>
+                      <li>It's a living document: every correction you give can be promoted into a permanent rule.</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="aea-example" style="--tc: var(--l-foundation)">
+                  <div class="k">In the worked example <span class="aea-domain work">work</span></div>
+                  <p>
+                    Through your communications, the plain text files that get built capture the "constitution"
+                    as things like: "prefer glanceable dashboards, not text I have to read aloud"; "frame
+                    disagreements by role, not by name"; "the executive must never learn about a risk for
+                    the first time in a live meeting." Those aren't preferences the AI could guess:
+                    they're hard-won, and now permanent.
+                  </p>
+                </div>
+              </div>
+
+              {/* MEMORY */}
+              <div class="aea-panel" id="p-memory" style="--tc: var(--l-memory)">
+                <div class="aea-panel-head"><h3>Memory</h3><span class="tag">Layer 2 · Knowledge</span></div>
+                <p class="role">
+                  Structured, persistent notes the assistant writes for itself and reads back across
+                  conversations: in practice, plain markdown files in a folder. This is what turns a
+                  stateless chatbot into a system that <b>builds on what came before</b>, and what frees
+                  you from a single long chat (see the questions at the end).
+                </p>
+                <div class="aea-split">
+                  <div>
+                    <h4>How it gets structured</h4>
+                    <ul class="aea-list">
+                      <li><b>One fact per file</b>: small, focused notes beat one giant document.</li>
+                      <li><b>An index</b>: a single contents page loaded every session, one line per note.</li>
+                      <li><b>Typed notes</b>: sort each into a category so the assistant knows how to treat it.</li>
+                      <li><b>Cross-links</b>: notes reference each other, so pulling one surfaces the neighbours.</li>
+                    </ul>
+                    <h4 style="margin-top:22px;">Four ways to build a memory</h4>
+                    <ul class="aea-list">
+                      <li><b>Who you are</b>: role, seniority, the people around you.</li>
+                      <li><b>Feedback</b>: corrections and confirmed approaches, <em>with the reason why</em>.</li>
+                      <li><b>Projects</b>: the state of ongoing work not derivable from any system.</li>
+                      <li><b>Reference</b>: pointers to external resources, dashboards, tickets.</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h4>The discipline that makes it work</h4>
+                    <ul class="aea-list">
+                      <li><b>Don't store what a system already knows</b>: capture what was non-obvious, not the raw data.</li>
+                      <li><b>Update, don't duplicate</b>: one topic, one note; correct it when it changes.</li>
+                      <li><b>Delete what's wrong</b>: stale memory is worse than none.</li>
+                      <li><b>Treat recalled memory as a snapshot</b>: verify against reality before acting on it.</li>
+                    </ul>
+                    <div class="aea-example" style="--tc: var(--l-memory); margin-top:22px;">
+                      <div class="k">In the worked example <span class="aea-domain work">work</span></div>
+                      <p>
+                        ~25 notes: who I am and how my executive partner likes to be briefed; the
+                        org's program hierarchy; the exact set of tracker queries that matter; a running
+                        log of design decisions for each artefact. New session, full context, zero
+                        re-explaining.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <details class="aea-details">
+                  <summary>What a single memory note looks like</summary>
+                  <div class="body">
+                    <p style="margin-top:14px;">
+                      Each note is a short text file with a little structured header so the assistant can
+                      decide, at a glance, whether it's relevant to what you're asking right now:
+                    </p>
+<pre><code><span class="c">--- header ---</span>
+name: how-the-exec-likes-briefs
+type: feedback
+summary: <span class="g">The executive wants risks surfaced before meetings, never in them</span>
+<span class="c">--- the fact ---</span>
+Lead every brief with a single health signal and a one-line status.
+<span class="y">Why:</span> the exec's north star is "no surprises in a live review."
+<span class="y">How to apply:</span> put the delta since last brief up top; link every
+number back to its source so it can be verified in one click.</code></pre>
+                    <p>Multiply that by a couple of dozen and the assistant has a working model of your entire operating context.</p>
+                  </div>
+                </details>
+              </div>
+
+              {/* SKILLS */}
+              <div class="aea-panel" id="p-skills" style="--tc: var(--l-skills)">
+                <div class="aea-panel-head"><h3>Skills</h3><span class="tag">Layer 3 · Repeatable work</span></div>
+                <p class="role">
+                  Named, packaged workflows for the tasks you do again and again. Instead of describing
+                  the steps every time, you invoke the skill by name and it runs the same reliable way,
+                  every time.
+                </p>
+                <div class="aea-split">
+                  <div>
+                    <h4>Why skills, not just prompts</h4>
+                    <ul class="aea-list">
+                      <li><b>Consistency</b>: the daily brief always has the same shape, whoever's tired.</li>
+                      <li><b>Encoded expertise</b>: the hard-won "how" lives in the skill, not in your head.</li>
+                      <li><b>Shareable</b>: a good skill can be handed to a teammate wholesale.</li>
+                      <li><b>Composable</b>: one skill can call another (generate a report, then publish it).</li>
+                    </ul>
+                    <p style="margin-top:12px; font-size:14px; color:var(--aea-ink-3);">
+                      The judgement call: build a skill only when a task <em>repeats</em>. A one-off
+                      request stays a plain conversation, a single call. Packaging something you'll do
+                      once is wasted effort and can potentially confuse your agent teams in the future.
+                    </p>
+                  </div>
+                  <div>
+                    <h4>A starter skill library (for a software PM)</h4>
+                    <ul class="aea-list">
+                      <li><b>Daily brief</b>: pull the metrics, write highlights &amp; risks, format for the audience.</li>
+                      <li><b>Meeting prep</b>: assemble what changed, what they'll ask, what to raise proactively.</li>
+                      <li><b>Triage</b>: categorise new items, spot duplicates, propose priorities, draft the agenda.</li>
+                      <li><b>Readiness review</b>: a go / no-go assessment with a recommendation.</li>
+                      <li><b>Publish</b>: take finished content and put it live in the right place, formatted correctly.</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="aea-example" style="--tc: var(--l-skills)">
+                  <div class="k">In the worked example <span class="aea-domain work">work</span></div>
+                  <p>
+                    Typing <code>/daily-brief</code> triggers a defined sequence: query the tracker,
+                    compute the numbers, draft the report in my house style, and (optionally)
+                    publish it to the wiki. What used to be a daily scramble is a one-line request,
+                    and it comes out consistent, because the skill, not the mood, decides the format.
+                  </p>
+                </div>
+                <p style="margin-top:18px; font-size:15px; color:var(--aea-ink-3);">
+                  <b style="color:var(--aea-ink)">How you actually make one.</b> You don't write it, you
+                  describe it. In the middle of doing the task the slow way, say: "turn what we just did
+                  into a repeatable skill called meeting-prep, and save it." The assistant writes the
+                  instruction file and stores it for you. The natural moment is the second or third time
+                  you catch yourself explaining the same steps.
+                </p>
+                <details class="aea-details">
+                  <summary>How a skill differs from just asking</summary>
+                  <div class="body">
+                    <div class="aea-split" style="margin-top:14px;">
+                      <div>
+                        <h4>Ad-hoc prompt</h4>
+                        <ul class="aea-list">
+                          <li>"Can you write a status update? Include the open bugs, and remember I like bullets, and pull from the tracker, and..."</li>
+                          <li>Slightly different every week.</li>
+                          <li>Relies on you remembering all the steps.</li>
+                        </ul>
+                      </div>
+                      <div>
+                        <h4>A skill</h4>
+                        <ul class="aea-list">
+                          <li><code>/daily-brief</code></li>
+                          <li>Identical structure every time.</li>
+                          <li>The steps, data sources, and format live inside the skill.</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </details>
+              </div>
+
+              {/* AGENTS */}
+              <div class="aea-panel" id="p-agents" style="--tc: var(--l-agents)">
+                <div class="aea-panel-head"><h3>Agent Team</h3><span class="tag">Layer 4 · Delegation</span></div>
+                <p class="role">
+                  A roster of specialists the main assistant can dispatch, each with a narrow job, several
+                  at once. Unlike a skill (which runs in the main conversation), each agent works in its
+                  own context, which is what lets them run in parallel. Invoked on purpose for the big
+                  jobs, not an always-on swarm.
+                </p>
+                <div class="aea-split">
+                  <div>
+                    <h4>Four questions before you build a team</h4>
+                    <ul class="aea-list">
+                      <li><b>Complexity</b>: genuinely many sub-problems, or really just one? A team only pays off when the work actually splits.</li>
+                      <li><b>Value</b>: worth the extra tokens and orchestration overhead? Most asks aren't.</li>
+                      <li><b>Viability</b>: can the pieces truly run in parallel, or do they collapse back to sequential?</li>
+                      <li><b>Cost of error</b>: if a specialist goes wrong unattended, how bad is it, and would I catch it?</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h4>How it's organised</h4>
+                    <ul class="aea-list">
+                      <li>One <b>orchestrator</b> that plans the work and assembles the result.</li>
+                      <li>Several <b>specialists</b>: each a focused role with only the tools it needs.</li>
+                      <li>Independent work runs <b>in parallel</b>; dependent work runs in sequence.</li>
+                      <li>The orchestrator keeps the <b>conclusion</b>, not the mess: you see the synthesis.</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="aea-grid3" style="margin-top:26px;">
+                  <div class="aea-card"><div class="k" style="color:var(--l-agents)">Analyst</div><p>Assesses risk and readiness; produces the scorecard.</p></div>
+                  <div class="aea-card"><div class="k" style="color:var(--l-agents)">Coordinator</div><p>Runs bug triage: categorise, dedupe, prioritise.</p></div>
+                  <div class="aea-card"><div class="k" style="color:var(--l-agents)">Writer</div><p>Turns data into stakeholder-ready narrative.</p></div>
+                  <div class="aea-card"><div class="k" style="color:var(--l-agents)">Planner</div><p>Breaks milestones into work, tracks slippage.</p></div>
+                  <div class="aea-card"><div class="k" style="color:var(--l-agents)">Query specialist</div><p>Translates plain-English asks into precise queries.</p></div>
+                  <div class="aea-card"><div class="k" style="color:var(--l-agents)">Publisher</div><p>Formats and pushes content to its final home.</p></div>
+                </div>
+                <div class="aea-example" style="--tc: var(--l-agents)">
+                  <div class="k">In the worked example <span class="aea-domain work">work</span></div>
+                  <p>
+                    Ahead of a release checkpoint, the orchestrator dispatches the analyst, planner, and
+                    query specialist <em>at the same time</em>. Minutes later it hands back one synthesised
+                    readiness view, work that would take a person a full afternoon of switching between
+                    tools and spreadsheets.
+                  </p>
+                </div>
+                <p style="margin-top:18px; font-size:15px; color:var(--aea-ink-3);">
+                  <b style="color:var(--aea-ink)">Two honest admissions.</b> First, this layer is
+                  <em>under-used</em>: I ask for parallel specialists and often get solo, serial work
+                  instead. The orchestration muscle is real, but even the technology can be lazy. Second,
+                  the teams that <em>do</em> fire live in <em>separate, dedicated sessions</em> (a
+                  documentation build, a research push), not in the daily flow.
+                </p>
+              </div>
+
+              {/* AUTOMATION */}
+              <div class="aea-panel" id="p-automation" style="--tc: var(--l-automation)">
+                <div class="aea-panel-head"><h3>Automation &amp; Pipeline</h3><span class="tag">Layer 5 · One command</span></div>
+                <p class="role">
+                  A pipeline (pull data, make sense of it, produce the artefact, publish) wired to run
+                  end-to-end on a <b>daily schedule</b>, and on demand. The finished draft is there to
+                  react to, not build.
+                </p>
+                <div class="aea-split">
+                  <div>
+                    <h4>The pipeline stages</h4>
+                    <ul class="aea-list">
+                      <li><b>Ingest</b>: tracker queries, wiki pages, your calendar.</li>
+                      <li><b>Synthesise</b>: score health against a fixed rubric, project trends, detect what's newly at risk.</li>
+                      <li><b>Render</b>: build the artefacts in your house format.</li>
+                      <li><b>Publish</b>: put them where they belong, or hold for review.</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h4>What makes it trustworthy</h4>
+                    <ul class="aea-list">
+                      <li><b>Snapshots</b>: every run is archived, so "what changed" is real, not guessed.</li>
+                      <li><b>Signal injection</b>: somewhere to drop the context the data can't see.</li>
+                      <li><b>A dry-run switch</b>: preview everything before anything is published.</li>
+                    </ul>
+                  </div>
+                </div>
+                <p style="margin-top:20px; font-size:15px; color:var(--aea-ink-3);">
+                  <b style="color:var(--aea-ink)">Why this is a coded pipeline, not an agent.</b> The
+                  steps never change, it has to give the same answer from the same inputs every morning,
+                  it has to be cheap enough to run daily, and a wrong number published unattended is
+                  expensive. The judgement isn't "use the smartest tool", it's "use the <em>dumbest</em>
+                  one that's reliable".
+                </p>
+                <div class="aea-example" style="--tc: var(--l-automation)">
+                  <div class="k">In the worked example <span class="aea-domain work">work</span></div>
+                  <p>
+                    Each morning a scheduled run pulls two dozen tracker queries, folds in any notes I dropped, scores program health, computes the deltas since the last run, and
+                    publishes the brief to the wiki, unprompted. Where the run happens matters: on my
+                    machine, a laptop asleep at 08:00 simply misses that day and a manual run catches up.
+                    Output lands in the project folder either way, real files on your disk, not something
+                    trapped in a chat window. The same task set to run in the cloud is always on, so it
+                    fires whether or not I'm at my desk. The trade is reach: a run on your machine acts on
+                    the files in that project folder, while a cloud run works with whatever you've
+                    connected to it.
+                  </p>
+                </div>
+                <div class="aea-callout" style="margin-top:20px;">
+                  <p>
+                    <b>The hard half was adoption, not automation.</b> For a long stretch the machinery
+                    worked and the artefact went unread: it built and published itself every morning and
+                    I still didn't open it. <b>Automating the production of something is the easy half;
+                    earning the trust to rely on it is the hard half.</b>
+                  </p>
+                  <p style="margin-top:12px;">
+                    What eventually turned it around wasn't discipline, it was the brief getting good
+                    enough to be worth opening. I kept tuning what it led with and what it left out until
+                    it answered the question I actually had each morning, and somewhere in that iteration
+                    it crossed over. I lean on it now, and I'm still changing it. The lesson I'd take
+                    somewhere else: <em>an unread artefact is a design problem, not a willpower
+                    problem</em>. If you aren't opening it, the fix is in the thing, not in you.
+                  </p>
+                </div>
+                <details class="aea-details">
+                  <summary>The "signal injection" trick: the most human part</summary>
+                  <div class="body">
+                    <p style="margin-top:14px;">
+                      Data pipelines miss everything that isn't in a system: a tense tone in a meeting, a
+                      hallway comment, an executive's offhand worry. So the pipeline reads a simple
+                      human-maintained file where you jot those down, and weaves them into the assessment
+                      alongside the hard numbers.
+                    </p>
+<pre><code><span class="c"># a note you drop in 20 seconds</span>
+- date: 2026-07-09
+  type: <span class="y">risk_elevation</span>
+  note: <span class="g">"Exec sounded nervous about the timeline in
+         standup: lead the brief with the burn-down story."</span></code></pre>
+                    <p>This is the seam where human judgement and machine throughput meet, and it's what keeps the output feeling like <em>yours</em>.</p>
+                  </div>
+                </details>
+              </div>
+            </div>
+          </section>
+
+          {/* ── USAGE ── */}
+          <section class="aea-section brk" id="usage">
+            <div class="aea-wrap">
+              <p class="aea-eyebrow">Living with it</p>
+              <h2>What using it actually looks like</h2>
+              <p class="intro">
+                The other half of the story is the rhythm: how a person and this system share a working
+                week. The goal was never to take me out of the loop, it's to change what I spend the loop
+                on. Less producing, more thinking.
+              </p>
+
+              <div class="aea-term" style="margin-top:30px;">
+                <div class="tbar"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i><span class="ti">exec-assistant: 08:00, scheduled</span></div>
+<div class="tbody" tabindex="0" role="region" aria-label="What using it actually looks like"><span class="m"># no keystroke, it just runs</span>
+<span class="p">▸</span> pulling 24 tracker queries ........ <span class="ok">done</span>
+<span class="p">▸</span> scoring program health ........... <span class="hi">82 / green</span>
+<span class="p">▸</span> deltas since yesterday ........... <span class="o">3 changed</span>
+<span class="p">▸</span> publishing brief ................. <span class="ok">✓ live on the wiki</span></div>
+              </div>
+
+              <div class="aea-speak">
+                <img class="mascot" src={ROBOTS[3].src} alt="" aria-hidden="true" width={Math.round(56 * ROBOTS[3].ratio)} height="56" loading="lazy" decoding="async" />
+                <div class="bubble">All set, I've done the assembly. <b>Read it when you're ready.</b></div>
+              </div>
+
+              <div class="aea-rhythm" style="margin-top:32px;">
+                <div class="aea-step">
+                  <div class="when">Start of day</div>
+                  <div class="what">
+                    <b>Both of them have already run.</b>
+                    <p>Before I open anything, two artefacts are sitting there waiting: the work brief published itself at 08:00, and the home list at 07:30. The discipline isn't <em>producing</em> them, it's <em>opening</em> them: choosing to lean on the second brain instead of a frantic 15-minute scramble. (That took a while to stick, and the honest account of why is up in the five layers, inside layer 5.)</p>
+
+                    <div class="aea-morning">
+                      <figure class="aea-morning-card">
+                        <figcaption class="aea-morning-cap">
+                          <span class="aea-domain work">work</span> published to the wiki, 08:00
+                        </figcaption>
+                          <div class="aea-brief">
+                                              <div class="aea-brief-top">
+                                                <div class="aea-brief-title">Daily Brief</div>
+                                                <div class="aea-brief-when">Team Horizon · Mon 08:00 · auto-run</div>
+                                              </div>
+                                              <div class="aea-brief-score">
+                                                <div class="score">82<span>/100</span></div>
+                                                <div class="aea-brief-status">
+                                                  <span class="pill green">On track</span>
+                                                  <ul class="aea-brief-status-list">
+                                                    <li>Nothing blocking</li>
+                                                    <li><b>Watch:</b> actual fix rate below required rate</li>
+                                                  </ul>
+                                                </div>
+                                              </div>
+                                              <div class="aea-brief-milestone">Next milestone · Zero P2 by 14 Aug</div>
+                                              <div class="aea-brief-delta">Since yesterday: 2 resolved · 1 new risk · 3 items changed</div>
+                                              <div class="aea-brief-metrics">
+                                                <div><b>21</b><span>open P1/P2</span></div>
+                                                <div><b>12<i>/wk</i></b><span>fix rate · need 15</span></div>
+                                                <div><b>23</b><span>to triage</span></div>
+                                              </div>
+                                              <div class="aea-brief-barlabel">Active queue by priority</div>
+                                              <div class="aea-brief-bar">
+                                                <span style="flex-grow:4; background:#155C4F"></span>
+                                                <span style="flex-grow:17; background:#5E9585"></span>
+                                                <span style="flex-grow:31; background:#C3DFDA"></span>
+                                              </div>
+                                              <div class="aea-brief-legend">
+                                                <span><i style="background:#155C4F"></i>P1 · 4</span>
+                                                <span><i style="background:#5E9585"></i>P2 · 17</span>
+                                                <span><i style="background:#C3DFDA"></i>P3 · 31</span>
+                                              </div>
+                                              <div class="aea-brief-split">
+                                                <div class="col watch">
+                                                  <div class="lbl">Watch</div>
+                                                  <div class="team">
+                                                    <span class="tname">Platform</span>
+                                                    <ul class="tcounts">
+                                                      <li>P1 · 3</li>
+                                                      <li>P2 · 11</li>
+                                                      <li>P3 · 18</li>
+                                                      <li>To triage · 9</li>
+                                                    </ul>
+                                                    <span class="v">fix rate 7/wk vs 9 needed</span>
+                                                  </div>
+                                                </div>
+                                                <div class="col monitor">
+                                                  <div class="lbl">Monitor</div>
+                                                  <div class="team">
+                                                    <span class="tname">New Feature</span>
+                                                    <ul class="tcounts">
+                                                      <li>P1 · 1</li>
+                                                      <li>P2 · 6</li>
+                                                      <li>P3 · 13</li>
+                                                      <li>To triage · 14</li>
+                                                    </ul>
+                                                    <span class="v">inflow +9 this week, not yet at risk</span>
+                                                  </div>
+                                                </div>
+                                              </div>
+                                            </div>
+                      </figure>
+                      <figure class="aea-morning-card">
+                        <figcaption class="aea-morning-cap">
+                          <span class="aea-domain home">home</span> waiting on my phone, 07:30
+                        </figcaption>
+                          <div class="aea-today">
+                                            <div class="aea-today-top">
+                                              <div class="aea-today-title">Today</div>
+                                              <div class="aea-today-when">home · Mon 07:30 · auto-run</div>
+                                            </div>
+
+                                            <div class="aea-today-tier">
+                                              <div class="tier-lbl now">Do today</div>
+                                              <ul class="aea-today-list">
+                                                <li><span class="dot late"></span>Renew the visa paperwork <span class="flag late">overdue · 4 days</span></li>
+                                                <li><span class="dot"></span>Finance readings, week 6</li>
+                                              </ul>
+                                            </div>
+
+                                            <div class="aea-today-tier">
+                                              <div class="tier-lbl pick">Pick one of three, this week</div>
+                                              <ul class="aea-today-list">
+                                                <li><span class="dot late"></span>Book the dentist <span class="flag late">overdue · 2 weeks</span></li>
+                                                <li><span class="dot"></span>Wedding: confirm the florist</li>
+                                                <li><span class="dot"></span>Draft the next case study intro</li>
+                                              </ul>
+                                            </div>
+
+                                            <div class="aea-today-tier">
+                                              <div class="tier-lbl all">Everything else this week</div>
+                                              <ul class="aea-today-list muted">
+                                                <li><span class="dot"></span>Reply to the alumni thread</li>
+                                                <li><span class="dot"></span>Back up the photo library</li>
+                                                <li><span class="dot"></span>Chase the insurance quote</li>
+                                                <li><span class="dot late"></span>Update the CV achievements log <span class="flag late">overdue</span></li>
+                                              </ul>
+                                            </div>
+
+                                            <div class="aea-today-foot">
+                                              <span><b>3</b> overdue</span>
+                                              <span><b>9</b> open this week</span>
+                                              <span><b>2</b> closed yesterday</span>
+                                            </div>
+                                          </div>
+                      </figure>
+                    </div>
+                    <p class="aea-artifact-note">
+                      Two assistants, same pattern, different question. The work one answers "is anything
+                      on fire": one health signal, the delta since yesterday, a watch / monitor split. The
+                      home one answers "what should I actually do today", in three tiers so the list can't
+                      become the thing I avoid. Both are sanitised samples; all figures and items are
+                      illustrative.
+                    </p>
+                    <span class="aea-loc">📍 the team wiki · my phone</span>
+                  </div>
+                </div>
+                <div class="aea-step">
+                  <div class="when">Picking it back up</div>
+                  <div class="what"><b>"What's outstanding on this?"</b><p>The first thing I type when I return to a project after a few days on something else. It reads its own memory, looks at the current state of the work and the change history, and hands back where we actually got to, including the thing we were halfway through when I got distracted. It saves the ten minutes I'd otherwise spend reconstructing my own train of thought.</p><span class="aea-loc">📍 the first line of any session</span></div>
+                </div>
+                <div class="aea-step">
+                  <div class="when">Before a meeting</div>
+                  <div class="what"><b>A 30-second top-up.</b><p>"Re-render the brief and lead with the timeline story." One line; a tailored prep sheet. The human sets the angle; the system does the layout.</p><span class="aea-loc">📍 a quick chat message</span></div>
+                </div>
+                <div class="aea-step">
+                  <div class="when">During the week</div>
+                  <div class="what"><b>Skills on demand.</b><p><code>/triage</code> the new items, <code>/daily-brief</code> for the report, or send the specialist agents out in parallel to come back with a go/no-go readiness review. Named verbs, consistent output.</p><span class="aea-loc">📍 the command line</span></div>
+                </div>
+                <div class="aea-step">
+                  <div class="when">In the moment</div>
+                  <div class="what"><b>Corrections become permanent.</b><p>"Don't phrase it that way: frame it by role, not name." The assistant fixes it <em>and</em> writes it to memory. You never give that note twice.</p><span class="aea-loc">📍 written to memory</span></div>
+                </div>
+                <div class="aea-step">
+                  <div class="when">At the boundary</div>
+                  <div class="what"><b>The human owns the last mile.</b><p>Anything outward-facing (a published page, a message to a stakeholder) gets a human review before it ships. The system drafts; the person decides.</p><span class="aea-loc">📍 email · chat · the published page</span></div>
+                </div>
+              </div>
+
+              <div style="margin-top:36px;">
+                <h3 style="font-size:1.45rem; margin:0 0 6px;">It's never finished, and that's the point</h3>
+                <p style="max-width:730px; color:var(--aea-ink-2);">
+                  The honest answer to "how much maintenance does this need" is that an assistant isn't a
+                  product you deploy, it's a project you keep. The rhythm above has a longer loop running
+                  underneath it:
+                </p>
+                <ul class="aea-list" style="margin-top:12px; max-width:730px;">
+                  <li><b>Short projects get called done.</b> A case study, a one-off analysis, a site rebuild: I refine it for ages, publish it, and never touch it again.</li>
+                  <li><b>Long-running assistants never get called done.</b> I tune them almost daily, because that's what keeps them worth having. Nothing gets retrained; I almost never rewrite the original prompt. I just notice a friction and fix it in a sentence.</li>
+                </ul>
+                <div class="aea-example" style="--tc: var(--l-memory); margin-top:18px;">
+                  <div class="k">A recent one-line tune <span class="aea-domain home">home</span></div>
+                  <p>
+                    My job pipeline had run unchanged for two months, so it was stable. But every new CV
+                    draft handed me two pages to re-read to find what changed, and I read all of it,
+                    because it's me being represented. So I gave it one sentence: highlight what you
+                    changed, so I only review the difference. Two minutes of tuning, permanent payoff.
+                    That's the whole loop: notice the friction, say it in one line, let it rewrite its own
+                    skill.
+                  </p>
+                </div>
+              </div>
+
+            </div>
+          </section>
+
+          {/* ── BOUNDARIES ── */}
+          <section class="aea-section alt" id="boundaries">
+            <div class="aea-wrap">
+              <p class="aea-eyebrow">The honest edges</p>
+              <h2>What it doesn't do, and who stays accountable</h2>
+              <p class="intro">
+                You can tell how much to trust a system by what it refuses to do. Three things this one
+                doesn't touch, and the five rules those refusals are reasoned from.
+              </p>
+              <div class="aea-grid3" style="margin-top:34px;">
+                <div class="aea-card" style="border-top:3px solid var(--l-foundation);">
+                  <div class="k">🪦 Things I built, then stopped using</div>
+                  <ul class="aea-list sm">
+                    <li>A requirements-doc generator; a project scaffolder</li>
+                    <li>Nothing wrong with them, the need just isn't frequent</li>
+                    <li>Lesson: <em>capability without a recurring trigger doesn't stick</em></li>
+                  </ul>
+                </div>
+                <div class="aea-card" style="border-top:3px solid var(--l-skills);">
+                  <div class="k">🚫 Problems I chose not to point it at</div>
+                  <ul class="aea-list sm">
+                    <li>The monotony of relaying &amp; filtering others' instructions</li>
+                    <li>Really an <em>upstream process</em> problem</li>
+                    <li>Consciously chosen not to fight: an assistant can't fix org design</li>
+                  </ul>
+                </div>
+                <div class="aea-card" style="border-top:3px solid var(--l-agents);">
+                  <div class="k">🎛 Work I'll never hand over</div>
+                  <ul class="aea-list sm">
+                    <li>Every email and chat message</li>
+                    <li>Every meeting scheduled</li>
+                    <li>Final review of anything shared with peers</li>
+                    <li>Where there's <em>stake</em>, <em>voice</em>, or a relationship, the human stays on the keys</li>
+                  </ul>
+                </div>
+              </div>
+
+              <h3 style="font-size:1.45rem; margin:52px 0 6px;">The five rules behind those calls</h3>
+              <p style="max-width:730px; color:var(--aea-ink-2);">
+                Hand real work to a machine and you inherit a new problem: you still answer for it. Each
+                refusal above is one of these rules, applied.
+              </p>
+
+              <div class="aea-grid2" style="margin-top:28px; gap: 22px 40px;">
+                <div class="aea-principle">
+                  <div class="n">1</div>
+                  <div>
+                    <h4>Delegate the work, never the ownership</h4>
+                    <p>You can hand off the doing. You can never hand off the answering-for-it.</p>
+                  </div>
+                </div>
+                <div class="aea-principle">
+                  <div class="n">2</div>
+                  <div>
+                    <h4>Trusted human in, comprehending human out</h4>
+                    <p>Ground the inputs, understand the output, let the machine work the verified middle. Delegation is decomposition, not abdication.</p>
+                  </div>
+                </div>
+                <div class="aea-principle">
+                  <div class="n">3</div>
+                  <div>
+                    <h4>Make review easy, not optional</h4>
+                    <p>Coach the system until checking its work is fast: it shows its sources and flags its own uncertainty.</p>
+                  </div>
+                </div>
+                <div class="aea-principle">
+                  <div class="n">4</div>
+                  <div>
+                    <h4>Show the working</h4>
+                    <p>Every number carries its source. An output you can't verify is an output you can't stand behind.</p>
+                  </div>
+                </div>
+                <div class="aea-principle">
+                  <div class="n">5</div>
+                  <div>
+                    <h4>Know what to never automate</h4>
+                    <p>Anything needing your stake, your voice, or your own growth stays human on purpose. These are hypotheses you revise, not commandments.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          {/* ── BUILD YOUR OWN ── */}
+          <section class="aea-section alt brk" id="build">
+            <div class="aea-wrap">
+              <p class="aea-eyebrow">Where to start</p>
+              <h2>How to begin: the way it actually happened</h2>
+              <p class="intro">
+                You don't sit down and architect five layers. You start a conversation. The real sequence
+                is discovery-led and <b>values-first</b>: spin something up, tell it about your world, and
+                only then work out what's worth expediting. The structure grows from use, it isn't
+                designed up front.
+              </p>
+
+              {/* ── Orientation: where it lives (scannable, not a wall of prose) ── */}
+              <div class="aea-callout" style="margin-top:26px;">
+                <p><b>First, where does it actually live?</b> This is the most common place to trip up, so plainly:</p>
+                <ul class="aea-list" style="margin-top:10px;">
+                  <li><b>Day one: the app you already use.</b> Your assistant is just a place you talk to your chosen GenAI, the web chat or desktop app. Limited, but enough to start.</li>
+                  <li><b>Then: a folder of plain text files.</b> Its memory and its skills, which the app reads every time you talk to it. Creating a Project makes this folder for you.</li>
+                  <li><b>The terminal is not coding.</b> It's another window into the same assistant, the one that can also touch files and run scheduled work.</li>
+                </ul>
+                <p style="margin-top:12px;"><b>You never write code. You type, in plain English, the way you'd brief a person.</b></p>
+                <p style="margin-top:12px; font-size:0.95rem;">
+                  New to all this? <a href="https://www.anthropic.com/learn" target="_blank" rel="noopener">Anthropic Academy</a> is a good place to start.
+                </p>
+              </div>
+
+              <div class="aea-grid2" style="margin-top:34px;">
+                <div class="aea-card">
+                  <div class="k">The way in, step by step</div>
+                  <ul class="aea-list sm">
+                    <li><b>1 · Make it a home.</b> Create a folder, call it something like "Exec Assistant", and start a Project there so it can remember across sessions. Missed this bit? Ask it to tidy up and make the folder itself.</li>
+                    <li><b>2 · Run the kickoff prompt.</b> The one below. Answer its questions properly, especially the ones about your values and boundaries.</li>
+                    <li><b>3 · Decide what you want carried.</b> A daily digest of your meetings? A rundown of your study commitments? A project you're tracking? A whole life operating system, the kind of thing people build in Notion or Obsidian? The sky really is the limit here.</li>
+                    <li><b>4 · Just tell it.</b> Say what you want to do, in plain English. No spec required.</li>
+                    <li><b>5 · If it's big, make it its own thing.</b> When something wants a dedicated expert, or is genuinely a project in its own right, work with your assistant to develop the brief, then hand it over once the idea has matured.</li>
+                    <li><b>6 · Spin the next one up from the last.</b> Take that brief and start a second agent with it. This page was built by an agent I spun up from my website agent; my networking agent came out of the assistant itself.</li>
+                    <li><b>7 · Then go to town.</b> Anything you repeat becomes a skill. Anything you do daily becomes a scheduled skill or a pipeline. That's the compounding part.</li>
+                  </ul>
+                </div>
+                <div class="aea-card">
+                  <div class="k">What the discovery interview covers</div>
+                  <ul class="aea-checklist">
+                    <li><b>Your values &amp; boundaries</b>: what you'd never delegate. <em>Start here.</em></li>
+                    <li><b>Who you are</b>: role, level, the people around you.</li>
+                    <li><b>Who you brief</b>: and what they actually care about.</li>
+                    <li><b>Your painful, repetitive tasks</b>: the ones worth expediting first.</li>
+                    <li><b>Where your context lives</b>: links, dashboards, docs, trackers.</li>
+                    <li><b>How you like output</b>: dashboard vs prose; terse vs detailed.</li>
+                  </ul>
+                </div>
+              </div>
+              <p class="aea-endnote" style="margin-top:14px;">
+                That's the Claude-shaped version, because it's what I use. The shape of a "Project" differs
+                across tools, but the sequence doesn't: give it a home, tell it about you, name what you
+                want carried, then let the repeated things harden into skills.
+              </p>
+
+              <h3 style="font-size:1.45rem; margin:52px 0 6px;">Steal this: a copy-paste kickoff prompt</h3>
+              <p style="max-width:730px;">
+                Paste this into a fresh assistant to start the discovery interview. It's deliberately
+                generic, it won't assume your role or tools; it'll <b>ask</b>.
+              </p>
+              <div class="aea-promptwrap">
+                <button class="aea-copybtn" type="button" data-copy-kickoff>Copy</button>
+<pre id="aea-kickoff"><code>You are my executive assistant, a persistent, context-aware partner, not a
+one-off chatbot. Your job is to become a second brain for my work: hold my
+context across conversations, build on what came before, and help me walk into
+every room the most prepared person in it.
+
+Before doing any work, INTERVIEW me to learn my world. Ask a few questions at a
+time, wait for my answers, and let me say "skip" on anything. Go in this order:
+
+  1. Values & boundaries FIRST: What matters to me in how work gets done?
+     What must always stay human (things needing my stake, my voice, or my own
+     growth)? What should you never send, publish, or decide without me?
+  2. Who I am: my role, level, and the people I work with most.
+  3. Who I brief & report to: who I update, what they care about, how they
+     like information.
+  4. My recurring & painful tasks: what I do on a cadence, and what's
+     repetitive, monotonous, or high-effort. Which hurt most?
+  5. Where my context lives: the systems, dashboards, docs, trackers, links
+     you should know about.
+  6. How I like output: dashboards vs prose, terse vs detailed, formatting,
+     pet peeves.
+
+Then propose: (a) a short list of what we could expedite or automate first,
+ranked by frequency x pain; and (b) what you'll remember about me so you never
+ask twice. Then we build the first thing together.
+
+As we work: remember my corrections AND the reason behind them; show your
+working so I can verify (cite sources, flag your uncertainty); and always leave
+the final, outward-facing call to me. Delegate the work, never the ownership.</code></pre>
+              </div>
+
+              <div class="aea-callout aea-slip" style="margin-top:30px;">
+                <p>
+                  <b>A trick worth stealing: get it to write the next brief.</b> Once you've talked
+                  something through properly, your assistant is holding the best version of the brief that
+                  exists. Don't start the next thing from a blank page: "we've talked this through enough,
+                  write the kickoff prompt for a team that will go and build it." That's also where the
+                  prompt above came from. I asked it to write the version a friend could use to get their
+                  own.
+                </p>
+              </div>
+
+              <div style="margin-top:26px;">
+                <h4 style="font-family:var(--v2-mono); font-size:12px; text-transform:uppercase; letter-spacing:0.06em; color:var(--aea-ink-3); margin:0 0 8px;">A word on connecting it to things</h4>
+                <p style="max-width:730px;">
+                  When you wire it to mail, calendar or documents, you'll be offered permissions in tiers.
+                  This is enforced by the service you sign in to, not by asking the model nicely:
+                </p>
+                <ul class="aea-list" style="margin-top:10px; max-width:730px;">
+                  <li><b>Read-only.</b> Look, never act. Where I start everything.</li>
+                  <li><b>Read and write.</b> For the things you genuinely want drafted in place.</li>
+                  <li><b>Write and delete.</b> I set these to <b>needs approval</b>, so it has to come back and ask.</li>
+                </ul>
+                <p style="max-width:730px; margin-top:12px;">
+                  What that looks like for mine: mail read-only (it finds the thread, I write every reply);
+                  calendar read free/busy plus create events; code and documents read-only. Start narrower
+                  than you think you need.
+                </p>
+              </div>
+
+              <div style="margin-top:26px;">
+                <h4 style="font-family:var(--v2-mono); font-size:12px; text-transform:uppercase; letter-spacing:0.06em; color:var(--aea-ink-3); margin:0 0 8px;">A word on prompt length</h4>
+                <p style="max-width:730px;">
+                  This kickoff is long on purpose. Day to day, mine are short: two or three sentences, one
+                  change at a time. That's the tip I give most often, for two reasons:
+                </p>
+                <ul class="aea-list" style="margin-top:10px; max-width:730px;">
+                  <li><b>The depth is already baked in.</b> The long prompt was written once and lives inside the skills and the scheduled tasks. Day to day, a few words trigger all of it, so "run it again" is a complete instruction.</li>
+                  <li><b>Small asks limit the blast radius.</b> I don't want today's report to come back looking nothing like yesterday's. Small steps keep the output recognisable, and keep me able to actually review it.</li>
+                </ul>
+              </div>
+
+              <h4 style="font-family:var(--v2-mono); font-size:12px; text-transform:uppercase; letter-spacing:0.06em; color:var(--aea-ink-3); margin:28px 0 0;">And once it knows you: everyday prompts</h4>
+              <ul class="aea-exprompts">
+                <li>"Draft my pre-meeting brief: lead with the timeline risk."</li>
+                <li>"Cluster these 200 tickets and explain the themes."</li>
+                <li>"What changed since my last brief?"</li>
+                <li>"Turn this thread into a decision-log entry."</li>
+              </ul>
+
+              <div class="aea-callout" style="margin-top:30px;">
+                <p>
+                  <b>Meta-note:</b> this case study was made this way. It started as a discovery interview
+                  and the honest picture you've just read is the direct output. The one habit that makes it
+                  compound: whenever you correct it, ask it to <em>remember the correction and why</em>.
+                </p>
+              </div>
+
+              <blockquote class="aea-quote">
+                "You can delegate the work. You <span class="accent">never</span> delegate the ownership."
+              </blockquote>
+            </div>
+          </section>
+
+          {/* ── CONFIDENTIALITY / CLOSE ── */}
+          {/* ── COMMON QUESTIONS (from the peer session; high-level, links out for specifics) ── */}
+          <section class="aea-section" id="faq">
+            <div class="aea-wrap">
+              <p class="aea-eyebrow">Common questions</p>
+              <h2>The questions people always ask</h2>
+              <p class="intro">
+                The ones that come up every time I show this. Short, honest answers; the deeper and
+                faster-changing specifics are what the workshop below is for.
+              </p>
+              <div style="margin-top:28px;">
+                <p class="aea-faq-group">How it works</p>
+                <details class="aea-details">
+                  <summary>What exactly is a skill, and where does it live?</summary>
+                  <div class="body">
+                    <p style="margin-top:14px;">
+                      A skill is a set of instructions you write once so a task runs the same way every
+                      time. Think of it as a recipe with a name. Where it lives:
+                    </p>
+                    <ul class="aea-list" style="margin-top:10px;">
+                      <li>As plain text files in a folder, the same as your memory notes.</li>
+                      <li>Once created, it's available to every project and every conversation, not just the one you made it in.</li>
+                      <li>Your assistant app has a settings list where you can see every skill you have.</li>
+                      <li>It works in both the plain chat window and the more agentic mode.</li>
+                    </ul>
+                    <p style="margin-top:12px;">
+                      You create one by describing it in plain English and asking your assistant to make it
+                      a skill. It writes and saves the files for you. Then you call it by name, or with a
+                      slash command, and it runs. An example from my own job search: one skill scans the
+                      sources for new roles, one tailors my CV against a specific description, and one
+                      publishes the formatted PDF. Three named steps, one chain, no re-explaining.
+                    </p>
+                  </div>
+                </details>
+                <details class="aea-details">
+                  <summary>Why do my long chats hit a wall, and does a project fix it?</summary>
+                  <div class="body">
+                    <p style="margin-top:14px;">
+                      What you're hitting is the context window: the assistant's short-term memory, the
+                      pool of text it can hold in mind at once. It's finite. Fill it and the session either
+                      stops or starts compressing. Two things happen once you outgrow it:
+                    </p>
+                    <ul class="aea-list" style="margin-top:10px;">
+                      <li><b>Compacting.</b> Rather than cutting you off, a good assistant will squash what you've said so far into a summary and keep going. You'll sometimes see it announce this. It buys room, but detail is lost in the squeeze.</li>
+                      <li><b>Durable memory.</b> This is the real fix. When your work is grounded in a project, the assistant writes the lasting facts out to files rather than holding them in the conversation. The chat is disposable; the memory is not.</li>
+                    </ul>
+                    <p style="margin-top:12px;">
+                      That's the whole reason the Memory layer exists. You stop being hostage to one long
+                      chat, because the important things were written down outside it.
+                    </p>
+                  </div>
+                </details>
+                <p class="aea-faq-group">Your data &amp; what it can touch</p>
+                <details class="aea-details">
+                  <summary>Does it train on my data?</summary>
+                  <div class="body">
+                    <p style="margin-top:14px;">
+                      Check the privacy settings and switch off training on your conversations if you want
+                      your context to stay yours. Do that before you put real work in. What each provider
+                      does by default differs, so read their data-usage terms: see
+                      <a href="https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training" target="_blank" rel="noopener">Claude's data-training policy</a>.
+                    </p>
+                  </div>
+                </details>
+                <details class="aea-details">
+                  <summary>What can it actually touch? Can it send or delete things?</summary>
+                  <div class="body">
+                    <p style="margin-top:14px;">
+                      It only touches what you connect it to, and only the way you allow. Anything
+                      outward-facing (a sent message, a published page, a deletion) waits for your review.
+                      Grant it read-only where you want it to look but never act.
+                    </p>
+                    <p style="margin-top:12px;">
+                      Worth being precise, because people assume this is just an instruction you give the
+                      model and hope it obeys. It's not. When you connect a service you authenticate with
+                      that service, and it hands you a permission screen grouped by category: read-only
+                      tools, read-and-write tools, write-and-delete tools. I set the destructive and
+                      outward-facing categories to require approval, so it has to come back and ask me. Some
+                      people automate that away entirely. I don't, because it's still me that the output
+                      represents.
+                    </p>
+                  </div>
+                </details>
+                <details class="aea-details">
+                  <summary>What's safe to share for work?</summary>
+                  <div class="body">
+                    <p style="margin-top:14px;">
+                      Never upload what your employer hasn't cleared, and when in doubt, leave it out. Most
+                      of the value is in the structure and the method, not in feeding it sensitive files. If
+                      your workplace has an approved enterprise tier, use that for anything work-related.
+                    </p>
+                    <p style="margin-top:12px;">
+                      Also assume the decision may not be entirely yours. On a managed work machine, what's
+                      allowed to leave the device is often controlled centrally, which can quietly decide
+                      which tool you use for which task. Find that out before you design around it.
+                    </p>
+                  </div>
+                </details>
+                <p class="aea-faq-group">Models &amp; cost</p>
+                <details class="aea-details">
+                  <summary>Which model should I actually use?</summary>
+                  <div class="body">
+                    <p style="margin-top:14px;">
+                      I match the model to the job, not to my mood. The line-up I reach for, as of July
+                      2026:
+                    </p>
+                    <ul class="aea-list" style="margin-top:10px;">
+                      <li><b>Sonnet</b> for the mechanical work: routine updates, assembly, summarising something I'll read in thirty seconds. It's what I use most.</li>
+                      <li><b>Opus</b> (just released) for anything analytical: rewriting my CV, redesigning a process, anything where the reasoning matters more than the throughput.</li>
+                      <li><b>Fable</b> for the rare job I want thought about deeply. It's the most expensive and the most heavily rate-limited, so it's not an everyday choice, and it has a habit of over-thinking and over-formatting.</li>
+                      <li><b>Haiku</b> I don't really use, though I may be missing a trick there.</li>
+                    </ul>
+                    <p style="margin-top:12px;">
+                      The honest part: I don't run my own benchmarks. There are sites that score models on
+                      intelligence, speed and cost per task, and they're interesting, but a one-point
+                      difference on an index isn't something I could design a test to expose. So I
+                      experiment, pick what works, and move on. One practical consequence: defaults change
+                      without warning, so check which model you're on before a big job.
+                    </p>
+                  </div>
+                </details>
+                <details class="aea-details">
+                  <summary>How do I keep costs under control?</summary>
+                  <div class="body">
+                    <p style="margin-top:14px;">
+                      The most capable model is the most expensive, and the spend is in how much you run,
+                      not in owning it. Keep the lighter model for routine work, save the top model for the
+                      hard jobs, and watch your usage like any budget. For what things cost, see
+                      <a href="https://claude.com/pricing" target="_blank" rel="noopener">Claude's pricing</a>
+                      and the <a href="https://platform.claude.com/docs/en/about-claude/pricing" target="_blank" rel="noopener">usage-pricing docs</a>.
+                    </p>
+                    <p style="margin-top:12px;">
+                      If you want to see the difference rather than take my word for it, the model
+                      comparison sites are the place. They run a fixed set of tasks across every model and
+                      report three things: how well it did, how fast it was, and what it cost to finish the
+                      task. That last column is the one to watch. The practical read for a subscription,
+                      rather than an API bill: if you run everything on the most expensive model, you'll
+                      burn through your plan's allowance several times faster than someone doing the same
+                      work on a lighter one. Same work, same result, different rate of spend. The top models
+                      are also the most rate-limited, so a heavy day tends to hit a ceiling before it hits a
+                      bill.
+                    </p>
+                  </div>
+                </details>
+                <details class="aea-details">
+                  <summary>Do I need the most expensive plan to do any of this?</summary>
+                  <div class="body">
+                    <p style="margin-top:14px;">
+                      No. None of the layers here are locked behind a top tier. I ran the whole thing on
+                      the mid subscription for months and it was fine. What moved me up was one specific
+                      habit: I started leaning on the most capable model to rebuild this website, hit its
+                      rate limit every few hours, and got annoyed. So: start on what you already pay for,
+                      build the first layer, and see if you use it. It's monthly; you can go back down. If
+                      you're using it for half an hour a day, the entry paid tier is plenty. For what the
+                      tiers and any pay-as-you-go usage actually cost, see
+                      <a href="https://claude.com/pricing" target="_blank" rel="noopener">Claude's pricing</a>.
+                    </p>
+                  </div>
+                </details>
+                <p class="aea-faq-group">Effort &amp; tools</p>
+                <details class="aea-details">
+                  <summary>How much time does this really take?</summary>
+                  <div class="body">
+                    <p style="margin-top:14px;">
+                      It's ongoing, not a one-off setup. At work, something like 25 to 50 percent of my time,
+                      on my own rough estimate, has shifted to working through Claude, less on heavy meeting days. In my own time, I
+                      spend four to six hours a week iterating on Claude projects. The setup is incremental:
+                      you get value from the first layer and grow the rest from real use.
+                    </p>
+                  </div>
+                </details>
+                <details class="aea-details">
+                  <summary>App or command line? Which should I use?</summary>
+                  <div class="body">
+                    <p style="margin-top:14px;">
+                      Both, for different reasons. The app is where I do most things: I like reading
+                      formatted output rather than plain text, and the visual cue of seeing what I have
+                      cooking. The command line is where I build things: more control, more visibility into
+                      what it's actually doing, and for anything that touches code it's more reliable than
+                      the equivalent mode inside the app. Neither requires you to write code; both are you
+                      typing English. One unglamorous factor: on a managed work machine, your employer may
+                      control what can be sent out through each, which can decide the split for you
+                      regardless of preference.
+                    </p>
+                  </div>
+                </details>
+                <details class="aea-details">
+                  <summary>Which platform should I use?</summary>
+                  <div class="body">
+                    <p style="margin-top:14px;">
+                      I built mine on one platform, but the method (a constitution, memory, skills, a
+                      delegated team, automation) transfers across tools. Which one fits you, and whether to
+                      hedge across several, is exactly the kind of thing worth talking through live.
+                    </p>
+                  </div>
+                </details>
+              </div>
+            </div>
+          </section>
+
+          {/* ── WORKSHOP CTA (peers can book a live session) ── */}
+          <section class="aea-section alt brk" id="workshop">
+            <div class="aea-wrap">
+              <p class="aea-eyebrow">Book a workshop</p>
+              <h2>Want to build your own? Let's do it live.</h2>
+              <p class="intro">
+                This case study grew out of a live workshop with my peers. The questions they asked (where does
+                it actually live, what is safe to share, which platform, how long does it really take) are
+                the ones best answered live, with your own work in front of us. If you want to go from
+                "that's amazing" to a working first layer, book a workshop.
+              </p>
+              <a class="aea-book" href={BOOKING_URL} target="_blank" rel="noopener">Book a workshop →</a>
+            </div>
+          </section>
+
+          <section class="aea-section" id="close" style="border-bottom:none;">
+            <div class="aea-wrap">
+              <p class="aea-eyebrow">Where it leaves me</p>
+              <h2>So, did I get beyond the vending machine?</h2>
+              <p class="intro">
+                Mostly. The thing I put a coin in and got one answer out of is now a system that knows my
+                world, keeps its own notes, runs before I ask, and hands work to specialists when the job
+                is bigger than one conversation. That part is real, and it's reusable: the five layers are
+                the whole method, and you can start with one of them tomorrow.
+              </p>
+              <p style="max-width:730px;">
+                The line at the top of this page says I was the glue between a dozen tools. Here's
+                the honest version of what changed. I put down the <em>assembly</em>: the querying, the
+                re-typing, the cross-referencing, the hunting for what changed since Tuesday. I kept the
+                <em>judgement</em>, deliberately: every message I send, every meeting I book, the last
+                review of anything that goes to another person, and the call about what should never be
+                automated at all. I'm still the glue where being the glue is the job. I'm just not the
+                glue for the parts that were only ever clerical.
+              </p>
+              <p style="max-width:730px;">
+                So the verdict is the caveat, promoted: <b>effort moved, the human didn't get removed.</b>
+                Nothing here deleted me from my own work. It moved the grinding off my desk and gave me
+                back the hours I actually want to spend on judgement, framing, and the conversations that
+                move things. And the part I got most wrong is the part I'd tell you to plan for: building
+                it was the easy half, and trusting it enough to open it took months longer than the
+                machinery did.
+              </p>
+
+              <div class="aea-conf">
+                <b>A note on sanitisation.</b> This case study is deliberately generalised: organisations,
+                products, tools, and people are abstracted into generic equivalents ("the tracker", "the
+                wiki", "the executive"). What's preserved is the <em>method</em>, which is the part worth
+                sharing. Nothing here reflects any specific employer's confidential information.
+              </div>
+              <p class="aea-endnote">
+                Written July 2026, on the tools and model line-up available then. This moves fast: treat
+                the specifics as a snapshot and the method as the durable part.
+              </p>
+            </div>
+          </section>
+
+          <hr class="aea-signoff" />
+          <nav class="aea-next" aria-label="Next case study">
+            <div class="aea-wrap aea-next-inner">
+              <span class="aea-next-label">Next on the record</span>
+              <a class="aea-next-pill" href="/projects/the-coffee-experiment">The Coffee Experiment →</a>
+              <a class="aea-next-back" href="/#going-deeper">↑ All work</a>
+            </div>
+          </nav>
+        </article>
+      </div>
+    </main>
+
+  </div>
+</BaseLayout>
+
+<script>
+  // The 5-layer selector + the copy-prompt button. Scoped to this page's .aea
+  // article, attached on astro:page-load so it survives View-Transition
+  // navigations, and idempotent so it never double-binds.
+  function initExecAssistant() {
+    const article = document.querySelector<HTMLElement>('.aea');
+    if (!article || article.dataset.aeaInit) return;
+    article.dataset.aeaInit = '1';
+
+    // layer selector → detail panels. Clicking the open layer again closes it,
+    // so the stack can be collapsed back to just the five headings.
+    const layerBtns = article.querySelectorAll<HTMLElement>('.aea-layer');
+    const panels = article.querySelectorAll<HTMLElement>('.aea-panel');
+    const setLabel = (l: HTMLElement, open: boolean) => {
+      const go = l.querySelector<HTMLElement>('.go');
+      if (go) go.textContent = open ? 'Close ×' : 'Explore →';
+      l.setAttribute('aria-expanded', String(open));
+    };
+    const activate = (id: string | null) => {
+      layerBtns.forEach((l) => {
+        const open = !!id && l.dataset.goto === id;
+        l.classList.toggle('active', open);
+        setLabel(l, open);
+      });
+      panels.forEach((p) => p.classList.toggle('active', !!id && p.id === 'p-' + id));
+    };
+    layerBtns.forEach((l) => {
+      const id = l.dataset.goto;
+      if (!id) return;
+      l.setAttribute('aria-controls', 'p-' + id);
+      setLabel(l, l.classList.contains('active'));
+      l.addEventListener('click', () => {
+        // toggle: re-clicking the open layer collapses it
+        activate(l.classList.contains('active') ? null : id);
+      });
+    });
+
+    // copy the kickoff prompt
+    const btn = article.querySelector<HTMLButtonElement>('[data-copy-kickoff]');
+    const pre = article.querySelector<HTMLElement>('#aea-kickoff');
+    if (btn && pre) {
+      btn.addEventListener('click', () => {
+        const text = pre.innerText;
+        const done = () => {
+          btn.textContent = 'Copied ✓';
+          setTimeout(() => { btn.textContent = 'Copy'; }, 1600);
+        };
+        const fallback = () => {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          document.body.appendChild(ta);
+          ta.select();
+          try { document.execCommand('copy'); done(); } catch { /* noop */ }
+          document.body.removeChild(ta);
+        };
+        if (navigator.clipboard?.writeText) {
+          navigator.clipboard.writeText(text).then(done).catch(fallback);
+        } else {
+          fallback();
+        }
+      });
+    }
+  }
+  document.addEventListener('astro:page-load', initExecAssistant);
+  initExecAssistant();
+</script>

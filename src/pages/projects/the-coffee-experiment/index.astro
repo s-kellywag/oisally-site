@@ -1,0 +1,46 @@
+---
+import BaseLayout from "@layouts/BaseLayout.astro";
+import CoffeeExperiment from "@components/coffee-experiment/CoffeeExperiment.svelte";
+import { getImage } from "astro:assets";
+import cup from "@/assets/coffee/cup.png";
+import headHappy from "@/assets/coffee/head-happy.png";
+import headCurious from "@/assets/coffee/head-curious.png";
+import headThinking from "@/assets/coffee/head-thinking.png";
+import headSurprised from "@/assets/coffee/head-surprised.png";
+import posePriceTag from "@/assets/coffee/pose-price-tag.png";
+import poseTwoCups from "@/assets/coffee/pose-two-cups.png";
+import poseReading from "@/assets/coffee/pose-reading.png";
+import posePouring from "@/assets/coffee/pose-pouring.png";
+
+// Cafezinho, painted (Oct 2026): WebP through Astro's pipeline, 1x and 2x.
+const webp = (src, opts) => getImage({ src, format: "webp", quality: 82, ...opts });
+const cupSizes = await Promise.all([340, 680, 900].map((width) => webp(cup, { width })));
+const head = async (src) => {
+  const [a, b] = await Promise.all([webp(src, { width: 64 }), webp(src, { width: 128 })]);
+  return { src: a.src, srcset: `${a.src} 1x, ${b.src} 2x`, ratio: src.height / src.width };
+};
+const pose = async (src) => {
+  const [a, b] = await Promise.all([webp(src, { height: 130 }), webp(src, { height: 260 })]);
+  return { src: a.src, srcset: `${a.src} 1x, ${b.src} 2x`, ratio: src.width / src.height };
+};
+const ART = {
+  cup: { src: cupSizes[0].src, srcset: cupSizes.map((im, k) => im.src + " " + [340, 680, 900][k] + "w").join(", "), ratio: cup.height / cup.width },
+  heads: { happy: await head(headHappy), curious: await head(headCurious), thinking: await head(headThinking), surprised: await head(headSurprised) },
+  poses: { priceTag: await pose(posePriceTag), twoCups: await pose(poseTwoCups), reading: await pose(poseReading), pouring: await pose(posePouring) },
+};
+
+const pageTitle = "The Coffee Experiment — Sally Kellaway";
+const pageDescription =
+  "A pricing & A/B-testing case study: how Cafezinho, a cute Brazilian coffee app, finds its profit-maximizing price — then why measuring it is the hard part.";
+---
+
+<BaseLayout title={pageTitle} description={pageDescription} ogImage="/images/og-coffee-experiment-2026.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..400&family=Space+Mono:wght@400;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <CoffeeExperiment client:load art={ART} />
+</BaseLayout>

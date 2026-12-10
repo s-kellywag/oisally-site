@@ -1,0 +1,156 @@
+---
+// How I work with AI — POV teaser (v2 route stub).
+// Additive /ai subpage for the July 2026 redesign (brief §3, §5). Follows the
+// "elezea model": a short, opinionated point-of-view page rather than a feed.
+// Scoped under .v2-root so global.css page rules cannot leak in or out.
+//
+// This is a stub: it establishes the real POV framing (no lorem). The full
+// essay + curated public GitHub artifacts are a backlog item (brief §9).
+import BaseLayout from "@layouts/BaseLayout.astro";
+
+const pageTitle = "How I work with AI — Sally Kellaway";
+const pageDescription =
+  "Sally Kellaway on working with AI: she builds her own agentic systems, and treats intellectual honesty as a product skill.";
+---
+
+<BaseLayout title={pageTitle} description={pageDescription} noindex={true}>
+  <main class="v2-root v2-ai">
+    <header class="v2-ai__intro">
+      <p class="v2-ai__eyebrow">How I work with AI</p>
+      <h1 class="v2-ai__title">She builds her own tools.</h1>
+      <p class="v2-ai__lede">
+        Sally doesn't just ship AI products — she uses AI to build them. This page
+        is where the point of view lives: how she thinks about agentic systems,
+        where the human still belongs, and what she's willing to be wrong about
+        out loud.
+      </p>
+    </header>
+
+    <section class="v2-ai__pov" aria-label="Point of view">
+      <ul class="v2-ai__principles">
+        <li class="v2-ai__principle">
+          <h2>Build for the market, don't translate toward it.</h2>
+          <p>
+            The tools that matter most are the ones that lower the bar for who
+            gets to participate — built for their users, not translated toward
+            them.
+          </p>
+        </li>
+        <li class="v2-ai__principle">
+          <h2>The human moves up, not out.</h2>
+          <p>
+            As agents get better at execution, the value of human work expands
+            into deeper thinking and better experiments. Accountability doesn't
+            get automated away — you own the thing with your name on it.
+          </p>
+        </li>
+        <li class="v2-ai__principle">
+          <h2>Intellectual honesty is a product skill.</h2>
+          <p>
+            Every claim gets a confidence level and a statement of what would
+            change her mind. Show the working behind every number.
+          </p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="v2-ai__repos" aria-label="Public artifacts">
+      <h2 class="v2-ai__repos-title">The receipts</h2>
+      <p class="v2-ai__repos-body">
+        The agentic systems behind the case studies in
+        The Studio — curated public GitHub repos with
+        case-study READMEs — are on the way.
+      </p>
+      <p class="v2-ai__repos-note">Backlog (brief &sect;9): public repo curation.</p>
+      <!-- COPY NEEDED: full elezea-model POV essay + links to curated public GitHub repos (backlog, brief §9). -->
+    </section>
+  </main>
+</BaseLayout>
+
+<style>
+  /* Scoped to .v2-root — uniquely-named, cannot collide with global.css. */
+  .v2-ai {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: clamp(56px, 9vw, 120px) clamp(20px, 5vw, 48px) 120px;
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+    color: var(--ink, #3b1580);
+  }
+  .v2-ai__eyebrow {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--ink2, rgba(59, 21, 128, 0.55));
+    margin: 0 0 12px;
+  }
+  .v2-ai__title {
+    font-family: "Space Grotesk", system-ui, sans-serif;
+    font-size: clamp(2.4rem, 6vw, 4rem);
+    font-weight: 700;
+    line-height: 1.02;
+    margin: 0 0 20px;
+    background: var(--g, linear-gradient(135deg, #7c3aed, #ec4899, #f97316, #fbbf24));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .v2-ai__lede {
+    font-size: clamp(1.1rem, 2.2vw, 1.35rem);
+    line-height: 1.6;
+    margin: 0 0 56px;
+    color: var(--ink2, rgba(59, 21, 128, 0.75));
+  }
+  .v2-ai__principles {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 28px;
+  }
+  .v2-ai__principle {
+    padding-left: 20px;
+    border-left: 3px solid #7c3aed;
+  }
+  .v2-ai__principle h2 {
+    font-family: "Space Grotesk", system-ui, sans-serif;
+    font-size: clamp(1.2rem, 2.6vw, 1.6rem);
+    font-weight: 700;
+    line-height: 1.15;
+    margin: 0 0 8px;
+  }
+  .v2-ai__principle p {
+    margin: 0;
+    font-size: 1.02rem;
+    line-height: 1.6;
+    color: var(--ink2, rgba(59, 21, 128, 0.72));
+  }
+  .v2-ai__repos {
+    margin-top: 72px;
+    padding: 28px;
+    border-radius: 16px;
+    background: var(--lav, #f5f0ff);
+  }
+  .v2-ai__repos-title {
+    font-family: "Space Grotesk", system-ui, sans-serif;
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin: 0 0 8px;
+  }
+  .v2-ai__repos-body {
+    margin: 0 0 10px;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--ink2, rgba(59, 21, 128, 0.75));
+  }
+  .v2-ai__repos-body a {
+    color: #7c3aed;
+    font-weight: 600;
+  }
+  .v2-ai__repos-note {
+    margin: 0;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--ink2, rgba(59, 21, 128, 0.5));
+  }
+</style>

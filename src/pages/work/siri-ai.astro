@@ -1,0 +1,147 @@
+---
+import { BOOKING_URL, CONTACT_FORM_KEY } from "../../lib/site-config";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Container from "../../components/Container.astro";
+import Section from "../../components/Section.astro";
+
+const BOOK = BOOKING_URL;
+
+const facts = [
+  { k: "Role", v: "Lead Engineering Program Manager, Siri AI" },
+  { k: "When", v: "June 2025 to July 2026 on the core systems; legacy Siri since July 2026" },
+  { k: "Shipped", v: "iPhone, iPad, Mac, Apple Watch and Vision Pro, September 2026. HomePod in October, Apple TV and HomeView in November 2026" },
+  { k: "Scale", v: "Siri handles over 2.5 billion requests a day (Apple, September 2026)" },
+];
+
+const myPart = [
+  {
+    head: "Raised Siri AI first-use availability from 83% to 99% before launch.",
+    body: "Named it the north-star metric without a formal mandate, defined the KPI and drove the cross-org work behind it.",
+    forLine: "For any team about to launch something AI-shaped without an agreed definition of “working”.",
+  },
+  {
+    head: "Ran the operating rhythm for the core systems every Siri request runs through.",
+    body: "June 2025 to July 2026: 3 release trains and 60–120 engineers, designers and quality staff, shipping Siri AI on iPhone, iPad, Mac, Apple Watch and Vision Pro, with HomePod in October and Apple TV and the new HomeView in November 2026.",
+  },
+  {
+    head: "Since July 2026, leads legacy (non-AI) Siri end to end.",
+    body: "Owns delivery across its transition to Siri AI, including the roadmap that retires older capabilities without breaking the experience. One of Siri's Leads among 30+ program managers.",
+  },
+  {
+    head: "Caught a compliance gap a week before a major release.",
+    body: "Confirmed the obligation with counsel, put costed options to executives, and shipped compliant with the cost saving intact.",
+    forLine: "For shipping where a decision three teams away can become a legal problem inside your release.",
+  },
+];
+
+const sources = [
+  { label: "Apple Newsroom, “Siri AI, a profoundly more capable and personal assistant, is here” (14 Sep 2026)", href: undefined },
+  { label: "Apple Newsroom, “Apple introduces Siri AI” (WWDC26, 8 Jun 2026)", href: undefined },
+  { label: "WWDC26 Keynote: Apple Intelligence and Siri, from 27:53", href: undefined },
+  { label: "Apple’s Siri product page", href: undefined },
+];
+---
+
+<BaseLayout
+  title="Siri AI · Things that shipped · Sally Kellaway"
+  description="Siri AI shipped on iPhone, iPad, Mac, Apple Watch and Vision Pro, with HomePod in October and Apple TV and the new HomeView in November 2026. What I did on it, and what it proves."
+>
+  <main class="pt-20">
+    <Section id="siri-ai" bg="surface">
+      <Container>
+        <div class="mx-auto max-w-3xl">
+          <a href="/#shipped" class="mb-10 inline-block text-small text-text-secondary hover:text-purple-600">← Things that shipped</a>
+
+          <p class="mb-3 font-mono text-xs uppercase tracking-wider opacity-60">Things that shipped · Apple · 2025–2026</p>
+          <h1 class="mb-4 font-display text-h1 font-bold">Siri AI</h1>
+          <p class="mb-10 text-lg text-text-secondary">
+            Apple's new Siri, announced at WWDC26 and released in September 2026 on iPhone, iPad, Mac, Apple Watch and Apple Vision Pro.
+          </p>
+
+          <dl class="mb-14 grid gap-px overflow-hidden rounded-2xl border border-purple-200 bg-purple-200 sm:grid-cols-2">
+            {facts.map((f) => (
+              <div class="bg-white/90 p-5">
+                <dt class="mb-1 font-mono text-xs uppercase tracking-wider opacity-60">{f.k}</dt>
+                <dd class="m-0 font-semibold">{f.v}</dd>
+              </div>
+            ))}
+          </dl>
+
+          <h2 class="mb-4 font-display text-h2 font-bold">See it</h2>
+          <div class="siri-video mb-6" data-yt="hF8swzNR1-o" data-start="1673">
+            <button type="button" class="siri-video__play" aria-label="Play Apple's WWDC26 keynote from the Siri AI chapter (27:53), on YouTube">
+              <span class="siri-video__dots" aria-hidden="true"></span>
+              <span class="siri-video__icon" aria-hidden="true">▶</span>
+              <span class="siri-video__label">Apple's WWDC26 keynote<br /><small>Apple Intelligence and Siri, from 27:53</small></span>
+            </button>
+          </div>
+          <div class="mb-14 grid gap-4 sm:grid-cols-2">
+            <a href={sources[0].href} target="_blank" rel="noopener noreferrer" class="block rounded-2xl border border-purple-200 bg-white/80 p-5 transition hover:-translate-y-1 hover:shadow-lg">
+              <p class="mb-1 font-mono text-xs uppercase tracking-wider opacity-60">Apple Newsroom · 14 Sep 2026</p>
+              <p class="mb-1 font-display font-bold">Siri AI is here</p>
+              <p class="text-sm opacity-80">Apple's launch article, with its photos and video of Siri AI on iPhone, Mac and Vision Pro.</p>
+            </a>
+            <a href={sources[2].href} target="_blank" rel="noopener noreferrer" class="block rounded-2xl border border-purple-200 bg-white/80 p-5 transition hover:-translate-y-1 hover:shadow-lg">
+              <p class="mb-1 font-mono text-xs uppercase tracking-wider opacity-60">Apple Developer · WWDC26</p>
+              <p class="mb-1 font-display font-bold">The keynote, with chapters</p>
+              <p class="text-sm opacity-80">The full WWDC26 keynote on Apple's developer site. The Siri chapter starts at 27:53.</p>
+            </a>
+          </div>
+
+          <h2 class="mb-6 font-display text-h2 font-bold">My part</h2>
+          <div class="mb-14 space-y-8">
+            {myPart.map((m) => (
+              <div class="border-l-4 border-purple-300 pl-5">
+                <h3 class="mb-1 font-display text-lg font-bold">{m.head}</h3>
+                <p class="mb-1">{m.body}</p>
+                {m.forLine && <p class="italic text-text-secondary">{m.forLine}</p>}
+              </div>
+            ))}
+          </div>
+
+          <div class="mb-14 rounded-2xl p-8 text-center text-white" style="background: var(--gradient-signature)">
+            <p class="mb-3 font-display text-h3 font-bold">Shipping something AI-shaped?</p>
+            <p class="mx-auto mb-6 max-w-xl opacity-90">The first conversation is thirty minutes and free, and it is mostly me asking what has stalled.</p>
+            <div class="flex flex-wrap justify-center gap-3">
+              <a href={BOOK} target="_blank" rel="noopener noreferrer" class="inline-block rounded-full bg-white px-8 py-3 font-display font-semibold text-purple-700 transition hover:opacity-90">Book a call</a>
+              <a href="/work-with-me" class="inline-block rounded-full border-2 border-white/70 px-8 py-3 font-display font-semibold text-white transition hover:bg-white/10">See how an engagement works</a>
+            </div>
+          </div>
+
+          <h2 class="mb-3 font-display text-lg font-bold">About Siri AI, from Apple</h2>
+          <ul class="space-y-2 text-small text-text-secondary">
+            {sources.map((s) => (
+              <li><a href={s.href} target="_blank" rel="noopener noreferrer" class="underline hover:text-purple-600">{s.label}</a></li>
+            ))}
+          </ul>
+        </div>
+      </Container>
+    </Section>
+  </main>
+</BaseLayout>
+
+<script>
+  document.querySelectorAll<HTMLElement>(".siri-video").forEach((box) => {
+    box.querySelector("button")?.addEventListener("click", () => {
+      const f = document.createElement("iframe");
+      f.src = `https://www.youtube-nocookie.com/embed/${box.dataset.yt}?start=${box.dataset.start}&autoplay=1&rel=0`;
+      f.title = "Apple WWDC26 keynote: Apple Intelligence and Siri";
+      f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+      f.allowFullscreen = true;
+      box.replaceChildren(f);
+    });
+  });
+</script>
+
+<style>
+  .siri-video { position: relative; aspect-ratio: 16 / 9; max-width: 100%; border-radius: 1rem; overflow: hidden; background: var(--gradient-signature, linear-gradient(135deg, #7c3aed, #ec4899, #f97316, #fbbf24)); }
+  .siri-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .siri-video__play { position: absolute; inset: 0; width: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; color: #fff; cursor: pointer; background: none; border: 0; font: inherit; }
+  .siri-video__dots { position: absolute; inset: 0; opacity: .22; background-image: radial-gradient(circle, #fff 1.6px, transparent 1.8px); background-size: 22px 22px; }
+  .siri-video__icon { position: relative; display: grid; place-items: center; width: 76px; height: 76px; border-radius: 50%; background: rgba(255,255,255,.95); color: #7c3aed; font-size: 26px; padding-left: 5px; box-shadow: 0 10px 30px rgba(59,21,128,.25); transition: transform .2s; }
+  .siri-video__play:hover .siri-video__icon, .siri-video__play:focus-visible .siri-video__icon { transform: scale(1.07); }
+  .siri-video__play:focus-visible { outline: 3px solid #fff; outline-offset: -6px; }
+  .siri-video__label { position: relative; text-align: center; font-family: "Space Grotesk", system-ui, sans-serif; font-weight: 700; font-size: clamp(1.1rem, 2.6vw, 1.5rem); line-height: 1.25; text-shadow: 0 2px 12px rgba(59,21,128,.35); }
+  .siri-video__label small { font-weight: 500; font-size: .7em; opacity: .9; }
+  @media (prefers-reduced-motion: reduce) { .siri-video__icon { transition: none; } }
+</style>

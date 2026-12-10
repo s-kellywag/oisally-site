@@ -1,0 +1,22 @@
+---
+// Home-page image: resolves a named photo in src/assets/home and renders it through
+// Astro's image pipeline (responsive webp srcset, explicit width/height).
+import { Image } from "astro:assets";
+
+interface Props {
+  name: string;
+  alt: string;
+  class?: string;
+  style?: string;
+  loading?: "lazy" | "eager";
+  sizes?: string;
+  fetchpriority?: "high" | "low" | "auto";
+}
+
+const files = import.meta.glob<{ default: ImageMetadata }>("/src/assets/home/*.jpg", { eager: true });
+const { name, alt, sizes, ...rest } = Astro.props;
+const mod = files[`/src/assets/home/${name}.jpg`];
+if (!mod) throw new Error(`HomeImage: no image src/assets/home/${name}.jpg`);
+---
+
+<Image src={mod.default} alt={alt} widths={[400, 720, 1100]} sizes={sizes} format="webp" quality={80} {...rest} />

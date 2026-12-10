@@ -1,0 +1,162 @@
+[
+  {
+    "id": "whatsapp-business",
+    "name": "WhatsApp Business",
+    "platformType": "messaging",
+    "brazilPenetration": "147+ million Brazilian users; near-total penetration of adult internet-connected population. Over 80% of Brazilian small businesses report using WhatsApp for customer communication.",
+    "creatorRelevance": "Brazilian creators use WhatsApp Business to run paid fan communities (grupo VIP), distribute exclusive content via broadcast lists, manage customer relationships, and collect Pix payments directly — functioning as a full creator-to-fan commerce channel with no platform intermediary.",
+    "aiIntegration": "Meta AI has been integrated into WhatsApp; WhatsApp Business API supports chatbot and automated response workflows. Creator-facing AI features are limited as of 2026, representing a gap in the product.",
+    "sourceIds": [
+      "datareportal-brazil-2025",
+      "whatsapp-business-latam-2024"
+    ]
+  },
+  {
+    "id": "hotmart-platform",
+    "name": "Hotmart",
+    "platformType": "marketplace",
+    "brazilPenetration": "35+ million registered users globally; dominant platform for digital product sales and online courses in Brazil. Used by creators across all Brazilian states with particularly strong adoption among education and entrepreneurship content creators.",
+    "creatorRelevance": "Hotmart enables Brazilian creators to sell digital products — online courses, ebooks, memberships, templates — with native support for Brazilian payment methods (Pix, boleto, parcelamento no cartão). It handles tax documentation, affiliate program management, and buyer communication, reducing the operational overhead for informal creators.",
+    "aiIntegration": "Hotmart has integrated AI-powered analytics and recommendation features to help creators optimise course completion rates and upsell timing. Limited generative AI features for content creation as of 2026.",
+    "sourceIds": [
+      "distrito-radar-2025",
+      "fgv-economia-criativa-2023"
+    ]
+  },
+  {
+    "id": "tiktok-brazil",
+    "name": "TikTok",
+    "platformType": "video",
+    "brazilPenetration": "91+ million Brazilian users as of 2025, making Brazil one of TikTok's largest markets globally. High engagement among 18–34 demographic; significant penetration in Northeast Brazil.",
+    "creatorRelevance": "TikTok Brazil functions as a primary discovery platform for emerging music (many Brazilian artists have broken nationally via TikTok before any label deal), short-form humour and lifestyle content, and increasingly social commerce. TikTok's creator fund in Brazil has been criticised for low per-view payouts, leading many creators to use TikTok for discovery and WhatsApp/Hotmart for monetisation.",
+    "aiIntegration": "TikTok's Symphony AI suite includes AI video generation, script writing, and avatar creation for advertisers. Its recommendation algorithm is AI-powered. CapCut (ByteDance's video editor) offers AI editing features and has very high penetration among Brazilian creators.",
+    "sourceIds": [
+      "datareportal-brazil-2025",
+      "kantar-ibope-digital-2024"
+    ]
+  },
+  {
+    "id": "kiwify",
+    "name": "Kiwify",
+    "platformType": "marketplace",
+    "creatorRelevance": "Brazil's fastest-growing digital product marketplace for independent creators, Y Combinator-backed, founded 2020. Differentiated by zero monthly fee (charges 8.99% + R$2.49 per transaction only), making it the lowest-friction entry point for new creators monetising courses, ebooks, and memberships.",
+    "brazilPenetration": "Growing rapidly among first-time digital product creators; particularly strong among creators transitioning from Hotmart due to pricing model and faster customer support response times.",
+    "aiIntegration": "No significant AI features as of 2026; opportunity area for AI-powered course creation, student retention analytics, and automated drip content.",
+    "sourceIds": [
+      "02-kiwify-ycombinator-2024",
+      "02-instaninja-creator-platforms-2026"
+    ]
+  },
+  {
+    "id": "monetizze",
+    "name": "Monetizze",
+    "platformType": "marketplace",
+    "creatorRelevance": "Brazilian digital and physical product marketplace that uniquely allows creators to sell physical merchandise alongside digital products — serving the substantial segment of Brazilian creators who blend infoproducts with branded physical goods.",
+    "brazilPenetration": "Established player alongside Hotmart and Eduzz; strong in health, fitness, and lifestyle categories where creators combine digital courses with supplement or apparel products.",
+    "aiIntegration": "No significant AI features; product opportunity for AI-powered inventory forecasting and physical product recommendations for creator-run e-commerce.",
+    "sourceIds": [
+      "02-instaninja-creator-platforms-2026"
+    ]
+  },
+  {
+    "id": "mercado-livre-creator",
+    "name": "Mercado Livre (for Creators)",
+    "platformType": "commerce",
+    "creatorRelevance": "Brazil's dominant e-commerce platform is used by a segment of Brazilian creators as a merchandise distribution channel — a workflow pattern with no U.S. equivalent, where creators leverage Mercado Livre's logistics and buyer trust infrastructure rather than building direct-to-fan stores.",
+    "brazilPenetration": "Dominant in Brazilian e-commerce; Mercado Pago (its payments subsidiary) also competes with Pix for creator payment flows, though Pix has taken significant share in direct creator-to-fan transactions.",
+    "aiIntegration": "Mercado Livre has invested in AI for product recommendations and fraud detection; limited direct AI features for creator sellers as of 2026.",
+    "sourceIds": [
+      "02-fgv-creator-economy-2024"
+    ]
+  },
+  {
+    "id": "kwai-brazil-platform",
+    "name": "Kwai (Kuaishou)",
+    "platformType": "video",
+    "creatorRelevance": "Chinese-owned short-video platform with significant penetration in Brazil's Northeast and lower-income demographics, offering aggressive creator monetisation incentives that made it the platform of choice for creators targeting audiences that TikTok has not reached — particularly relevant in a country where regional audience segmentation matters enormously.",
+    "brazilPenetration": "Strong in Northeast Brazil and among users aged 18-35 from lower-income brackets; complementary to TikTok rather than a substitute for most Brazilian creators' multi-platform strategies.",
+    "aiIntegration": "Kwai's AI capabilities include content recommendation, auto-captioning, and AI-powered video effects; less publicly documented than ByteDance's equivalent features in CapCut, but functionally similar in-app editing tools.",
+    "sourceIds": [
+      "02-favikon-brazil-creator-2025"
+    ]
+  },
+  {
+    "id": "04-whatsapp-platform",
+    "name": "WhatsApp",
+    "platformType": "messaging",
+    "brazilPenetration": "~147M users (2024), ~70% of Brazilian internet users; highest messaging platform penetration in the world by share of internet population.",
+    "creatorRelevance": "Primary channel for creator community management, course delivery, customer service, and direct fan payment coordination via Pix. WhatsApp Broadcast Lists and Groups are the dominant community infrastructure for Brazilian mid-tier creators.",
+    "aiIntegration": "WhatsApp Business API supports chatbot and automation integration; Meta has begun rolling out AI-assisted reply suggestions in WhatsApp Business. Third-party WhatsApp automation tools (e.g., Typebot, ManyChat) are widely used by Brazilian creators.",
+    "sourceIds": [
+      "04-statista-whatsapp-brazil-2025",
+      "04-meta-brazil-business-2024"
+    ]
+  },
+  {
+    "id": "04-pix-platform",
+    "name": "Pix",
+    "platformType": "payments",
+    "brazilPenetration": "~155M registered Pix keys (2024); 6.7 billion transactions totaling R$24.9 trillion in 2024. Adoption spans all income levels and regions, with particularly high penetration in informal economy transactions.",
+    "creatorRelevance": "Primary payment rail for off-platform creator income — fan tips, custom content fees, course payments, WhatsApp community subscriptions, and informal brand deal deposits. Structurally invisible to platform analytics, meaning creator income is systematically undercounted by any tool that only tracks platform payouts.",
+    "sourceIds": [
+      "04-bcb-pix-annual-2024",
+      "04-bcb-pix-segmentacao-2024"
+    ]
+  },
+  {
+    "id": "04-youtube-platform-card",
+    "name": "YouTube",
+    "platformType": "video",
+    "brazilPenetration": "~144M users (2024); top 3 market globally. Functions as both primary video and primary free music platform.",
+    "creatorRelevance": "Highest-monetisation platform for Brazilian video creators via AdSense; BRL payouts remove currency risk. Also primary platform for Portuguese-language tutorial and educational content — a creator category that scales well via AI-assisted production.",
+    "aiIntegration": "YouTube Dream Screen (AI background generation), auto-dubbing (Portuguese supported), and AI chapter/summary tools are available in Brazil.",
+    "sourceIds": [
+      "04-datareportal-brazil-2025",
+      "04-youtube-culture-trends-brazil-2024"
+    ]
+  },
+  {
+    "id": "04-kwai-platform-card",
+    "name": "Kwai (Kuaishou Brazil)",
+    "platformType": "video",
+    "brazilPenetration": "Estimated 45–60M users (company-reported, not independently audited); concentrated in Northeast Brazil and lower-income demographics (Classes C, D, E); ages 18–34 in non-metro areas.",
+    "creatorRelevance": "Creator monetisation on Kwai is primarily through virtual gifts in live streams and the Kwai Creator Fund — not brand deals. Kwai is the entry platform for many working-class Brazilian creators who find TikTok's algorithm less hospitable to early-stage creators. Kwai's lower engagement threshold for Creator Fund access is a meaningful difference.",
+    "sourceIds": [
+      "04-restofworld-kwai-brazil-2024",
+      "04-kuaishou-investor-report-2024"
+    ]
+  },
+  {
+    "id": "04-hotmart-platform-card",
+    "name": "Hotmart",
+    "platformType": "marketplace",
+    "brazilPenetration": "~25M global users, primarily Brazilian; dominant digital product marketplace for courses, ebooks, and memberships in Brazil.",
+    "creatorRelevance": "The closest thing to creator monetisation infrastructure in Brazil for knowledge creators. Pix-native checkout, BRL pricing, and affiliate marketing tools make it the primary platform for Brazilian educator-creators. Hotmart's revenue share model and affiliate network are not replicated by any U.S. platform at comparable Brazilian market penetration.",
+    "aiIntegration": "Hotmart has begun integrating AI course recommendation and learner engagement tools, though as of 2025 these are early-stage.",
+    "sourceIds": [
+      "04-hotmart-annual-report-2024"
+    ]
+  },
+  {
+    "id": "04-instagram-platform-card",
+    "name": "Instagram",
+    "platformType": "social",
+    "brazilPenetration": "~114M users (2024); 2nd or 3rd largest market globally. Particularly dominant in urban Brazil for creator content and commerce.",
+    "creatorRelevance": "Primary platform for brand deal negotiation (via DM), flash sale announcement (via Stories), and audience growth for mid-to-high-tier Brazilian creators. Instagram's social commerce function is more behaviourally embedded in Brazil than in the U.S. due to the absence of formal small-creator e-commerce infrastructure.",
+    "aiIntegration": "Meta AI is integrated into Instagram DMs and caption suggestions; available in Portuguese as of 2024.",
+    "sourceIds": [
+      "04-datareportal-brazil-2025",
+      "04-meta-brazil-business-2024"
+    ]
+  },
+  {
+    "id": "04-mercadopago-platform-card",
+    "name": "Mercado Pago",
+    "platformType": "payments",
+    "brazilPenetration": "Largest independent fintech in Brazil by transaction volume; ~50M+ active users. Available as standalone app and integrated within Mercado Livre e-commerce.",
+    "creatorRelevance": "Payment processor for creator physical goods sales via Mercado Livre; also used by creators selling at physical events or via QR codes. Pix is integrated within Mercado Pago, making it a bridge between formal e-commerce and informal creator payments.",
+    "sourceIds": [
+      "04-ebitda-ecommerce-brasil-2024"
+    ]
+  }
+]

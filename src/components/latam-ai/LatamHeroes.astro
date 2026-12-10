@@ -1,0 +1,28 @@
+---
+// The opening: the globe arrival, rendered on the server and the only hero
+// in the page. ?hero=1 and ?hero=2 (reference only, no on-page control) load
+// the earlier treatments on demand: their code is fetched and mounted only
+// when one of them is asked for, so the default page never loads them.
+import HeroGlobe from './HeroGlobe.astro';
+const { scrollTo = 'orientation' } = Astro.props;
+---
+<div class="hv hv-3"><HeroGlobe scrollTo={scrollTo} /></div>
+<div class="hv hv-ref" id="lx-hero-ref" data-scroll-to={scrollTo}></div>
+
+<script>
+  const h = document.documentElement.dataset.hero;
+  if (h === '1' || h === '2') {
+    const target = document.getElementById('lx-hero-ref')!;
+    const [{ mount }, mod] = await Promise.all([
+      import('svelte'),
+      h === '1' ? import('./HeroEvidence.svelte') : import('./HeroEditorial.svelte'),
+    ]);
+    mount(mod.default, { target, props: { scrollTo: target.dataset.scrollTo ?? 'orientation' } });
+  }
+</script>
+
+<style is:global>
+  .hv-ref { display: none; }
+  html[data-hero='1'] .hv-3, html[data-hero='2'] .hv-3 { display: none; }
+  html[data-hero='1'] .hv-ref, html[data-hero='2'] .hv-ref { display: block; min-height: 100svh; }
+</style>

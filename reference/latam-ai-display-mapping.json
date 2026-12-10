@@ -1,0 +1,882 @@
+[
+ {
+  "id": "whatsapp-business-br",
+  "name": "WhatsApp Business",
+  "members": [
+   "whatsapp-business-br"
+  ],
+  "layer": "dist",
+  "geo": "Brazil — national",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "pix-payment-system",
+  "name": "Pix",
+  "members": [
+   "pix-payment-system",
+   "04-pix-payment-rail"
+  ],
+  "layer": "pay",
+  "geo": "Brazil — national",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "canva-brazil",
+  "name": "Canva",
+  "members": [
+   "canva-brazil",
+   "04-canva-brazil"
+  ],
+  "layer": "content",
+  "geo": "Brazil — national",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "hotmart",
+  "name": "Hotmart",
+  "members": [
+   "hotmart",
+   "hotmart-platform",
+   "04-hotmart-platform"
+  ],
+  "layer": "pay",
+  "geo": "Belo Horizonte",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": true
+ },
+ {
+  "id": "pl-2338-ai-regulation",
+  "name": "PL 2338/2023 — AI Regulation Bill",
+  "members": [
+   "pl-2338-ai-regulation",
+   "pl-2338-2023-ai-bill"
+  ],
+  "layer": "rights",
+  "geo": "Brazil — national",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "kwai-brazil",
+  "name": "Kwai (Kuaishou)",
+  "members": [
+   "kwai-brazil",
+   "04-kwai-brazil"
+  ],
+  "layer": "dist",
+  "geo": "Northeast Brazil",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "suno-ai-music",
+  "name": "Suno AI",
+  "members": [
+   "suno-ai-music"
+  ],
+  "layer": "content",
+  "geo": "Global",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "portuguese-ai-gap",
+  "name": "Portuguese-Native AI Opportunity",
+  "members": [
+   "portuguese-ai-gap"
+  ],
+  "layer": "content",
+  "geo": "Brazil — national",
+  "ghost": false,
+  "opportunity": true,
+  "infoproduct": false
+ },
+ {
+  "id": "digital-content-creation-brazil",
+  "name": "Digital Content Creation",
+  "members": [
+   "digital-content-creation-brazil"
+  ],
+  "layer": "dist",
+  "geo": "Brazil — national",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "music-sector-brazil",
+  "name": "Music / Música",
+  "members": [
+   "music-sector-brazil"
+  ],
+  "layer": "dist",
+  "geo": "Brazil — national",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "audiovisual-sector-brazil",
+  "name": "Audiovisual (Film, TV, Streaming)",
+  "members": [
+   "audiovisual-sector-brazil"
+  ],
+  "layer": "content",
+  "geo": "Brazil — national",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "advertising-marketing-sector-brazil",
+  "name": "Advertising & Marketing / Publicidade e Marketing",
+  "members": [
+   "advertising-marketing-sector-brazil"
+  ],
+  "layer": "dist",
+  "geo": "Brazil — national",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "games-sector-brazil",
+  "name": "Games / Jogos",
+  "members": [
+   "games-sector-brazil"
+  ],
+  "layer": "content",
+  "geo": "Brazil — national",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "design-sector-brazil",
+  "name": "Design / Design",
+  "members": [
+   "design-sector-brazil"
+  ],
+  "layer": "content",
+  "geo": "Brazil — national",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "fashion-sector-brazil",
+  "name": "Fashion / Moda",
+  "members": [
+   "fashion-sector-brazil"
+  ],
+  "layer": "dist",
+  "geo": "Brazil — national",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "publishing-sector-brazil",
+  "name": "Publishing / Editorial",
+  "members": [
+   "publishing-sector-brazil"
+  ],
+  "layer": "content",
+  "geo": "Brazil — national",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "ecad-brazil",
+  "name": "ECAD — Escritório Central de Arrecadação e Distribuição",
+  "members": [
+   "ecad-institution",
+   "ecad-brazil",
+   "03-ecad-institution"
+  ],
+  "layer": "rights",
+  "geo": "Brazil — national",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "minc-brasil-criativo",
+  "name": "MinC — Ministério da Cultura / Brasil Criativo",
+  "members": [
+   "minc-brasil-criativo"
+  ],
+  "layer": "content",
+  "geo": "Brazil — national",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "firjan-creative-mapping",
+  "name": "FIRJAN — Mapeamento da Indústria Criativa",
+  "members": [
+   "firjan-creative-mapping"
+  ],
+  "layer": "content",
+  "geo": "Rio",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "itau-cultural-observatory",
+  "name": "Observatório Itaú Cultural",
+  "members": [
+   "itau-cultural-observatory"
+  ],
+  "layer": "content",
+  "geo": "São Paulo",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "kiwify-platform",
+  "name": "Kiwify",
+  "members": [
+   "kiwify-platform",
+   "04-kiwify-platform"
+  ],
+  "layer": "pay",
+  "geo": "Brazil — national",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": true
+ },
+ {
+  "id": "music-ai-moises",
+  "name": "Music.AI / Moises",
+  "members": [
+   "music-ai-moises"
+  ],
+  "layer": "content",
+  "geo": "João Pessoa",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "wildlife-studios",
+  "name": "Wildlife Studios",
+  "members": [
+   "wildlife-studios"
+  ],
+  "layer": "content",
+  "geo": "São Paulo",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "toda-criacao-campaign",
+  "name": "'Toda criação tem dono. Quem usa, paga.' Campaign",
+  "members": [
+   "toda-criacao-campaign",
+   "03-toda-criacao-campaign"
+  ],
+  "layer": "rights",
+  "geo": "Brazil — national",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "dublagem-viva-movement",
+  "name": "'Dublagem Viva' Movement",
+  "members": [
+   "dublagem-viva-movement",
+   "03-dublagem-viva-movement"
+  ],
+  "layer": "rights",
+  "geo": "Brazil — national",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "conar-brazil",
+  "name": "CONAR — Conselho Nacional de Autorregulamentação Publicitária",
+  "members": [
+   "conar-brazil"
+  ],
+  "layer": "rights",
+  "geo": "Brazil — national",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "abragames-brazil",
+  "name": "Abragames — Associação Brasileira das Desenvolvedoras de Games",
+  "members": [
+   "abragames-brazil"
+  ],
+  "layer": "content",
+  "geo": "Brazil — national",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "folha-openai-case-2024",
+  "name": "Folha de S.Paulo v. OpenAI (2025)",
+  "members": [
+   "folha-openai-case-2024",
+   "03-folha-openai-case"
+  ],
+  "layer": "rights",
+  "geo": "São Paulo",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false,
+  "annotation": "Settled via commercial agreement, May 2026"
+ },
+ {
+  "id": "chatgpt-brazil",
+  "name": "ChatGPT",
+  "members": [
+   "chatgpt-brazil"
+  ],
+  "layer": "content",
+  "geo": "Global",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "capcut-brazil",
+  "name": "CapCut",
+  "members": [
+   "capcut-brazil"
+  ],
+  "layer": "content",
+  "geo": "Global",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "elevenlabs-brazil",
+  "name": "ElevenLabs",
+  "members": [
+   "elevenlabs-brazil"
+  ],
+  "layer": "content",
+  "geo": "Global",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "monetizze-platform",
+  "name": "Monetizze",
+  "members": [
+   "monetizze-platform"
+  ],
+  "layer": "pay",
+  "geo": "Brazil — national",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": true
+ },
+ {
+  "id": "adobe-firefly-brazil",
+  "name": "Adobe Firefly",
+  "members": [
+   "adobe-firefly-brazil"
+  ],
+  "layer": "content",
+  "geo": "Global",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "distrokid-tunecore-brazil",
+  "name": "DistroKid / TuneCore (music distribution gap)",
+  "members": [
+   "distrokid-tunecore-brazil"
+  ],
+  "layer": "dist",
+  "geo": "Brazil — national",
+  "ghost": false,
+  "opportunity": true,
+  "infoproduct": false
+ },
+ {
+  "id": "brazil-creator-tax-ops-gap",
+  "name": "Creator Business Operations Gap (Brazil)",
+  "members": [
+   "brazil-creator-tax-ops-gap"
+  ],
+  "layer": "ops",
+  "geo": "Brazil — national",
+  "ghost": false,
+  "opportunity": true,
+  "infoproduct": false
+ },
+ {
+  "id": "whatsapp-analytics-blind-spot",
+  "name": "WhatsApp Creator Revenue Analytics Gap",
+  "members": [
+   "whatsapp-analytics-blind-spot"
+  ],
+  "layer": "ops",
+  "geo": "Brazil — national",
+  "ghost": false,
+  "opportunity": true,
+  "infoproduct": false
+ },
+ {
+  "id": "brazilian-funk-ai-music-opportunity",
+  "name": "Brazilian Funk / Genre-Native AI Music Opportunity",
+  "members": [
+   "brazilian-funk-ai-music-opportunity"
+  ],
+  "layer": "content",
+  "geo": "Brazil — national",
+  "ghost": false,
+  "opportunity": true,
+  "infoproduct": false
+ },
+ {
+  "id": "multi-platform-short-video-brazil",
+  "name": "Multi-Platform Short Video Publishing (Brazil)",
+  "members": [
+   "multi-platform-short-video-brazil"
+  ],
+  "layer": "dist",
+  "geo": "Brazil — national",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "eduzz-platform",
+  "name": "Eduzz",
+  "members": [
+   "eduzz-platform"
+  ],
+  "layer": "pay",
+  "geo": "Brazil — national",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": true
+ },
+ {
+  "id": "ecad-ai-rights-gap",
+  "name": "ECAD + AI Music Rights Uncertainty",
+  "members": [
+   "ecad-ai-rights-gap"
+  ],
+  "layer": "rights",
+  "geo": "Brazil — national",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "open-finance-creator-opportunity",
+  "name": "Brazilian Open Finance for Creator Analytics",
+  "members": [
+   "open-finance-creator-opportunity"
+  ],
+  "layer": "ops",
+  "geo": "Brazil — national",
+  "ghost": false,
+  "opportunity": true,
+  "infoproduct": false
+ },
+ {
+  "id": "03-anpd-regulator",
+  "name": "ANPD — Autoridade Nacional de Proteção de Dados",
+  "members": [
+   "03-anpd-regulator"
+  ],
+  "layer": "rights",
+  "geo": "Brazil — national",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "03-mei-creator-infrastructure",
+  "name": "MEI Legal Framework for Creator Formalization",
+  "members": [
+   "03-mei-creator-infrastructure"
+  ],
+  "layer": "ops",
+  "geo": "Brazil — national",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "04-whatsapp-brazil",
+  "name": "WhatsApp",
+  "members": [
+   "04-whatsapp-brazil"
+  ],
+  "layer": "dist",
+  "geo": "Brazil — national",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "04-youtube-brazil",
+  "name": "YouTube",
+  "members": [
+   "04-youtube-brazil"
+  ],
+  "layer": "dist",
+  "geo": "Brazil — national",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "04-instagram-brazil",
+  "name": "Instagram",
+  "members": [
+   "04-instagram-brazil"
+  ],
+  "layer": "dist",
+  "geo": "Brazil — national",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "04-tiktok-brazil",
+  "name": "TikTok",
+  "members": [
+   "04-tiktok-brazil"
+  ],
+  "layer": "dist",
+  "geo": "Brazil — national",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "04-spotify-brazil",
+  "name": "Spotify Brazil",
+  "members": [
+   "04-spotify-brazil"
+  ],
+  "layer": "dist",
+  "geo": "Brazil — national",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "04-open-finance-brasil",
+  "name": "Open Finance Brasil",
+  "members": [
+   "04-open-finance-brasil"
+  ],
+  "layer": "pay",
+  "geo": "Brazil — national",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "04-twitch-brazil",
+  "name": "Twitch Brazil",
+  "members": [
+   "04-twitch-brazil"
+  ],
+  "layer": "dist",
+  "geo": "Brazil — national",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "04-whatsapp-fragmented-ops",
+  "name": "WhatsApp + Pix Creator Operations Stack",
+  "members": [
+   "04-whatsapp-fragmented-ops"
+  ],
+  "layer": "ops",
+  "geo": "Brazil — national",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "04-mercadolivre-commerce",
+  "name": "Mercado Livre / Mercado Pago",
+  "members": [
+   "04-mercadolivre-commerce"
+  ],
+  "layer": "dist",
+  "geo": "Brazil — national",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "04-linkedin-brazil",
+  "name": "LinkedIn Brazil",
+  "members": [
+   "04-linkedin-brazil"
+  ],
+  "layer": "dist",
+  "geo": "Brazil — national",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "04-facebook-brazil",
+  "name": "Facebook Brazil",
+  "members": [
+   "04-facebook-brazil"
+  ],
+  "layer": "dist",
+  "geo": "Brazil — national",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "07-mlabs",
+  "name": "mLabs",
+  "members": [
+   "07-mlabs"
+  ],
+  "layer": "ops",
+  "geo": "São Paulo",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "07-reportei",
+  "name": "Reportei",
+  "members": [
+   "07-reportei"
+  ],
+  "layer": "ops",
+  "geo": "São Paulo",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "07-contabilizei",
+  "name": "Contabilizei",
+  "members": [
+   "07-contabilizei"
+  ],
+  "layer": "ops",
+  "geo": "Curitiba",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "07-conta-simples",
+  "name": "Conta Simples",
+  "members": [
+   "07-conta-simples"
+  ],
+  "layer": "ops",
+  "geo": "São Paulo",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "07-clicksign",
+  "name": "Clicksign",
+  "members": [
+   "07-clicksign"
+  ],
+  "layer": "ops",
+  "geo": "São Paulo",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "07-squid",
+  "name": "Squid",
+  "members": [
+   "07-squid"
+  ],
+  "layer": "ops",
+  "geo": "São Paulo",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "07-memberkit",
+  "name": "Memberkit",
+  "members": [
+   "07-memberkit"
+  ],
+  "layer": "dist",
+  "geo": "São Paulo",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "07-winnin",
+  "name": "Winnin",
+  "members": [
+   "07-winnin"
+  ],
+  "layer": "ops",
+  "geo": "São Paulo",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "07-influency",
+  "name": "Influency.me",
+  "members": [
+   "07-influency"
+  ],
+  "layer": "ops",
+  "geo": "São Paulo",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "07-karat-financial",
+  "name": "Karat Financial",
+  "members": [
+   "07-karat-financial"
+  ],
+  "layer": "ops",
+  "geo": "San Francisco (off-map)",
+  "ghost": true,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "07-linktree",
+  "name": "Linktree",
+  "members": [
+   "07-linktree"
+  ],
+  "layer": "dist",
+  "geo": "Melbourne (off-map)",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "07-beacons",
+  "name": "Beacons",
+  "members": [
+   "07-beacons"
+  ],
+  "layer": "ops",
+  "geo": "San Francisco (off-map)",
+  "ghost": true,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "07-stan-store",
+  "name": "Stan Store",
+  "members": [
+   "07-stan-store"
+  ],
+  "layer": "ops",
+  "geo": "Los Angeles (off-map)",
+  "ghost": true,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "07-bonsai",
+  "name": "Bonsai",
+  "members": [
+   "07-bonsai"
+  ],
+  "layer": "ops",
+  "geo": "San Francisco (off-map)",
+  "ghost": true,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "07-creative-juice",
+  "name": "Creative Juice",
+  "members": [
+   "07-creative-juice"
+  ],
+  "layer": "ops",
+  "geo": "San Francisco (off-map)",
+  "ghost": true,
+  "opportunity": false,
+  "infoproduct": false,
+  "annotation": "Acquired by Rho, 2024"
+ },
+ {
+  "id": "07-instagram-creator-tools",
+  "name": "Instagram Creator Studio / Monetization Suite",
+  "members": [
+   "07-instagram-creator-tools"
+  ],
+  "layer": "ops",
+  "geo": "Global",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false,
+  "annotation": "Rebranded: Meta Business Suite"
+ },
+ {
+  "id": "07-youtube-creator-tools",
+  "name": "YouTube Studio / Creator Economy Tools",
+  "members": [
+   "07-youtube-creator-tools"
+  ],
+  "layer": "ops",
+  "geo": "Global",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false
+ },
+ {
+  "id": "07-tiktok-creator-marketplace",
+  "name": "TikTok Creator Marketplace",
+  "members": [
+   "07-tiktok-creator-marketplace"
+  ],
+  "layer": "ops",
+  "geo": "Global",
+  "ghost": false,
+  "opportunity": false,
+  "infoproduct": false,
+  "annotation": "Rebranded: TikTok One"
+ }
+]

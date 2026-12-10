@@ -1,0 +1,321 @@
+[
+  {
+    "id": "pix",
+    "term": "Pix",
+    "definition": "Brazil's central-bank-operated instant payment system, launched in November 2020. Pix enables free, 24/7 transfers between any bank accounts in seconds using a simple key (personal tax ID, phone number, email, or random key). It is operated by the Banco Central do Brasil and participation is mandatory for all financial institutions above a certain size.",
+    "brazilContext": "Pix reached over 150 million registered users within its first two years and processed more transactions than credit cards by 2022. For creators, it functions as a zero-friction, zero-fee direct payment rail that bypasses the 30% platform cuts typical of app stores and streaming platforms.",
+    "usComparison": "Venmo and CashApp are the nearest U.S. analogues, but Pix is universal (not app-specific), operated by the central bank, and has achieved near-total market penetration. The U.S. has no equivalent government-operated instant payment system with comparable adoption.",
+    "sourceIds": [
+      "bcb-pix-report-2024"
+    ]
+  },
+  {
+    "id": "ecad",
+    "term": "ECAD",
+    "definition": "Escritório Central de Arrecadação e Distribuição — Brazil's central music rights collection and distribution office. ECAD collects public performance royalties on behalf of all affiliated composers, lyricists, and publishers in Brazil. It is a private non-profit mandated by Brazil's copyright law (Lei 9.610/1998) and holds a legal monopoly on public performance licensing.",
+    "brazilContext": "ECAD collects from physical public performance venues (bars, restaurants, radio, TV, events) and increasingly from streaming services. However, the split between ECAD collections and direct digital licensing deals (Spotify's direct label deals, YouTube Content ID) means many Brazilian creators receive royalties through multiple, sometimes overlapping channels with limited transparency.",
+    "usComparison": "The closest U.S. equivalents are ASCAP, BMI, and SESAC — performing rights organisations (PROs). Unlike the U.S. system with competing PROs, Brazil has a single mandatory collecting society, which concentrates both power and controversy around ECAD's governance and distribution methodology.",
+    "sourceIds": [
+      "ecad-relatorio-2023",
+      "seae-mercado-musica-2021"
+    ]
+  },
+  {
+    "id": "lgpd",
+    "term": "LGPD",
+    "definition": "Lei Geral de Proteção de Dados Pessoais — Brazil's comprehensive personal data protection law (Lei nº 13.709/2018), effective since September 2020. LGPD regulates the collection, processing, storage, and transfer of personal data of individuals located in Brazil, regardless of where the processing entity is based. It establishes a national data protection authority (ANPD — Autoridade Nacional de Proteção de Dados).",
+    "brazilContext": "LGPD's application to AI training data, synthetic data generation, and automated decision-making affecting Brazilian individuals is being actively interpreted by the ANPD. Several ANPD guidance documents have addressed facial recognition and credit scoring, but explicit guidance on generative AI training data has been limited through 2025.",
+    "usComparison": "LGPD is structurally similar to the EU's GDPR — a comprehensive, consent-and-rights-based framework. It contrasts with the U.S. approach of sector-specific laws (HIPAA, COPPA, CCPA) rather than a federal omnibus data protection law.",
+    "sourceIds": [
+      "lgpd-lei-13709"
+    ]
+  },
+  {
+    "id": "marco-civil",
+    "term": "Marco Civil da Internet",
+    "definition": "Brazil's Internet Civil Rights Framework (Lei nº 12.965/2014), often called the 'constitution of the internet' in Brazil. It establishes principles of net neutrality, freedom of expression, privacy, and platform liability for user-generated content. Platforms are generally not liable for third-party content unless they fail to remove it after a court order.",
+    "brazilContext": "The platform liability model in Marco Civil — requiring a judicial order before platforms must take down content — has been under pressure from legislators seeking faster removal of misinformation and harmful AI-generated content. Proposed reforms as of 2025 would shift Brazil closer to notice-and-takedown rather than court-order-based removal.",
+    "usComparison": "Marco Civil's platform liability model was historically similar in effect to Section 230 of the U.S. Communications Decency Act, though the mechanisms differ. Both insulate platforms from liability for user content in most circumstances; both are under legislative pressure to reform.",
+    "sourceIds": [
+      "marco-civil-lei-12965"
+    ]
+  },
+  {
+    "id": "lei-autoral",
+    "term": "Lei Autoral (Lei de Direitos Autorais)",
+    "definition": "Brazil's Copyright Law (Lei nº 9.610/1998) governs the creation, reproduction, distribution, and use of original intellectual works. It grants moral rights (inalienable rights to be credited and to object to distortion) and economic rights (the right to authorize reproduction and public performance) to human creators. Works must be the result of creative intellectual effort.",
+    "brazilContext": "The 1998 law's requirement of human creative authorship creates legal uncertainty for AI-generated works — it is unclear whether an AI-generated piece of music or an image has any copyright protection, and if so, who holds it. This gap is a live debate in Brazil's legislative process for AI regulation (PL 2338/2023). Brazilian IP practitioners currently advise treating AI-generated works as either unprotected or subject to the copyright of the person who directed the AI's creative parameters.",
+    "usComparison": "The U.S. Copyright Office takes the position that AI-generated works without human creative selection and arrangement are not copyrightable — a similar stance. However, the U.S. has a more developed body of case law and Copyright Office guidance on AI, while Brazil's legal community is still working through first-principles analysis.",
+    "sourceIds": [
+      "lei-direitos-autorais-9610"
+    ]
+  },
+  {
+    "id": "trabalho-informal",
+    "term": "Trabalho Informal (Informal Labour)",
+    "definition": "Work conducted outside formal employment structures — without a registered employment contract (carteira assinada), social security contributions, or corporate registration. In Brazil, informal workers lack access to labour protections, unemployment insurance, and INSS (social security) contributions. The informal economy represents a substantial portion of Brazil's total workforce.",
+    "brazilContext": "The majority of Brazilian creative workers — musicians, illustrators, video producers, social media creators — operate informally or as individual microentrepreneurs (MEI). This means they lack the institutional infrastructure that U.S. creator-economy platforms assume: no company bank accounts, inconsistent tax documentation, and high vulnerability to platform policy changes that eliminate income overnight.",
+    "usComparison": "The U.S. creator economy has developed around a presumption of formalised freelance or LLC structures — platforms like Stripe, Patreon, and AdSense assume creators have business bank accounts, tax IDs, and W-9 capability. Brazilian creator tools must accommodate a much higher proportion of individuals operating without these institutional prerequisites.",
+    "sourceIds": [
+      "fgv-economia-criativa-2023"
+    ]
+  },
+  {
+    "id": "infoproduto",
+    "term": "Infoproduto",
+    "definition": "A Brazilian Portuguese term for digital information products sold directly by creators — online courses, ebooks, templates, webinars, and membership communities. The infoproduto economy is the dominant creator monetisation model in Brazil, supported by platforms like Hotmart, Kiwify, and Eduzz, and is structurally different from the brand-deal-first model common in U.S. creator monetisation.",
+    "brazilContext": "Infoprodutos account for the majority of Brazilian creator economy revenue on B2B platforms; one in five economically-active Brazilians has purchased an infoproduto via Hotmart. The term reflects a Brazilian creator economy built around knowledge commerce and direct-to-fan monetisation rather than advertising.",
+    "usComparison": "The closest U.S. equivalent is the 'info product' or 'knowledge commerce' category (Teachable, Gumroad, Kajabi) but infoprodutos carry broader cultural acceptance in Brazil — creators from fitness coaches to university professors treat it as a primary income channel rather than a side business.",
+    "sourceIds": [
+      "02-hotmart-gmv-2024",
+      "02-fgv-creator-economy-2024"
+    ]
+  },
+  {
+    "id": "ecad-registration",
+    "term": "ECAD Registration",
+    "definition": "ECAD (Escritório Central de Arrecadação e Distribuição) is Brazil's sole mandatory music collecting society for public performance rights. All music publicly performed in Brazil — in venues, on radio, in streaming, in advertising — is subject to ECAD collection; creators must register their works and affiliations to receive their share of collected royalties.",
+    "brazilContext": "Unlike the multi-PRO competitive system in the U.S. (ASCAP/BMI/SESAC), ECAD is the only entity authorized to collect public performance royalties in Brazil, and businesses have no legal option to opt out. A 2025 preliminary court ruling extended ECAD's collection scope to AI-generated music, creating new compliance exposure for businesses using AI music tools.",
+    "usComparison": "ECAD functions like a mandatory combined ASCAP/BMI/SESAC; U.S. PROs are competitive and voluntary from the business side, while ECAD participation is non-optional for any entity publicly performing music in Brazil.",
+    "sourceIds": [
+      "02-ids-ecad-streaming-ruling",
+      "02-ids-ecad-ai-ruling-2025",
+      "02-songtrust-brazil-pay-sources"
+    ]
+  },
+  {
+    "id": "open-finance-brazil",
+    "term": "Open Finance (Brazil)",
+    "definition": "Brazil's Open Finance system (launched 2021, expanded 2023 under Banco Central do Brasil) mandates that financial institutions allow customers to share their transaction and account data with authorised third parties via standardised APIs. This is the Brazilian implementation of open banking, and it is more comprehensive in scope than equivalent frameworks in the U.S. or EU.",
+    "brazilContext": "Open Finance enables any licensed third party to ingest a Brazilian creator's Pix income transactions from their bank — with user consent — creating a technical pathway for unified creator revenue dashboards that aggregate off-platform income. This regulatory infrastructure makes WhatsApp-Pix revenue visible to analytics tools in a way that has no U.S. equivalent.",
+    "sourceIds": [
+      "02-fgv-creator-economy-2024"
+    ]
+  },
+  {
+    "id": "creator-economy-informal-labor",
+    "term": "Informal Creative Labour (Brazil)",
+    "definition": "Creative work performed outside formal employment relationships — without carteira assinada (signed employment card), CNPJ registration, or consistent access to business banking. A majority of Brazilian creators operate informally, either as individuals with only a personal tax ID or as MEI (Microempreendedor Individual) micro-entrepreneurs, which affects their access to financial products, creator tools, and platform monetisation features.",
+    "brazilContext": "Brazil's informal creative labour segment is not a fringe category — it encompasses the majority of the country's 28.9 million self-employed professionals. MEI registration (low-barrier formalisation) provides a partial bridge, but revenue caps (R$81,000/year as of 2025) mean successful creators quickly outgrow it, creating a formalisation cliff that AI-powered operations tools could help navigate.",
+    "usComparison": "U.S. creator tools assume a minimum level of formalisation (a bank account, a tax ID, the ability to receive wire transfers); Brazilian tools must work for individual-tax-ID-only users from day one, with formalisation as an upgrade path rather than a prerequisite.",
+    "sourceIds": [
+      "02-molina-creator-tax-reform-2025",
+      "02-fgv-creator-economy-2024"
+    ]
+  },
+  {
+    "id": "baile-funk-genre",
+    "term": "Baile Funk / Funk Carioca",
+    "definition": "A Brazilian electronic music genre originating in Rio's favelas in the late 1980s, characterized by a distinctive 150 BPM tempo, Roland TR-808-derived drum patterns, call-and-response vocal structure, and lyrics in Portuguese gíria (slang). Baile funk is now one of Brazil's most globally exported music genres and was Spotify's fastest-growing genre worldwide in 2024 (+36%).",
+    "brazilContext": "Funk carioca's sonic identity is highly specific — genre-correct production requires familiarity with particular drum machine sounds, BPM ranges, and vocal styles that are structurally absent from global AI music training datasets. Independent Brazilian funk producers are a large and underserved market for AI-assisted production tools.",
+    "sourceIds": [
+      "02-spotify-brazil-loud-clear-2025",
+      "02-routenote-brazil-spotify-2025"
+    ]
+  },
+  {
+    "id": "03-lgpd",
+    "term": "LGPD (Lei Geral de Proteção de Dados)",
+    "definition": "Brazil's comprehensive personal data protection law (Lei nº 13.709/2018), in force since September 2020. LGPD regulates how any organization — Brazilian or foreign — collects, processes, stores, and transfers personal data belonging to individuals located in Brazil. It establishes legal bases for processing (including consent and legitimate interest), data subject rights (access, correction, deletion), and a national regulator, the ANPD.",
+    "brazilContext": "LGPD is the legal lens through which AI training data practices will be scrutinized in Brazil. If an AI system was trained on scraped content that contains personal data of Brazilians — photos, audio recordings, written works posted under real names — LGPD may apply. Enforcement is still maturing; the ANPD has issued limited AI-specific guidance as of 2026.",
+    "usComparison": "The U.S. has no federal equivalent. The closest analogue is the EU's GDPR, which LGPD was modelled on. U.S. AI copyright challenges have proceeded on copyright theory; Brazil's creators have a parallel data-protection avenue that U.S. creators lack.",
+    "sourceIds": [
+      "03-lgpd-lei-13709",
+      "03-anpd-ia-nota-tecnica-2024"
+    ]
+  },
+  {
+    "id": "03-marco-civil",
+    "term": "Marco Civil da Internet",
+    "definition": "Brazil's Internet Civil Rights Framework (Lei nº 12.965/2014), sometimes called the 'constitution of the Brazilian internet.' It establishes net neutrality, freedom of expression, and privacy as principles, and sets out a platform liability model: platforms are generally not responsible for third-party content unless they fail to remove it after a valid court order.",
+    "brazilContext": "The court-order requirement — rather than a notice-and-takedown system — means content removal in Brazil is slower and more legally supervised than in the U.S. or EU. As AI-generated deepfakes and harmful synthetic media proliferate, this model is under significant legislative pressure. Several reform bills were circulating in 2025–2026.",
+    "usComparison": "Section 230 of the U.S. Communications Decency Act offers broader immunity — platforms face almost no liability for user content in most contexts. Marco Civil's court-order model is more protective of free expression but slower to address harms. Neither framework was designed for AI-generated content.",
+    "sourceIds": [
+      "03-marco-civil-lei-12965"
+    ]
+  },
+  {
+    "id": "03-pl-2338",
+    "term": "PL 2338/2023 (Brazilian AI Regulation Bill)",
+    "definition": "Brazil's proposed AI regulation legislation, approved by the Senate in December 2024 and under review in the Chamber of Deputies as of April 2026. The bill establishes a risk-based framework for AI systems — higher-risk uses face stricter requirements. Key provisions include: transparency and disclosure requirements, human oversight for high-risk AI, prohibitions on certain uses, and creator-specific protections including disclosure of AI-generated content.",
+    "brazilContext": "The Senate version includes provisions that creators and cultural organisations fought for: requirements that AI systems disclose when content is AI-generated, and early language on attribution and consent for creative works used in AI training. The Chamber review could strengthen, weaken, or remove these provisions. Until enacted, this is proposed regulation — not law.",
+    "usComparison": "The U.S. has no enacted federal AI regulation as of 2026. PL 2338 resembles the EU AI Act in its risk-tiered structure, though with a lighter touch on compliance obligations. The U.S. approach has been executive orders and sector-specific guidance rather than comprehensive legislation.",
+    "sourceIds": [
+      "03-pl-2338-2023",
+      "03-cisac-senate-approval-2024",
+      "03-data-privacy-brasil-analysis-2024"
+    ]
+  },
+  {
+    "id": "03-anpd",
+    "term": "ANPD (Autoridade Nacional de Proteção de Dados)",
+    "definition": "Brazil's national data protection authority, created by LGPD. The ANPD investigates data protection violations, issues guidance and regulations, and can impose administrative fines on organisations that mishandle personal data. It began enforcement operations in 2022.",
+    "brazilContext": "The ANPD is still building its enforcement capacity relative to its European counterparts. It has issued guidance on facial recognition and automated decision-making, but comprehensive AI-specific regulations governing training data and generative AI had not been published as of early 2026. AI products operating in Brazil should monitor ANPD publications closely.",
+    "usComparison": "The U.S. has no federal equivalent. The FTC plays a partial analogue role on unfair data practices, but with much narrower jurisdiction and no comprehensive data rights framework.",
+    "sourceIds": [
+      "03-lgpd-lei-13709",
+      "03-anpd-regulamento-2023"
+    ]
+  },
+  {
+    "id": "03-direitos-morais",
+    "term": "Moral Rights (Direitos Morais) in Brazilian Copyright",
+    "definition": "Brazilian copyright law grants creators inalienable moral rights that cannot be sold, transferred, or waived. These include: the right to claim authorship of a work, the right to have one's name attached to the work, the right to preserve the integrity of the work (refusing modifications that distort it), and the right to withdraw the work from circulation. Moral rights survive the creator's death and pass to their estate.",
+    "brazilContext": "Brazil's moral rights tradition follows the French droit d'auteur model and is considerably stronger than the U.S. approach. In AI contexts, moral rights raise significant questions: Can an AI be trained on a creator's work without crediting them? Can AI outputs that are 'in the style of' a named creator violate their right to protect their artistic identity? These questions are legally unsettled but are central to Brazilian creator advocacy.",
+    "usComparison": "The U.S. has limited moral rights: only visual artists have a narrow right of attribution and integrity under the Visual Artists Rights Act (VARA). For music, literature, and most other creative works, U.S. law does not recognise moral rights — economic rights dominate. This is a fundamental structural difference with significant product implications.",
+    "sourceIds": [
+      "03-lei-direitos-autorais-9610"
+    ]
+  },
+  {
+    "id": "03-atribuicao",
+    "term": "Attribution (Atribuição) in Creative Context",
+    "definition": "The right of a creator to be identified as the author of their work — to have their name attached to it whenever it is reproduced, performed, or adapted. In Brazilian law, attribution is part of moral rights and cannot be waived. In AI contexts, attribution becomes a question of whether AI systems that learn from, adapt, or generate in the style of a named creator must credit them.",
+    "brazilContext": "Attribution is a flashpoint in Brazil's AI debate. The Toda Criação campaign ('Every creation has an owner') and the Dublagem Viva voice actor movement both frame AI's threat to creators as, at its core, a threat to attribution — the use of their creative labour without credit or compensation. This framing is central to how Brazilian creators are shaping the AI regulation debate.",
+    "usComparison": "Attribution is not a legally recognised right for most U.S. creators outside of VARA's narrow visual art scope. U.S. debates focus on economic rights (copyright infringement) rather than the human dignity dimension of attribution. Brazil's attribution discourse reflects a fundamentally different philosophical grounding.",
+    "sourceIds": [
+      "03-lei-direitos-autorais-9610",
+      "03-toda-criacao-campaign-billboard-2024"
+    ]
+  },
+  {
+    "id": "03-direito-de-imagem",
+    "term": "Digital Likeness (Direito de Imagem)",
+    "definition": "Brazilian law — primarily Article 20 of the Civil Code (Lei 10.406/2002) — protects every person's right to control how their image (including face, voice, and distinctive physical characteristics) is reproduced and used commercially. Using someone's likeness in advertising or commercial contexts without consent is a civil violation, regardless of whether it causes financial harm.",
+    "brazilContext": "AI voice cloning and deepfake generation of Brazilian public figures are the most visible digital likeness issues in Brazil. The Elis Regina AI advertisement case (2023) tested this framework: CONAR (the advertising self-regulator) archived the complaint, finding insufficient grounds — but the case prompted significant public debate. The CONAR decision is not a court ruling and does not establish legal precedent.",
+    "usComparison": "The U.S. has a patchwork of state 'right of publicity' laws rather than a unified national framework. Several states (California, New York, Tennessee's ELVIS Act) have enacted or proposed digital likeness protections. There is no federal right of publicity law as of 2026, though legislative proposals exist. Brazil's constitutional-level dignity foundation makes its likeness protections philosophically broader.",
+    "sourceIds": [
+      "03-codigo-civil-lei-10406",
+      "03-conar-elis-regina-2023",
+      "03-dublagem-viva-ids-2024"
+    ]
+  },
+  {
+    "id": "03-consentimento",
+    "term": "Consent (Consentimento) under LGPD",
+    "definition": "Under LGPD, consent is one of ten legal bases for processing personal data — but it is not the only one, and the law specifies that consent must be free, informed, unambiguous, and for a specific purpose. Consent can be withdrawn at any time. For AI training data, consent means the data subject explicitly agreed their data could be used to train AI systems — a standard rarely met by scraping public content.",
+    "brazilContext": "Brazilian creators and advocates argue that scraping publicly available creative works to train AI models does not constitute valid LGPD consent, because the purpose (AI training) was not specified when the works were originally published. Whether LGPD applies to all such scraping — or only to data that qualifies as 'personal data' under the law — is actively debated among Brazilian legal practitioners.",
+    "usComparison": "The U.S. lacks a federal consent framework for data processing. Terms of service agreements have been the primary legal instrument governing data use for AI training in the U.S., with legal challenges proceeding on copyright rather than consent theories. Brazil's LGPD gives creators a consent-based argument that U.S. creators cannot make under federal law.",
+    "sourceIds": [
+      "03-lgpd-lei-13709",
+      "03-anpd-ia-nota-tecnica-2024"
+    ]
+  },
+  {
+    "id": "03-fair-use-vs-excecoes",
+    "term": "Fair Use vs. Brazil's Copyright Exceptions",
+    "definition": "U.S. copyright law includes 'fair use' — a flexible, four-factor balancing test that allows unlicensed use of copyrighted material when the use is transformative, limited in scope, or otherwise socially beneficial. Brazil's copyright law (Lei 9.610/1998) takes a different approach: it lists specific, narrow exceptions rather than a general balancing test. Permitted uses include quotation for criticism, news reporting, teaching, and parody — but there is no open-ended transformative use exception.",
+    "brazilContext": "The absence of a fair use equivalent in Brazil has significant implications for AI training data. In the U.S., AI companies have argued that training on copyrighted works is fair use. In Brazil, that argument has weaker legal footing — the law requires a specific statutory exception, and none of the listed exceptions clearly covers large-scale AI training on copyrighted creative works.",
+    "usComparison": "U.S. fair use doctrine is the legal engine behind most AI training data defences. Brazil's closed-exception system means AI companies operating in Brazil cannot rely on the same legal theory and may face greater copyright exposure. This is one of the most significant structural legal differences for AI product builders.",
+    "sourceIds": [
+      "03-lei-direitos-autorais-9610",
+      "03-data-privacy-brasil-analysis-2024"
+    ]
+  },
+  {
+    "id": "03-section-230",
+    "term": "Section 230 (U.S.) — for comparison",
+    "definition": "Section 230 of the U.S. Communications Decency Act (47 U.S.C. § 230) provides that online platforms cannot be treated as the publisher or speaker of user-generated content. This gives U.S. platforms broad immunity from liability for content posted by users, with limited exceptions. It is widely considered the legal foundation of the modern internet platform economy.",
+    "usComparison": "Section 230 provides far broader immunity than Marco Civil da Internet. Under Section 230, U.S. platforms generally face no liability for user content without court order. Under Marco Civil, Brazilian platforms also have significant protection — but the trigger for liability (failure to comply with a court order) is more structured. Both frameworks are under significant reform pressure in 2025–2026.",
+    "sourceIds": [
+      "03-marco-civil-lei-12965"
+    ]
+  },
+  {
+    "id": "03-mei",
+    "term": "MEI (Microempreendedor Individual)",
+    "definition": "Microempreendedor Individual — Brazil's simplified business registration category for solo workers earning up to a monthly income ceiling (approximately R$81,000/year as of 2024). MEI registration gives informal workers access to CNPJ (business tax ID), the ability to issue invoices (nota fiscal), and basic social security benefits, with a fixed monthly tax payment. It is the primary formal structure for Brazil's creator economy.",
+    "brazilContext": "Millions of Brazilian digital creators, musicians, illustrators, and freelancers operate as MEI. This gives them legal business status without the complexity of a full company registration. However, MEI comes with sector restrictions, income caps, and limited ability to hire employees. Brazil's ongoing tax reform is changing how digital services income is taxed for MEI holders, creating uncertainty for creator income planning.",
+    "usComparison": "MEI has no direct U.S. equivalent. The closest analogue is a sole proprietorship combined with a simplified self-employment tax structure. Unlike U.S. freelancers, Brazilian MEI holders pay a fixed monthly tax regardless of actual income (below the cap), and have access to government healthcare and pension contributions as part of that fixed payment.",
+    "sourceIds": [
+      "03-ibge-mei-data-2023",
+      "03-molina-tax-reform-creators-2025"
+    ]
+  },
+  {
+    "id": "03-ecad-definition",
+    "term": "ECAD (Escritório Central de Arrecadação e Distribuição)",
+    "definition": "Brazil's central music rights collection and distribution office — a private non-profit organisation mandated by copyright law (Lei 9.610/1998) with a legal monopoly on public performance licensing in Brazil. ECAD collects royalties from venues, radio stations, TV broadcasters, and streaming services, then distributes them to affiliated composer, lyricist, and publisher associations.",
+    "brazilContext": "As of 2023, the STJ (Brazil's Superior Court of Justice) ruled that streaming constitutes public performance — this is settled law, and streaming platforms must now pay ECAD in addition to their direct licensing deals with labels. A 2025 Santa Catarina state court preliminary injunction extended this to AI-generated music — but this ruling is preliminary, not final, and its national applicability is uncertain. ECAD has no public API and does not appear to offer third-party product integration.",
+    "usComparison": "U.S. equivalents are ASCAP, BMI, and SESAC — competing performing rights organisations (PROs). The U.S. PRO market is competitive; Brazil's is a mandatory monopoly. U.S. streaming platforms negotiate separate ASCAP/BMI licenses in addition to direct label deals — structurally similar to Brazil but with more market options.",
+    "sourceIds": [
+      "03-ecad-relatorio-2024",
+      "03-ids-ecad-streaming-stj-2023",
+      "03-ids-ecad-ai-injunction-2025"
+    ]
+  },
+  {
+    "id": "03-nota-fiscal",
+    "term": "Nota Fiscal",
+    "definition": "Brazil's mandatory tax invoice system — a government-issued electronic document that formalises commercial transactions. Any individual or company providing a paid service in Brazil is legally required to issue a nota fiscal for each transaction. For creators, issuing nota fiscal is a prerequisite for being paid by companies (brands, agencies, platforms) that need to account for expenses.",
+    "brazilContext": "The nota fiscal requirement is a meaningful friction point for informal creators. Without MEI registration or a company CNPJ, a creator cannot issue nota fiscal — which means brands and agencies that need tax documentation cannot pay them directly. This is one of the structural incentives for creator professionalisation in Brazil, and a potential product opportunity for tools that help informal creators navigate the formal invoicing system.",
+    "usComparison": "The U.S. has no equivalent mandatory invoice system. U.S. freelancers issue invoices voluntarily; tax compliance is handled via 1099 forms issued by payers above a reporting threshold. Brazil's system places the compliance burden more directly on the seller/creator.",
+    "sourceIds": [
+      "03-ibge-mei-data-2023"
+    ]
+  },
+  {
+    "id": "03-plataforma-liability",
+    "term": "Platform Liability under Marco Civil",
+    "definition": "Under Marco Civil da Internet, online platforms operating in Brazil are not liable for content posted by users — unless a court issues an order requiring removal of specific content and the platform fails to comply within the timeframe set by the order. This means Brazilian platforms generally cannot be sued for user-generated content unless they ignore a court takedown order.",
+    "brazilContext": "The court-order model, while protective of speech, has been criticised as too slow for addressing AI-generated harms like non-consensual deepfakes and AI voice cloning of artists. Legislative proposals in 2025 sought to create faster notice-and-takedown for specific harm categories. Until reform passes, Brazil's platform liability framework remains court-order based.",
+    "usComparison": "U.S. Section 230 provides comparable (and arguably broader) protection. The DMCA's notice-and-takedown regime handles copyright-specific content removal faster than Marco Civil's court-order requirement. Brazil's model is slower for copyright but provides similar protection from general liability.",
+    "sourceIds": [
+      "03-marco-civil-lei-12965"
+    ]
+  },
+  {
+    "id": "04-pix-def",
+    "term": "Pix",
+    "definition": "Pix is Brazil's instant payment system, launched in November 2020 by the Banco Central do Brasil and mandatory for all financial institutions above a minimum size. It enables free, 24/7 instant transfers between any Brazilian bank account or digital wallet using a simple key (personal tax ID number, phone number, email, or random alphanumeric key). By 2024, Pix processed 6.7 billion transactions totaling R$24.9 trillion annually.",
+    "brazilContext": "Pix has no meaningful precedent in Brazil's prior payment infrastructure — it leapfrogged both credit cards (expensive for merchants) and TED/DOC wire transfers (weekday-only, fee-bearing) to become the default payment method across formal and informal economies within three years of launch. It is especially transformative for the informal economy: market vendors, freelancers, and creators who previously operated cash-only now accept digital payments via Pix without any merchant account or card terminal.",
+    "usComparison": "The U.S. has no equivalent: Venmo, Zelle, and CashApp are fragmented (not universally available across banks), not all are free for all transaction types, and none achieved comparable adoption speed or depth. ACH transfers are comparable in scope but are business-facing, not consumer-native.",
+    "sourceIds": [
+      "04-bcb-pix-annual-2024",
+      "04-bcb-pix-segmentacao-2024"
+    ]
+  },
+  {
+    "id": "04-open-finance-def",
+    "term": "Open Finance Brasil",
+    "definition": "Open Finance Brasil is a BCB-mandated framework requiring Brazilian financial institutions to share customer financial data via standardised APIs, with explicit customer consent. It expands on Open Banking (launched 2021) to include investment, insurance, and pension data. Customers can authorize third-party applications to read their full financial history, enabling aggregated financial dashboards and automated financial services.",
+    "brazilContext": "Brazil's Open Finance implementation is among the most comprehensive in the world by scope — it mandates participation from all major banks and covers a broader data set than equivalent frameworks in the UK or EU. As of 2024, tens of millions of consent grants have been issued, though third-party application adoption is still nascent. The creator economy implication is that a consenting creator could authorize a tool to aggregate Pix receipts from fans alongside platform payouts — though no creator-specific application currently exploits this.",
+    "usComparison": "The U.S. has no mandatory Open Finance equivalent; U.S. account aggregation (as in Plaid or Yodlee) relies on screen scraping or voluntary data sharing agreements, which are less reliable and legally contested. Brazil's mandated API infrastructure is structurally stronger.",
+    "sourceIds": [
+      "04-bcb-open-finance-report-2024"
+    ]
+  },
+  {
+    "id": "04-zero-rating-def",
+    "term": "Zero-rating",
+    "definition": "Zero-rating is a mobile carrier practice of exempting certain apps or services from counting against a user's mobile data cap. A zero-rated app (like WhatsApp under some Brazilian carrier plans) can be used freely even when a user's data allowance is exhausted. This creates structural platform advantage for zero-rated services in data-constrained markets.",
+    "brazilContext": "Several major Brazilian carriers (Claro, TIM, Vivo) have offered zero-rated WhatsApp at various points, meaning WhatsApp functions as a free communication channel even for users on minimal prepaid data plans. This structural advantage reinforces WhatsApp's dominance among lower-income users and in rural areas with limited connectivity. An AI product requiring sustained data usage will face adoption friction that WhatsApp-native solutions do not.",
+    "usComparison": "Zero-rating was ruled a net neutrality violation in the U.S. under the 2015 FCC Open Internet Order (later repealed in 2017); it is less prevalent in the U.S. market. Brazilian regulators have allowed zero-rating under certain conditions, creating a persistent structural advantage for zero-rated platforms.",
+    "sourceIds": [
+      "04-gsma-mobile-economy-latam-2024",
+      "04-ibge-pnad-tic-2022"
+    ]
+  },
+  {
+    "id": "04-live-commerce-def",
+    "term": "Live Commerce (Live Shopping)",
+    "definition": "Live commerce is the practice of selling products in real time during a live video broadcast, combining entertainment with immediate purchase prompts. Viewers watch a host demonstrate or discuss products, then purchase directly within the stream via embedded checkout or via DM/Pix payment instructions.",
+    "brazilContext": "Live commerce in Brazil operates primarily through Instagram Live and TikTok Live, but without the integrated checkout infrastructure that Chinese live commerce platforms (Taobao Live, Douyin) provide. Brazilian creators typically combine a live stream with DM-based order intake and Pix payment confirmation — a manual, high-friction process compared to Chinese equivalents. Despite the friction, live commerce is a growing creator revenue channel, especially in fashion, beauty, and artisan goods.",
+    "usComparison": "Live commerce in the U.S. has underperformed relative to China and Brazil — U.S. consumers are less habituated to purchase during live video, and U.S. platforms have been slow to integrate checkout into live formats. Brazil's live commerce adoption, while less advanced than China's, is ahead of U.S. behavioural adoption.",
+    "sourceIds": [
+      "04-restofworld-brazil-creators-2025",
+      "04-ebitda-ecommerce-brasil-2024"
+    ]
+  },
+  {
+    "id": "04-mei-def",
+    "term": "MEI (Microempreendedor Individual)",
+    "definition": "MEI is a simplified Brazilian business registration category for self-employed individuals and micro-business owners with annual revenue below R$81,000 (2025 threshold). MEI registration provides formal business status, access to social security benefits, and a simplified tax regime (a fixed monthly payment covering INSS, ISS, and ICMS). It is the most accessible path to formalisation for Brazilian creators who earn income from their work.",
+    "brazilContext": "Many Brazilian content creators who earn consistent income register as MEI to issue invoices (notas fiscais) for brand deals and platform payouts, and to access bank accounts and credit. However, MEI's revenue cap means that successful creators often outgrow it and face a significant compliance jump to Simples Nacional or Lucro Presumido — a formalisation cliff that has no U.S. equivalent. Off-platform Pix income is frequently not reported under MEI, creating a gap between actual earnings and declared revenue.",
+    "usComparison": "U.S. creators typically operate as sole proprietors or LLCs with far less structured small business registration; the U.S. has no MEI equivalent. The Brazilian system provides more formalisation structure at lower income levels but creates compliance complexity at the edges of each threshold.",
+    "sourceIds": [
+      "04-restofworld-brazil-creators-2025",
+      "04-folha-pix-criadores-2024"
+    ]
+  }
+]

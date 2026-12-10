@@ -1,0 +1,395 @@
+/* ============================================================
+   The Market Beneath the Model: version B (Oct 2026 experiment).
+   A calmer reading path: one idea per screen, a single editorial
+   column, a thesis line per section, detail behind "Read more".
+   No cards, no decoration; hairlines and type do the structure.
+   Loaded after latam-restyle.css, scoped to .cs-page.lx.
+   ============================================================ */
+
+.cs-page.lx { --lb-ink: #0f0a1e; --lb-muted: #5f5380; --lb-hair: rgba(15, 10, 40, .12); }
+
+/* one column; generous air between ideas */
+.cs-page.lx .lb-sec { display: block; padding: clamp(96px, 12vw, 168px) clamp(20px, 6vw, 96px); border-bottom: 0; }
+.cs-page.lx .lb-sec.lb-sec-tight { padding-bottom: clamp(40px, 5vw, 64px); }
+.cs-page.lx .lb-narrow { max-width: 760px; margin: 0 auto; }
+.cs-page.lx .lb-sec .cs-orientation-label { margin-bottom: 18px; }
+
+/* the thesis line: the one thing to take from the section */
+.cs-page.lx .lb-thesis {
+  font-weight: 300; font-size: clamp(36px, 4.8vw, 64px); line-height: 1.04; letter-spacing: -.025em;
+  margin: 0 0 32px; color: var(--lb-ink); text-wrap: balance;
+}
+.cs-page.lx .lb-lede { font-size: clamp(18px, 1.5vw, 21px); line-height: 1.62; font-weight: 350; color: var(--lb-ink); margin: 0 0 20px; max-width: 62ch; }
+.cs-page.lx .lb-body { font-size: 18px; line-height: 1.65; color: var(--lb-ink); max-width: 62ch; }
+.cs-page.lx .lb-note { font-size: 16px; line-height: 1.65; color: var(--lb-muted); margin: 0 0 20px; max-width: 58ch; }
+.cs-page.lx .lb-pull {
+  font-style: italic; font-weight: 300; font-size: clamp(24px, 2.4vw, 32px); line-height: 1.3; letter-spacing: -.01em;
+  color: var(--lb-ink); margin: 56px 0 20px; max-width: 30ch; text-wrap: balance;
+}
+.cs-page.lx .lb-pull-lg { font-size: clamp(28px, 3vw, 40px); margin-top: 8px; color: var(--cs-purple); max-width: 26ch; }
+.cs-page.lx .lb-sub { margin: 72px 0 8px !important; font-size: 22px !important; font-weight: 400 !important; }
+
+/* the opening quote: big type, a single pink hairline, no box */
+.cs-page.lx .lb-quote { margin: 8px 0 32px; padding: 4px 0 4px 28px; border-left: 2px solid var(--cs-pink); }
+.cs-page.lx .lb-quote p { font-style: italic; font-weight: 300; font-size: clamp(21px, 2vw, 27px); line-height: 1.45; color: var(--lb-ink); margin: 0; }
+.cs-page.lx .lb-quote strong { font-style: normal; font-weight: 500; }
+.cs-page.lx .lb-quote footer { margin-top: 14px; font-size: 14px; color: var(--lb-muted); }
+.cs-page.lx #us-lens .al { margin-top: clamp(56px, 7vw, 96px); }
+.cs-page.lx #pov .cl { margin-top: clamp(48px, 6vw, 80px); }
+
+/* "Read more": detail on demand */
+.cs-page.lx .lb-more { margin: 4px 0 8px; }
+.cs-page.lx .lb-more > summary {
+  list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 10px;
+  font-size: 15px; color: var(--cs-purple); padding: 10px 0; min-height: 44px;
+  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; text-decoration-color: rgba(80, 30, 200, .35);
+}
+.cs-page.lx .lb-more > summary::-webkit-details-marker { display: none; }
+.cs-page.lx .lb-more > summary::after { content: ''; width: 7px; height: 7px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: translateY(-2px) rotate(45deg); transition: transform .5s var(--lx-ease); }
+.cs-page.lx .lb-more[open] > summary::after { transform: translateY(2px) rotate(-135deg); }
+.cs-page.lx .lb-more > summary:focus-visible { outline: 2px solid var(--cs-purple); outline-offset: 4px; border-radius: 4px; }
+.cs-page.lx .lb-more[open] > summary { margin-bottom: 8px; }
+.cs-page.lx .lb-more p { font-size: 17px; line-height: 1.7; color: var(--lb-ink); margin: 0 0 16px; max-width: 62ch; }
+.cs-page.lx .lb-more h3 { margin: 28px 0 10px; font-size: 19px !important; }
+
+/* contents list and closing list: hairline rows, mono numbers */
+.cs-page.lx .lb-contents, .cs-page.lx .lb-three, .cs-page.lx .lb-verticals { list-style: none; margin: 48px 0 0; padding: 0; border-top: 1px solid var(--lb-hair); }
+.cs-page.lx .lb-contents li { display: grid; grid-template-columns: 40px 1fr; gap: 8px; padding: 16px 0; border-bottom: 1px solid var(--lb-hair); font-size: 17px; line-height: 1.45; }
+.cs-page.lx .lb-contents .lx-mono, .cs-page.lx .lb-three .lx-mono, .cs-page.lx .lb-verticals .lx-mono { font-size: 12px; color: var(--lb-muted); padding-top: 5px; }
+.cs-page.lx .lb-three li { display: grid; grid-template-columns: 40px 1fr; gap: 8px; padding: 24px 0; border-bottom: 1px solid var(--lb-hair); }
+.cs-page.lx .lb-three p { margin: 0; font-size: 18px; line-height: 1.7; color: var(--lb-ink); }
+
+/* five verticals: names on display, the finding on demand */
+.cs-page.lx .lb-verticals { margin-top: 12px; }
+.cs-page.lx .lb-verticals li { border-bottom: 1px solid var(--lb-hair); }
+.cs-page.lx .lb-verticals summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 40px 1fr 16px; gap: 8px; align-items: baseline; padding: 16px 0; font-size: 18px; }
+.cs-page.lx .lb-verticals summary::-webkit-details-marker { display: none; }
+.cs-page.lx .lb-verticals summary::after { content: ''; width: 8px; height: 8px; align-self: center; border-right: 1.5px solid var(--lb-muted); border-bottom: 1.5px solid var(--lb-muted); transform: rotate(45deg); transition: transform .5s var(--lx-ease); }
+.cs-page.lx .lb-verticals details[open] summary::after { transform: rotate(-135deg); }
+.cs-page.lx .lb-verticals summary:hover { color: var(--cs-purple); }
+.cs-page.lx .lb-verticals summary:focus-visible { outline: 2px solid var(--cs-purple); outline-offset: 4px; border-radius: 4px; }
+.cs-page.lx .lb-verticals p { margin: 0 0 20px 48px; font-size: 16px; line-height: 1.65; max-width: 58ch; }
+
+/* the creator's stack, drawn from the paragraph: five pieces with gaps between */
+.cs-page.lx .lb-chain { max-width: 1040px; margin: clamp(56px, 7vw, 88px) auto 0; }
+.cs-page.lx .lb-chain figcaption { max-width: 760px; margin: 0 auto 24px; font-size: 16px; color: var(--lb-muted); }
+.cs-page.lx .lb-chain ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 20px; }
+.cs-page.lx .lb-chain li { position: relative; padding-top: 18px; border-top: 2px solid var(--cs-orange); display: flex; flex-direction: column; gap: 4px; }
+.cs-page.lx .lb-chain li::before { content: ''; position: absolute; top: -6px; left: 0; width: 10px; height: 10px; border-radius: 50%; background: var(--cs-orange); }
+.cs-page.lx .lb-chain b { font-weight: 450; font-size: 20px; line-height: 1.2; color: var(--lb-ink); }
+.cs-page.lx .lb-chain span { font-size: 14.5px; line-height: 1.45; color: var(--lb-muted); }
+.cs-page.lx .lb-chain-line { max-width: 760px; margin: 28px auto 0; font-style: italic; font-size: clamp(22px, 2.2vw, 28px); font-weight: 300; color: var(--lb-ink); }
+.cs-page.lx #market .lb-pull { margin-top: 48px; }
+
+/* the record strip: no pulse */
+.cs-page.lx .lx-live::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: var(--cs-pink); }
+
+/* centrepiece step text: a plain caption panel, not a floating card */
+.cs-page.lx .mc-card {
+  background: #f7f2e8; box-shadow: none; border: 0; border-left: 2px solid var(--cs-purple); border-radius: 0;
+  padding: 16px 20px 18px;
+}
+.cs-page.lx .mc-card:not(.mc-card-active) { opacity: .55; }
+.cs-page.lx .mc-step:last-child { min-height: 160svh; }
+
+@media (max-width: 760px) {
+  /* separate segments, never one continuous line: nothing connects */
+  .cs-page.lx .lb-chain ol { grid-template-columns: minmax(0, 1fr); gap: 16px; margin-left: 4px; }
+  .cs-page.lx .lb-chain li { border-top: 0; border-left: 2px solid var(--cs-orange); padding: 2px 0 4px 20px; }
+  .cs-page.lx .lb-chain li::before { top: -4px; left: -6px; }
+  .cs-page.lx .lb-chain figcaption, .cs-page.lx .lb-chain-line { padding: 0; }
+  .cs-page.lx .lb-quote { padding-left: 18px; }
+  .cs-page.lx .lb-verticals p { margin-left: 48px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cs-page.lx .lb-more > summary::after, .cs-page.lx .lb-verticals summary::after { transition: none; }
+}
+
+/* ============================================================
+   Sub-page (How this case study was made), version B:
+   lists and the details strip instead of 28 boxes.
+   ============================================================ */
+.cs-page.lx.lx-sub .lb-org, .cs-page.lx.lx-sub .lb-ms, .cs-page.lx.lx-sub .lb-grades, .cs-page.lx.lx-sub .lb-numbers { max-width: 900px; margin-left: 0; margin-right: 0; }
+.cs-page.lx.lx-sub .lb-numbers .lx-fact { display: flex; flex-direction: column; justify-content: space-between; gap: 6px; }
+.cs-page.lx.lx-sub .lb-org-head { margin: 48px 0 0; font-variant-caps: all-small-caps; font-size: 16px; font-weight: 600; letter-spacing: .1em; color: var(--lb-muted); }
+.cs-page.lx.lx-sub .lb-roles { margin: 12px 0 0; border-top: 1px solid var(--lb-hair); }
+.cs-page.lx.lx-sub .lb-roles > div { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 4px 32px; padding: 16px 0; border-bottom: 1px solid var(--lb-hair); }
+.cs-page.lx.lx-sub .lb-roles dt { font-variant-caps: all-small-caps; font-size: 16px; font-weight: 600; letter-spacing: .1em; color: var(--lb-muted); padding-top: 2px; }
+.cs-page.lx.lx-sub .lb-roles dd { margin: 0; display: flex; flex-direction: column; gap: 2px; }
+.cs-page.lx.lx-sub .lb-roles b { font-weight: 450; font-size: 18px; }
+.cs-page.lx.lx-sub .lb-roles span { font-size: 15px; color: var(--lb-muted); line-height: 1.5; }
+.cs-page.lx.lx-sub .lb-roles-owner { margin-top: 0; }
+.cs-page.lx.lx-sub .lb-roles-owner dt { color: var(--cs-purple); }
+.cs-page.lx.lx-sub .lb-roles-2 { margin-top: 32px; }
+.cs-page.lx.lx-sub .lb-researchers { list-style: none; margin: 12px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 32px; border-top: 1px solid var(--lb-hair); }
+.cs-page.lx.lx-sub .lb-researchers li { padding: 12px 0; border-bottom: 1px solid var(--lb-hair); font-size: 16px; }
+.cs-page.lx.lx-sub .lb-researchers b { font-weight: 500; }
+
+.cs-page.lx.lx-sub .lb-ms { list-style: none; padding: 0; position: relative; }
+.cs-page.lx.lx-sub .lb-ms li { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 16px; padding: 18px 0; border-bottom: 1px solid var(--lb-hair); }
+.cs-page.lx.lx-sub .lb-ms li:first-child { border-top: 1px solid var(--lb-hair); }
+.cs-page.lx.lx-sub .lb-ms .lx-mono { font-size: 14px; color: var(--cs-purple); padding-top: 3px; }
+.cs-page.lx.lx-sub .lb-ms b { font-weight: 450; font-size: 19px; }
+.cs-page.lx.lx-sub .lb-ms p { margin: 4px 0 0; font-size: 15.5px; color: var(--lb-muted); line-height: 1.55; }
+.cs-page.lx.lx-sub .lb-ms em { display: inline-block; margin-top: 8px; font-style: normal; font-variant-caps: all-small-caps; font-size: 15px; font-weight: 600; letter-spacing: .1em; color: #a8106f; }
+.cs-page.lx.lx-sub .lb-ms-gate .lx-mono { color: #a8106f; }
+
+.cs-page.lx.lx-sub .lb-numbers { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+.cs-page.lx.lx-sub .lb-numbers dd { font-size: 34px; line-height: 1.1; color: var(--lb-ink); }
+
+.cs-page.lx.lx-sub .lb-grades { margin-top: 0; border-top: 1px solid var(--lb-hair); max-width: 720px; }
+.cs-page.lx.lx-sub .lb-grades > div { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid var(--lb-hair); }
+.cs-page.lx.lx-sub .lb-grades dt { display: flex; align-items: center; gap: 10px; font-weight: 500; font-size: 16px; }
+.cs-page.lx.lx-sub .lb-grades dt i { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+.cs-page.lx.lx-sub .lb-grades dd { margin: 0; font-size: 16px; color: var(--lb-muted); }
+
+@media (max-width: 900px) { .cs-page.lx.lx-sub .lb-numbers { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 640px) {
+  .cs-page.lx.lx-sub .lb-roles > div, .cs-page.lx.lx-sub .lb-grades > div { grid-template-columns: minmax(0, 1fr); }
+  .cs-page.lx.lx-sub .lb-researchers { grid-template-columns: minmax(0, 1fr); }
+  .cs-page.lx.lx-sub .lb-numbers { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cs-page.lx.lx-sub .lb-numbers dd { font-size: 28px; }
+  .cs-page.lx.lx-sub .lb-ms li { grid-template-columns: 52px minmax(0, 1fr); gap: 10px; }
+}
+
+/* phones: the picture takes the top of the screen and the step text the
+   bottom, so a caption never sits on top of the bands it is describing */
+@media (max-width: 640px) {
+  .cs-page.lx .mc-mapwrap, .cs-page.lx .mc-overlay { height: 55svh; top: 8px; }
+  .cs-page.lx .mc-step { padding-bottom: 2svh; }
+  .cs-page.lx .mc-step:last-child { align-items: flex-end; padding-top: 0; }
+  .cs-page.lx .mc-card { max-height: 42svh; overflow: auto; padding: 12px 16px 14px; }
+  .cs-page.lx .mc-card h4 { font-size: 19px; margin-bottom: 6px; }
+  .cs-page.lx .mc-card p:not(.mc-card-phase) { font-size: 14.5px; line-height: 1.5; }
+  .cs-page.lx .mc-card-key { margin-top: 10px; padding-top: 8px; }
+  .cs-page.lx .mc-card-key li { font-size: 13px; }
+}
+
+/* ============================================================
+   Centrepiece lanes and key (ported from version A, c444307):
+   the map and stack live between a left lane for the step text and a
+   right lane for the key, so neither can sit on a band at 641-1920px.
+   ============================================================ */
+/* the key keeps one width, so entries arriving and the fold never move its edges */
+.cs-page.lx .mc-key { width: min(320px, 52vw); box-sizing: border-box; }
+@media (max-width: 640px) { .cs-page.lx .mc-key { width: 60vw; } }
+@media (min-width: 1180px) {
+  .cs-page.lx .mc-mapwrap, .cs-page.lx .mc-overlay { left: calc(clamp(16px, 4vw, 64px) + 316px) !important; right: calc(clamp(16px, 4vw, 64px) + 336px) !important; width: calc(100% - 2 * clamp(16px, 4vw, 64px) - 652px) !important; }
+  .cs-page.lx .mc-card { max-width: 300px; }
+}
+@media (min-width: 900px) and (max-width: 1179px) {
+  .cs-page.lx .mc-mapwrap, .cs-page.lx .mc-overlay { left: calc(clamp(16px, 4vw, 64px) + 256px) !important; right: calc(clamp(16px, 4vw, 64px) + 276px) !important; width: calc(100% - 2 * clamp(16px, 4vw, 64px) - 532px) !important; }
+  .cs-page.lx .mc-card { max-width: 240px; }
+  .cs-page.lx .mc-key { width: 260px; }
+}
+@media (min-width: 641px) and (max-width: 899px) {
+  .cs-page.lx .mc-mapwrap, .cs-page.lx .mc-overlay { left: calc(34vw + 12px) !important; right: 14px !important; top: 72px !important; width: calc(66vw - 26px) !important; height: calc(100% - 86px) !important; }
+  .cs-page.lx .mc-step { padding-left: 4vw; padding-right: 4vw; }
+  .cs-page.lx .mc-card { max-width: 30vw; padding: 16px 16px 18px; }
+  .cs-page.lx .mc-card h4 { font-size: 18px; }
+  .cs-page.lx .mc-card p:not(.mc-card-phase) { font-size: 14px; }
+}
+/* the key carries the legend from 641px up; the step's own teaching line is kept for phones,
+   where the key folds early to leave the picture clear */
+@media (min-width: 641px) { .cs-page.lx .mc-card-key { display: none; } }
+
+/* ============================================================
+   Visual moments (round 2): figures, five streams converging,
+   the claims by confidence. Data and wording from the page/data.
+   ============================================================ */
+/* big figures: Space Mono, standalone beats */
+.cs-page.lx .lb-figs { display: grid; gap: 28px 48px; max-width: 1040px; margin: clamp(64px, 8vw, 104px) auto 0; }
+.cs-page.lx .lb-figs-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.cs-page.lx .lb-figs-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 48px 0 40px; max-width: none; }
+.cs-page.lx .lb-figs figure { margin: 0; padding-top: 18px; border-top: 1px solid rgba(15, 10, 40, .18); }
+.cs-page.lx .lb-fig { margin: 0 0 10px; font-size: clamp(56px, 7vw, 104px); line-height: .95; letter-spacing: -.04em !important; color: var(--cs-purple); font-weight: 400; }
+.cs-page.lx .lb-figs-3 .lb-fig { font-size: clamp(48px, 5.4vw, 76px); }
+.cs-page.lx .lb-figs-2 figure:nth-child(2) .lb-fig { color: #a8470f; }
+.cs-page.lx .lb-figs-3 figure:nth-child(3) .lb-fig { color: #a8106f; }
+.cs-page.lx .lb-figs figcaption { font-size: 16px; line-height: 1.5; color: #4b4166; max-width: 36ch; }
+
+/* five streams, one conclusion */
+.cs-page.lx .lb-verts { max-width: 1040px; margin: 56px auto 0; }
+.cs-page.lx .lb-verts .lb-sub { margin: 0 0 20px !important; }
+.cs-page.lx .lb-vgrid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0; border-top: 1px solid rgba(15, 10, 40, .18); }
+.cs-page.lx .lb-vgrid li { padding: 18px 18px 22px; border-left: 1px solid rgba(15, 10, 40, .11); display: flex; flex-direction: column; gap: 8px; }
+.cs-page.lx .lb-vgrid li:first-child { border-left: 0; padding-left: 0; }
+.cs-page.lx .lb-vgrid .lx-mono { font-size: 13px; color: var(--cs-purple); }
+.cs-page.lx .lb-vgrid b { font-weight: 450; font-size: 18px; line-height: 1.2; }
+.cs-page.lx .lb-vgrid p { margin: 0; font-size: 14.5px; line-height: 1.55; color: #4b4166; }
+.cs-page.lx .lb-merge { display: block; width: 100%; height: 72px; }
+.cs-page.lx .lb-merge path { fill: none; stroke: var(--cs-purple); stroke-opacity: .45; stroke-width: 1.2; vector-effect: non-scaling-stroke; }
+.cs-page.lx .lb-merge-dot { display: block; width: 12px; height: 12px; margin: -6px auto 0; border-radius: 50%; background: var(--cs-purple); }
+.cs-page.lx #who .lb-verts + .lb-narrow .lb-body { margin: 0; text-align: left; }
+
+
+@media (max-width: 900px) {
+  .cs-page.lx .lb-vgrid { grid-template-columns: minmax(0, 1fr); border-top: 0; border-left: 1px solid var(--cs-purple); margin-left: 6px; }
+  .cs-page.lx .lb-vgrid li, .cs-page.lx .lb-vgrid li:first-child { border-left: 0; padding: 0 0 22px 22px; position: relative; }
+  .cs-page.lx .lb-vgrid li::before { content: ''; position: absolute; left: -5px; top: 4px; width: 9px; height: 9px; border-radius: 50%; background: var(--cs-purple); }
+  .cs-page.lx .lb-merge { display: none; }
+  .cs-page.lx .lb-merge-dot { margin: 0 0 0 1px; }
+}
+@media (max-width: 760px) {
+  .cs-page.lx .lb-figs-2, .cs-page.lx .lb-figs-3 { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 760px) {
+  .cs-page.lx .lb-figs-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .cs-page.lx .lb-figs-3 .lb-fig { font-size: 40px; }
+  .cs-page.lx .lb-figs-3 figcaption { font-size: 13.5px; }
+}
+
+/* Fraunces' metric twin (ported from version A, c444307), so the swap from the fallback
+   doesn't reflow the text; scoped to this page's type */
+@font-face { font-family: 'Fraunces LX Fallback'; src: local('Georgia'); size-adjust: 102%; ascent-override: 96%; descent-override: 25.5%; line-gap-override: 0%; }
+.cs-page.lx :where(*:not(svg):not(path)) { font-family: 'Fraunces', 'Fraunces LX Fallback', Georgia, serif !important; }
+
+/* ── QA round (8a6babd) ── */
+/* the full assumption list folds under the lens ledger */
+.cs-page.lx .lb-all { max-width: 1040px; margin: 40px auto 0; }
+.cs-page.lx .lb-all > summary { font-size: 16px; }
+.cs-page.lx .lb-all[open] .al { margin-top: 24px; }
+/* two figures, not three */
+.cs-page.lx .lb-figs-3.lb-figs-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 520px; }
+/* 768-class tablets: once the key has folded (the stack phase), the picture rises to sit
+   under the key strip instead of floating mid-screen with ~270px of air above it */
+@media (min-width: 641px) and (max-width: 899px) {
+  .cs-page.lx .mc-mapwrap, .cs-page.lx .mc-overlay { transition: transform 1100ms cubic-bezier(0.65, 0, 0.35, 1), opacity 900ms ease; }
+  .cs-page.lx .mc.stack-on .mc-mapwrap, .cs-page.lx .mc.stack-on .mc-overlay {
+    transform: translateY(calc(-1 * max(0px, (100svh - 86px - (66vw - 26px) * 1.159) / 2)));
+  }
+}
+@media (min-width: 641px) and (max-width: 899px) and (prefers-reduced-motion: reduce) {
+  .cs-page.lx .mc-mapwrap, .cs-page.lx .mc-overlay { transition: none; }
+}
+
+
+.cs-page.lx {
+  --lb-rhythm: clamp(40px, 5vw, 56px);
+  --lb-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .42 0 0 0 0 .35 0 0 0 0 .3 0 0 0 .13 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-color: #f4eee2;
+  background-image: var(--lb-grain);
+  background-size: 200px 200px;
+}
+/* the centrepiece's own ground, unchanged (cream + its dot grid) */
+/* The ground is painted on a layer that fades out over its last stretch, so the Explorer meets the next section
+   with no line and no colour jump (the same way each section's colour field fades before its edges). */
+.cs-page.lx .mc { position: relative; isolation: isolate; }
+.cs-page.lx .mc::before { content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none; background-color: var(--cs-bg); background-image: radial-gradient(circle, rgba(15, 10, 40, 0.08) 1px, transparent 1px); background-size: 32px 32px; -webkit-mask-image: linear-gradient(to bottom, #000 0, #000 calc(100% - clamp(140px, 22vh, 260px)), transparent 100%); mask-image: linear-gradient(to bottom, #000 0, #000 calc(100% - clamp(140px, 22vh, 260px)), transparent 100%); }
+
+/* soft colour fields behind each section: never over content */
+.cs-page.lx .lb-sec { position: relative; isolation: isolate; }
+.cs-page.lx .lb-sec::before { content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none; }
+.cs-page.lx #orientation::before { background: radial-gradient(40% 60% at 92% 30%, oklch(78% 0.20 82 / .16), transparent 70%); }
+.cs-page.lx #us-lens::before { background: radial-gradient(45% 40% at 8% 14%, oklch(48% 0.27 285 / .09), transparent 70%), radial-gradient(40% 35% at 96% 70%, oklch(68% 0.20 42 / .12), transparent 70%); }
+.cs-page.lx #market::before { background: radial-gradient(50% 45% at 96% 18%, oklch(58% 0.28 335 / .09), transparent 70%), radial-gradient(45% 40% at 4% 82%, oklch(68% 0.20 42 / .14), transparent 70%); }
+.cs-page.lx #who::before { background: radial-gradient(50% 40% at 50% 70%, oklch(48% 0.27 285 / .08), transparent 70%), radial-gradient(35% 35% at 4% 10%, oklch(78% 0.20 82 / .14), transparent 70%); }
+.cs-page.lx #pov::before { background: radial-gradient(45% 35% at 92% 8%, oklch(48% 0.27 285 / .1), transparent 70%), radial-gradient(40% 40% at 6% 60%, oklch(58% 0.28 335 / .07), transparent 70%); }
+.cs-page.lx #explorer::before { background: radial-gradient(50% 70% at 80% 60%, oklch(58% 0.28 335 / .08), transparent 70%); }
+.cs-page.lx #research-log::before, .cs-page.lx #closing::before { background: radial-gradient(45% 50% at 10% 50%, oklch(68% 0.20 42 / .09), transparent 70%); }
+
+/* type that sits on the page, lit from above */
+.cs-page.lx .lb-thesis { text-shadow: none; }
+
+/* the raised paper plane, for the page's key visuals */
+.cs-page.lx .lb-plane {
+  position: relative; isolation: isolate; border-radius: 24px;
+  background: linear-gradient(180deg, #fffaf1 0%, #fbf4e8 100%);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, .9) inset, 0 50px 90px -60px rgba(60, 30, 80, .45), 0 18px 36px -28px rgba(60, 30, 80, .22);
+}
+.cs-page.lx .lb-plane::after { content: ''; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; z-index: -1; background-image: var(--lb-grain); background-size: 200px 200px; opacity: .7; mix-blend-mode: multiply; }
+.cs-page.lx .lc.lb-plane { padding: clamp(22px, 3vw, 40px) clamp(20px, 3.4vw, 48px) clamp(14px, 2vw, 24px); }
+.cs-page.lx .lc.lb-plane .lc1-rows li:last-child { border-bottom: 0; }
+/* coloured marks get a little bloom */
+.cs-page.lx .lc-br i { box-shadow: 0 0 10px 1px oklch(68% 0.20 42 / .5); }
+.cs-page.lx .lc-us i { box-shadow: 0 0 8px 0 oklch(48% 0.27 285 / .3); }
+
+/* Same surface: one rhythm, no odd gaps */
+.cs-page.lx #market .lb-lede { margin-bottom: 0; }
+.cs-page.lx #market .lb-after { margin-top: var(--lb-rhythm); }
+.cs-page.lx #market .lb-after .lb-lede { margin: 0 0 8px; }
+.cs-page.lx .cst .cst-rows li:last-child { border-bottom: 0; }
+
+/* five streams, one conclusion: the heading is the takeaway */
+.cs-page.lx .lb-verts.lb-plane { margin-top: var(--lb-rhythm); padding: clamp(24px, 3vw, 40px) clamp(20px, 3.4vw, 48px) clamp(26px, 3vw, 40px); }
+.cs-page.lx .lb-verts-h { margin: 0 0 22px !important; max-width: 26ch; font-size: clamp(24px, 2.6vw, 34px) !important; font-weight: 300 !important; font-style: italic; line-height: 1.22 !important; letter-spacing: -.01em; color: var(--cs-text); }
+.cs-page.lx .lb-merge-dot { box-shadow: 0 0 0 5px oklch(48% 0.27 285 / .12), 0 0 18px 4px oklch(48% 0.27 285 / .45); }
+.cs-page.lx #who .lb-verts + .lb-narrow .lb-body { margin-top: 28px; }
+
+/* What I now believe: every element on the claim list's grid (number column, then one edge) */
+.cs-page.lx #pov .cl { margin-top: var(--lb-rhythm); }
+.cs-page.lx #pov .cl-conf i { box-shadow: 0 0 8px 0 currentColor; }
+
+@media (max-width: 760px) {
+  .cs-page.lx .lb-plane { border-radius: 18px; }
+  .cs-page.lx .lb-verts.lb-plane, .cs-page.lx .lc.lb-plane, .cs-page.lx .cst { padding-left: 18px; padding-right: 18px; }
+}
+
+/* ============================================================
+   Consistency pass (v5). One role, one style:
+   body paragraphs (lede, closing answers, "Read more" text, the sub-page's prose) share one size,
+   line-height, colour and measure; blocks are separated by the same rhythm; disclosures share one
+   summary style; the Explorer has one ground.
+   ============================================================ */
+.cs-page.lx { --lb-body-size: clamp(18px, 1.5vw, 21px); }
+/* one body style */
+.cs-page.lx .lb-body, .cs-page.lx .lb-more p, .cs-page.lx .lb-three p {
+  font-size: var(--lb-body-size); line-height: 1.62; font-weight: 350; color: var(--lb-ink); max-width: 62ch; margin: 0 0 20px;
+}
+.cs-page.lx .lb-three p { margin: 0; }
+.cs-page.lx .lb-more p:last-child { margin-bottom: 0; }
+.cs-page.lx #who .lb-verts + .lb-narrow .lb-body { margin: var(--lb-rhythm) 0 0; }
+.cs-page.lx .lb-more h3 { margin: 28px 0 12px; }
+/* headings: the same weight for every thesis line; the lead-in pull sits on the same 32px gap */
+.cs-page.lx #closing h2.lb-thesis { font-weight: 300 !important; letter-spacing: -.025em; }
+.cs-page.lx .lb-pull-lg { margin-top: 0; }
+/* one disclosure style: the summary reads the same wherever it sits */
+.cs-page.lx .lb-more > summary, .cs-page.lx .lb-all > summary { font-size: 16px; }
+.cs-page.lx .lb-more { margin: 0 0 8px; }
+.cs-page.lx .lb-more + p { margin-top: 20px; }
+/* one rhythm between a text block and the visual or list that follows */
+.cs-page.lx .lb-contents, .cs-page.lx .lb-three { margin-top: var(--lb-rhythm); }
+.cs-page.lx .lb-figs-3 { margin: var(--lb-rhythm) 0; }
+.cs-page.lx .lb-all { margin-top: var(--lb-rhythm); }
+.cs-page.lx #market .lb-after .lb-lede { margin-bottom: 20px; }
+.cs-page.lx .lb-cta { margin: var(--lb-rhythm) 0 0; }
+
+/* Explorer: one ground for the whole section, the centrepiece's own (cream + dot grid), anchored
+   to the bottom edge so the dots run straight on into the centrepiece with no seam */
+.cs-page.lx #explorer { background-color: var(--cs-bg); background-image: radial-gradient(circle, rgba(15, 10, 40, 0.08) 1px, transparent 1px); background-size: 32px 32px; background-position: 0 100%; }
+.cs-page.lx #explorer::before { display: none; }
+
+/* sub-page: the same body style, rhythm and measure as the case study */
+.cs-page.lx.lx-sub .cs-section { padding-bottom: clamp(80px, 9vw, 128px); }
+.cs-page.lx.lx-sub .cs-section-title { font-weight: 300; }
+.cs-page.lx.lx-sub .lb-wrap { max-width: 720px; }
+.cs-page.lx.lx-sub .lb-wrap-gap { margin-bottom: var(--lb-rhythm); }
+.cs-page.lx.lx-sub .lb-wrap .lb-lede:last-child { margin-bottom: 0; }
+.cs-page.lx.lx-sub .lb-grades { max-width: 900px; }
+
+/* the legend card keeps the step cards' inset from the viewport edge (it sat 14px from it) */
+.cs-page.lx .mc-key { right: clamp(16px, 4vw, 64px); }
+
+/* ── v6 ── */
+/* section air: ~110px each side at 1280 (was ~154px), the same rule on every section; the pinned and
+   scrubbed sections keep their own scroll distances */
+.cs-page.lx { --lb-pad: clamp(64px, 8.5vw, 112px); }
+.cs-page.lx .lb-sec { padding-top: var(--lb-pad); padding-bottom: var(--lb-pad); }
+.cs-page.lx .lb-sec.lb-sec-tight { padding-bottom: clamp(40px, 5vw, 64px); }
+/* the colour fields fade out before the section's top and bottom edges: no hard seam into the next section */
+.cs-page.lx .lb-sec::before { -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 16%, #000 76%, transparent 100%); mask-image: linear-gradient(to bottom, transparent 0, #000 16%, #000 76%, transparent 100%); }
+
+/* sub-page: the same column as the case study (760px, centred, same side padding) */
+.cs-page.lx.lx-sub .cs-section { padding-top: var(--lb-pad); padding-bottom: var(--lb-pad); padding-left: clamp(20px, 6vw, 96px); padding-right: clamp(20px, 6vw, 96px); }
+.cs-page.lx.lx-sub .cs-section[data-section="hitm-hero"] { padding-top: clamp(40px, 5vw, 64px); }
+.cs-page.lx.lx-sub .cs-section > * { max-width: 760px; margin-left: auto; margin-right: auto; }
+.cs-page.lx.lx-sub .cs-section > .cs-section-grid { display: block; }
+.cs-page.lx.lx-sub .cs-section > .cs-section-grid > div { display: block !important; padding: 0 !important; }
+.cs-page.lx.lx-sub .cs-section > .cs-section-grid > div + div { margin-top: 24px; }
+.cs-page.lx.lx-sub .lb-wrap { max-width: 760px; }
+.cs-page.lx.lx-sub .lb-numbers { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px 16px; }
+.cs-page.lx.lx-sub .lb-ms li { grid-template-columns: 56px minmax(0, 1fr); }
+.cs-page.lx.lx-sub .lb-roles > div { grid-template-columns: 180px minmax(0, 1fr); }
+
+/* the Explorer's ground fades into the page: no hairline at the seam either (same 1px, so nothing moves) */
+.cs-page.lx #research-log { border-top-color: transparent; }

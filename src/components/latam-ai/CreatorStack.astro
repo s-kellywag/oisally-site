@@ -1,0 +1,58 @@
+---
+const rows = [
+  { name: 'WhatsApp', role: 'for community management and customer service', fig: '147M', note: 'users, outside every algorithm' },
+  { name: 'Instagram DMs', role: 'for brand deal negotiation' },
+  { name: 'Google Forms', role: 'for course enrolment' },
+  { name: 'Pix', role: 'for payment', fig: 'R$24.9T', note: 'annually but isn’t a proven SaaS subscription rail' },
+  { name: 'Hotmart or Kiwify', role: 'for delivery (of digital products)' },
+];
+---
+<figure class="cst lb-plane" data-proposed="chain">
+  <figcaption class="cst-cap">The typical mid-tier creator in Brazil runs something like this:</figcaption>
+  <ol class="cst-rows">
+    {rows.map((r, i) => (
+      <li>
+        <span class="cst-j" aria-hidden="true">
+          <i></i>
+          {i < rows.length - 1 && (<><b class="cst-line"></b><svg viewBox="0 0 14 14" class="cst-x"><circle cx="7" cy="7" r="7" /><path d="M3.5 3.5 l7 7 M10.5 3.5 l-7 7" /></svg></>)}
+        </span>
+        <b class="cst-name">{r.name}</b>
+        <span class="cst-role">{r.role}</span>
+        <span class="cst-fig">{r.fig && <><span class="lx-mono">{r.fig}</span> <span class="cst-note">{r.note}</span></>}</span>
+      </li>
+    ))}
+  </ol>
+  <p class="cst-foot">Each piece works. Nothing connects.</p>
+</figure>
+
+<style>
+  .cst { max-width: 1040px; margin: var(--lb-rhythm, 48px) auto 0; padding: clamp(24px, 3vw, 40px) clamp(20px, 3.4vw, 48px) clamp(26px, 3vw, 40px); }
+  .cst-cap { margin: 0 0 18px; font-size: 16px; color: #5f5380; }
+  .cst-rows { list-style: none; margin: 0; padding: 0; border-top: 1px solid rgba(15, 10, 40, .13); }
+  /* every row the same height, so the dots and the breaks between them fall at an even beat */
+  .cst-rows li { position: relative; display: grid; grid-template-columns: 36px minmax(150px, 210px) minmax(0, 1fr) minmax(0, 300px); gap: 0 20px; align-items: center; height: 96px; padding: 0; border-bottom: 1px solid rgba(15, 10, 40, .1); }
+  .cst-j { position: relative; align-self: stretch; }
+  .cst-j i { position: absolute; left: 6px; top: 50%; width: 12px; height: 12px; margin-top: -6px; border-radius: 50%; background: var(--cs-orange); box-shadow: 0 0 0 4px oklch(68% 0.20 42 / .14), 0 0 14px 2px oklch(68% 0.20 42 / .45); }
+  /* from this dot to the next: a dashed join, broken by a × exactly on the row line */
+  .cst-line { position: absolute; left: 11.3px; top: calc(50% + 10px); height: calc(100% - 20px); border-left: 1.4px dashed rgba(15, 10, 40, .32); }
+  .cst-x { position: absolute; left: 12px; top: 100%; width: 14px; height: 14px; transform: translate(-50%, -50%); z-index: 1; }
+  .cst-x circle { fill: #fcf6ec; }
+  .cst-x path { stroke: #a8106f; stroke-width: 1.6; stroke-linecap: round; fill: none; }
+  .cst-name { font-weight: 450; font-size: 21px; line-height: 1.2; color: var(--cs-text); }
+  .cst-role { font-size: 16px; line-height: 1.45; color: #4b4166; }
+  .cst-fig { font-size: 14px; line-height: 1.4; color: #4b4166; }
+  .cst-fig .lx-mono { font-size: 30px; line-height: 1; letter-spacing: -.03em !important; color: var(--cs-purple); text-shadow: 0 6px 18px oklch(48% 0.27 285 / .25); margin-right: 6px; white-space: nowrap; }
+  .cst-rows li:nth-child(4) .cst-fig .lx-mono { color: #a8470f; text-shadow: 0 6px 18px oklch(68% 0.20 42 / .3); }
+  .cst-foot { margin: 22px 0 0 56px; font-style: italic; font-weight: 300; font-size: clamp(22px, 2.2vw, 28px); line-height: 1.3; color: var(--cs-text); }
+  @media (max-width: 899px) {
+    .cst-rows li { grid-template-columns: 30px minmax(0, 1fr); grid-template-rows: auto auto 1fr; gap: 2px 12px; height: 118px; padding: 16px 0 0; align-items: start; }
+    .cst-j { grid-row: 1 / span 3; margin-top: -16px; }
+    .cst-j i { top: 24px; margin-top: 0; left: 4px; }
+    .cst-line { left: 9.3px; top: 40px; height: 98px; }
+    .cst-x { left: 10px; top: 118px; }
+    .cst-name, .cst-role, .cst-fig { grid-column: 2; }
+    .cst-fig:empty { display: none; }
+    .cst-fig .lx-mono { font-size: 24px; }
+    .cst-foot { margin-left: 42px; }
+  }
+</style>

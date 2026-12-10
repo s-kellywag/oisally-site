@@ -1,0 +1,365 @@
+/* ============================================================
+   The Market Beneath the Model — restyle (Oct 2026).
+   The study keeps its own palette, dot grid and hand-drawn marks.
+   From the home page it takes the type (Fraunces; Space Mono for
+   figures only), the dotted labels, pill buttons and chips with the
+   slow ease, hairline cards with a long soft shadow, and hairline
+   section rules. Everything is scoped to .cs-page.lx so the other
+   pages that share case-study.css are untouched.
+   ============================================================ */
+
+.cs-page.lx {
+  --lx-ease: cubic-bezier(.16, 1, .3, 1);
+  --lx-mono: 'Space Mono', ui-monospace, monospace;
+  --lx-hair: rgba(15, 10, 40, .11);
+  font-family: 'Fraunces', Georgia, serif;
+  font-size: 16px;
+  font-optical-sizing: auto;
+}
+/* one typeface everywhere, islands included (their scoped styles name Syne / DM Sans) */
+.cs-page.lx,
+.cs-page.lx :where(*:not(svg):not(path)) {
+  font-family: 'Fraunces', Georgia, serif !important;
+}
+/* figures only: Space Mono */
+.cs-page.lx .cs-pillar-num,
+.cs-page.lx .hypothesis-card .num,
+.cs-page.lx .mc-band-count,
+.cs-page.lx .mc-filter-count,
+.cs-page.lx .lx-mono {
+  font-family: var(--lx-mono) !important;
+  letter-spacing: 0 !important;
+}
+
+/* ── type scale ── */
+.cs-page.lx h2, .cs-page.lx h3, .cs-page.lx h4 { font-weight: 400; }
+.cs-page.lx .cs-section-title,
+.cs-page.lx .cs-orientation-title {
+  font-weight: 350;
+  font-size: clamp(30px, 3.4vw, 48px);
+  line-height: 1.04;
+  letter-spacing: -.02em;
+}
+.cs-page.lx #closing h2 { font-weight: 350 !important; letter-spacing: -.015em; }
+.cs-page.lx h3 { font-weight: 450 !important; font-size: 20px !important; letter-spacing: -.005em; }
+.cs-page.lx .cs-section-body,
+.cs-page.lx .cs-orientation-body { font-weight: 350; font-size: 18px; line-height: 1.65; }
+.cs-page.lx .cs-section-aside { font-size: 15.5px; line-height: 1.65; }
+.cs-page.lx p { font-weight: 350; }
+.cs-page.lx strong { font-weight: 550; }
+
+/* ── home-style labels: tracked caps after a dot ── */
+.cs-page.lx .cs-section-label,
+.cs-page.lx .cs-orientation-label {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: .26em;
+}
+.cs-page.lx .cs-section-header { gap: 10px; margin-bottom: 18px; }
+.cs-page.lx .cs-orientation-label { display: flex; align-items: center; gap: 10px; }
+.cs-page.lx .cs-orientation-label::before {
+  content: ''; width: 8px; height: 8px; border-radius: 50%; background: var(--cs-purple); flex: none;
+}
+
+/* ── hairline section rules, with room above them ── */
+.cs-page.lx .cs-section,
+.cs-page.lx .cs-orientation { border-color: var(--lx-hair); }
+.cs-page.lx .cs-section { padding-top: clamp(80px, 9vw, 128px); }
+
+/* ── pill buttons, slow ease ── */
+.cs-page.lx .cs-btn-primary {
+  border-radius: 999px;
+  background: var(--cs-text);
+  color: #fffbf2;
+  font-size: 14px;
+  font-weight: 450;
+  letter-spacing: .02em;
+  text-transform: none;
+  padding: 13px 26px;
+  box-shadow: 0 14px 30px -18px rgba(40, 20, 60, .55);
+  transition: background-color .7s var(--lx-ease), transform .7s var(--lx-ease), box-shadow .7s var(--lx-ease);
+}
+.cs-page.lx .cs-btn-primary:hover {
+  background: var(--cs-purple);
+  transform: translateY(-2px);
+  box-shadow: 0 20px 36px -18px rgba(80, 30, 160, .55);
+}
+.cs-page.lx .cs-btn-ghost {
+  border-radius: 999px;
+  padding: 12px 22px;
+  font-size: 14px;
+  color: var(--cs-text);
+  box-shadow: inset 0 0 0 1px rgba(15, 10, 40, .22);
+  transition: background-color .7s var(--lx-ease), box-shadow .7s var(--lx-ease);
+}
+.cs-page.lx .cs-btn-ghost:hover { background: rgba(255, 251, 242, .8); box-shadow: inset 0 0 0 1px rgba(15, 10, 40, .4); }
+.cs-page.lx .cs-btn-ghost svg { transition: transform .7s var(--lx-ease); }
+
+/* ── the record strip under the opening ── */
+.cs-page.lx .lx-record {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 30px clamp(24px, 5vw, 64px) 40px;
+  border-bottom: 1px solid var(--lx-hair);
+}
+
+.cs-page.lx .lx-facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px 40px; margin: 0 0 30px; }
+.cs-page.lx .lx-fact { margin: 0; padding-top: 12px; border-top: 1px solid rgba(15, 10, 40, .14); }
+.cs-page.lx .lx-fact dt { font-variant-caps: all-small-caps; font-size: 16px; font-weight: 600; letter-spacing: .1em; color: #5f5380; margin: 0 0 4px; }
+.cs-page.lx .lx-fact dd { margin: 0; font-size: 17px; line-height: 1.35; color: var(--cs-text); font-weight: 400; }
+/* "Live research · Still evolving": a quiet status line, not a pill (the study's pink, 6.3:1) */
+.cs-page.lx .lx-live { display: inline-flex; align-items: center; gap: 8px; margin-right: 10px; font-size: 14px; color: #a8106f; }
+.cs-page.lx .lx-live i { width: 7px; height: 7px; border-radius: 50%; background: var(--cs-pink); animation: lx-pulse 2.4s ease-in-out infinite; }
+@keyframes lx-pulse { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+.cs-page.lx .lx-actions { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+
+/* ── pillar lists ── */
+.cs-page.lx .cs-pillar-row { border-color: var(--lx-hair); padding: 18px 0; }
+.cs-page.lx .cs-pillar-num { font-size: 12px; width: 26px; color: var(--cs-muted); }
+.cs-page.lx .cs-pillar-text { font-size: 16px; opacity: .88; }
+.cs-page.lx .cs-pillar-tag {
+  border-radius: 999px;
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: .16em;
+  padding: 5px 12px;
+}
+
+/* ── cards: hairline, 14px, long soft shadow ── */
+.cs-page.lx .assumption-card,
+.cs-page.lx .hypothesis-card {
+  background: #fbf7ee !important;
+  border-width: 1px !important;
+  border-style: solid !important;
+  border-radius: 14px !important;
+  box-shadow: 0 30px 60px -40px rgba(60, 30, 80, .45), 0 2px 6px -4px rgba(60, 30, 80, .12);
+  transition: transform .7s var(--lx-ease), box-shadow .7s var(--lx-ease);
+}
+.cs-page.lx .hypothesis-card { border-left-width: 3px !important; border-top-left-radius: 0 !important; border-bottom-left-radius: 0 !important; border-top-color: var(--lx-hair) !important; border-right-color: var(--lx-hair) !important; border-bottom-color: var(--lx-hair) !important; }
+.cs-page.lx .assumptions-grid { gap: 18px !important; }
+.cs-page.lx .hypothesis-stack { gap: 16px !important; }
+.cs-page.lx .assumption-card:hover,
+.cs-page.lx .hypothesis-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 40px 70px -40px rgba(60, 30, 80, .55), 0 2px 6px -4px rgba(60, 30, 80, .14);
+}
+.cs-page.lx .assumption-card .tag { border-radius: 999px; padding-left: 10px; padding-right: 10px; letter-spacing: .14em; font-weight: 500; }
+.cs-page.lx .assumption-card .card-title { font-weight: 380 !important; font-size: 17px !important; letter-spacing: 0; line-height: 1.38; }
+.cs-page.lx .hypothesis-card .card-title { font-weight: 400; letter-spacing: -.012em; line-height: 1.2; }
+.cs-page.lx .hypothesis-card .num { font-weight: 400; opacity: .7; }
+.cs-page.lx .assumption-card .implication-box { border-radius: 10px; }
+
+/* ── centrepiece: same hairline language ── */
+.cs-page.lx .mc-band rect { rx: 12px; }
+.cs-page.lx .mc-key { border-radius: 14px; box-shadow: 0 30px 60px -40px rgba(60, 30, 80, .4); }
+.cs-page.lx .mc-band-label { font-weight: 450; }
+
+/* ── footer ── */
+.cs-page.lx .cs-footer { border-color: var(--lx-hair); }
+
+@media (max-width: 640px) {
+  .cs-page.lx .lx-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 22px; margin-bottom: 24px; }
+}
+@media (max-width: 719px) {
+  .cs-page.lx .lx-record { padding: 24px 20px 28px; }
+  .cs-page.lx .cs-section-body, .cs-page.lx .cs-orientation-body { font-size: 17px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cs-page.lx .lx-live i { animation: none; }
+}
+
+/* map labels: Fraunces runs wider than the DM Sans they were placed for */
+.cs-page.lx .mc-label { letter-spacing: 0 !important; font-size: 16px; }
+.cs-page.lx .mc-label-city { font-size: 13px; }
+
+/* ============================================================
+   Contrast: the study's orange and pink are kept for marks, dots and
+   bars; as small text they are darkened to pass AA on cream
+   (orange #a8470f 5.3:1, pink #a8106f 6.3:1).
+   ============================================================ */
+.cs-page.lx .cs-section-label[style*="cs-orange"],
+.cs-page.lx .confidence-label[style*="cs-orange"],
+.cs-page.lx .confidence-text[style*="cs-orange"] { color: #a8470f !important; }
+.cs-page.lx .cs-section-label[style*="cs-pink"],
+.cs-page.lx .confidence-label[style*="cs-pink"],
+.cs-page.lx .confidence-text[style*="cs-pink"] { color: #a8106f !important; }
+
+/* ── content tags: quiet small caps, no pill ── */
+.cs-page.lx .cs-pillar-tag,
+.cs-page.lx .assumption-card .tag {
+  background: none !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  font-variant-caps: all-small-caps;
+  text-transform: none !important;
+  letter-spacing: .1em !important;
+  line-height: 1.2;
+}
+.cs-page.lx .cs-pillar-tag { align-self: center; }
+.cs-page.lx .cs-tag-purple { color: var(--cs-purple); }
+.cs-page.lx .cs-tag-orange { color: #a8470f; }
+.cs-page.lx .cs-tag-pink { color: #a8106f; }
+.cs-page.lx .assumption-card .tag[style*="cs-pink"] { color: #a8106f !important; }
+.cs-page.lx .assumption-card .tag { display: inline-flex !important; align-items: center; gap: 7px; margin-bottom: 12px !important; }
+.cs-page.lx .assumption-card .tag::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: currentColor; flex: none; }
+
+/* ============================================================
+   The centrepiece: step cards, key, filters, record panel
+   ============================================================ */
+/* step cards */
+.cs-page.lx .mc-card {
+  background: rgba(251, 247, 238, .96);
+  border: 1px solid var(--lx-hair);
+  border-left: 3px solid var(--cs-purple);
+  border-radius: 0 14px 14px 0;
+  box-shadow: 0 30px 60px -40px rgba(60, 30, 80, .45), 0 2px 6px -4px rgba(60, 30, 80, .12);
+  padding: 20px 22px 22px;
+  transition: opacity .7s var(--lx-ease);
+}
+.cs-page.lx .mc-card-phase {
+  display: flex; align-items: center; gap: 8px;
+  font-size: 11px; font-weight: 500; letter-spacing: .24em; color: #5f5380; margin-bottom: 8px;
+}
+.cs-page.lx .mc-card-phase::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: var(--cs-purple); flex: none; }
+.cs-page.lx .mc-card-n { font-family: var(--lx-mono) !important; letter-spacing: 0; }
+.cs-page.lx .mc-card h4 { font-size: 21px; font-weight: 400; letter-spacing: -.01em; line-height: 1.2; margin-bottom: 8px; }
+.cs-page.lx .mc-card p:not(.mc-card-phase) { font-size: 15px; line-height: 1.6; font-weight: 350; }
+
+/* key */
+.cs-page.lx .mc-key {
+  background: #fbf7ee;
+  box-shadow: 0 30px 60px -40px rgba(60, 30, 80, .4);
+  border: 1px solid var(--lx-hair);
+  border-radius: 14px;
+  padding: 16px 18px;
+}
+.cs-page.lx .mc-key h4 { display: flex; align-items: center; gap: 8px; font-size: 11px; font-weight: 500; letter-spacing: .24em; color: var(--cs-text); margin-bottom: 10px; }
+.cs-page.lx .mc-key h4::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: var(--cs-pink); flex: none; }
+.cs-page.lx .mc-key li { font-size: 12.5px; line-height: 1.45; color: #5f5380; }
+
+/* bands */
+.cs-page.lx .mc-band rect { fill: #fbf7ee; stroke: rgba(15, 10, 40, .13); stroke-width: 1.2; }
+.cs-page.lx .mc-band.band-hi rect, .cs-page.lx .mc-band.band-filter-hi rect { stroke: var(--cs-purple); stroke-width: 2; }
+.cs-page.lx .mc-band-label { font-weight: 400; font-size: 24px; }
+.cs-page.lx .mc-band-count { font-size: 19px; fill: #5f5380; }
+.cs-page.lx .mc-dot:focus-visible .mc-dot-hit { stroke: var(--cs-purple); stroke-width: 2.5; }
+
+/* explorer filters: interactive chips, restyled */
+.cs-page.lx .mc-filters {
+  background: #fbf7ee;
+  border: 1px solid var(--lx-hair);
+  border-radius: 14px;
+  box-shadow: 0 30px 60px -40px rgba(60, 30, 80, .4);
+  padding: 12px 16px;
+  gap: 8px;
+}
+.cs-page.lx .mc-filter-label { font-variant-caps: all-small-caps; text-transform: none; font-size: 14px; font-weight: 600; letter-spacing: .1em; color: #5f5380; }
+.cs-page.lx .mc-pill {
+  font-size: 13px; font-weight: 400; color: var(--cs-text);
+  padding: 5px 12px; border-radius: 999px;
+  border: 1px solid rgba(15, 10, 40, .18); background: rgba(255, 251, 242, .6);
+  transition: background-color .7s var(--lx-ease), border-color .7s var(--lx-ease), color .7s var(--lx-ease);
+}
+.cs-page.lx .mc-pill:hover { border-color: var(--cs-purple); color: var(--cs-purple); background: #fffbf2; }
+.cs-page.lx .mc-pill.active { background: var(--cs-text); border-color: var(--cs-text); color: #fffbf2; }
+.cs-page.lx .mc-pill:focus-visible { outline: 2px solid var(--cs-purple); outline-offset: 2px; }
+.cs-page.lx .mc-filter-count { font-size: 12px; color: #5f5380; }
+
+/* record panel */
+.cs-page.lx .mc-record {
+  background: #fbf7ee;
+  border: 1px solid var(--lx-hair);
+  border-top: 3px solid var(--cs-purple);
+  border-radius: 0 0 14px 14px;
+  box-shadow: 0 40px 80px -40px rgba(60, 30, 80, .55), 0 2px 6px -4px rgba(60, 30, 80, .14);
+}
+.cs-page.lx .mc-record-close { color: #5f5380; border-radius: 999px; }
+.cs-page.lx .mc-record-close:focus-visible { outline: 2px solid var(--cs-purple); }
+.cs-page.lx .mc-record-kind,
+.cs-page.lx .mc-record-conf { font-variant-caps: all-small-caps; text-transform: none; font-size: 14px; font-weight: 600; letter-spacing: .1em; color: #5f5380; }
+.cs-page.lx .mc-record h4 { font-size: 23px; font-weight: 400; letter-spacing: -.01em; }
+.cs-page.lx .mc-record-annotation, .cs-page.lx .mc-record-flag { font-size: 13.5px; color: #5f5380; }
+.cs-page.lx .mc-record-merged { font-size: 13px; font-weight: 500; }
+.cs-page.lx .mc-record-member { border-color: var(--lx-hair); }
+.cs-page.lx .mc-record-member p { font-size: 14px; font-weight: 350; }
+.cs-page.lx .mc-record-sources { border-color: var(--lx-hair); }
+.cs-page.lx .mc-record-sources h5 { font-variant-caps: all-small-caps; text-transform: none; font-size: 14px; font-weight: 600; letter-spacing: .1em; color: var(--cs-text); }
+.cs-page.lx .mc-record-sources li { font-size: 13px; }
+
+/* ============================================================
+   "How this case study was made" (.lx-sub): same language. Its
+   inline-styled boxes are matched by their own declarations.
+   ============================================================ */
+.cs-page.lx.lx-sub .cs-back-link {
+  text-transform: none; letter-spacing: 0; font-size: 15px; font-weight: 400; color: var(--cs-text);
+  transition: transform .7s var(--lx-ease), color .7s var(--lx-ease);
+}
+.cs-page.lx.lx-sub .cs-back-link:hover { transform: translateX(-4px); color: var(--cs-purple); }
+.cs-page.lx.lx-sub .cs-section-title { font-size: clamp(30px, 3.4vw, 48px); }
+.cs-page.lx.lx-sub [data-section="hitm-hero"] .cs-section-title { font-weight: 300; font-size: clamp(44px, 5.6vw, 76px) !important; line-height: 1; letter-spacing: -.025em; }
+.cs-page.lx.lx-sub .cs-footer a { color: var(--cs-text) !important; font-size: 14px !important; transition: color .7s var(--lx-ease); }
+.cs-page.lx.lx-sub .cs-footer a:hover { color: var(--cs-purple) !important; }
+/* contrast fixes found by the AA audit */
+.cs-page.lx .hypothesis-card .box-label { color: #5f5380 !important; font-size: 11px; }
+/* the last step card sat on top of an open record (both live on the left); the record wins while it is open */
+.cs-page.lx .mc:has(.mc-record) .mc-steps { visibility: hidden; }
+.cs-page.lx .assumption-card .complication-label { color: #a8470f !important; }
+.cs-page.lx .assumption-card .implication-label[style*="cs-pink"] { color: #a8106f !important; }
+.cs-page.lx .hypothesis-card .evidence-dash { color: #a8106f; }
+
+/* map labels sit above the dots, outlined in cream so they stay legible */
+.cs-page.lx .mc-label { paint-order: stroke; stroke: #f7f2e8; stroke-width: 5px; stroke-linejoin: round; pointer-events: none; }
+/* explorer toggles in the page's language */
+.cs-page.lx .mc-filter-toggle { font-size: 14px; border-color: rgba(15, 10, 40, .22); background: #fffbf2; padding: 7px 16px; transition: border-color .7s var(--lx-ease); }
+.cs-page.lx .mc-filter-toggle:hover { border-color: var(--cs-purple); }
+.cs-page.lx .mc-filter-toggle-n { font-family: var(--lx-mono) !important; color: #5f5380; }
+.cs-page.lx .mc-key-toggle { font-size: 11px; font-weight: 500; letter-spacing: .24em; text-transform: uppercase; }
+.cs-page.lx .mc-key.collapsed { padding: 12px 16px; }
+.cs-page.lx .lx-inline-btn { display: inline-flex; }
+
+/* ── sub-page, by class (how-it-was-made.astro) ── */
+.cs-page.lx.lx-sub .lx-hdr { display: flex; justify-content: space-between; align-items: center; height: 61px; padding: 8px 26px 0; border-bottom: 1px solid rgba(15, 10, 40, .12); font-size: 12px; letter-spacing: .24em; text-transform: uppercase; }
+.cs-page.lx.lx-sub .lx-hdr a { color: var(--cs-text); text-decoration: none; }
+.cs-page.lx.lx-sub .lx-hdr .lx-hdr-back { text-transform: none; letter-spacing: 0; font-size: 15px; display: inline-block; transition: transform .7s var(--lx-ease); }
+.cs-page.lx.lx-sub .lx-hdr .lx-hdr-back:hover { transform: translateX(-4px); }
+.cs-page.lx.lx-sub .lx-card { background: #fbf7ee !important; border-color: var(--lx-hair) !important; border-radius: 14px !important; box-shadow: 0 30px 60px -40px rgba(60, 30, 80, .4), 0 2px 6px -4px rgba(60, 30, 80, .1); }
+.cs-page.lx.lx-sub .lx-card-accent { border-left-width: 3px !important; border-top-left-radius: 0 !important; border-bottom-left-radius: 0 !important; }
+.cs-page.lx.lx-sub .lx-team { background: rgba(251, 247, 238, .55) !important; border-radius: 14px !important; }
+.cs-page.lx.lx-sub .lx-mini { background: #fffdf8 !important; border-radius: 0 10px 10px 0 !important; box-shadow: 0 0 0 1px var(--lx-hair); }
+.cs-page.lx.lx-sub .lx-marker { border-radius: 50% !important; font-family: var(--lx-mono) !important; font-weight: 400 !important; }
+.cs-page.lx.lx-sub .lx-marker-orange { background: #a8470f !important; }
+.cs-page.lx.lx-sub .lx-marker-pink { background: #a8106f !important; }
+.cs-page.lx.lx-sub .lx-figure { font-family: var(--lx-mono) !important; font-weight: 400 !important; font-size: 34px !important; }
+.cs-page.lx.lx-sub .lx-figure-label { font-variant-caps: all-small-caps; font-size: 15px !important; font-weight: 600 !important; letter-spacing: .08em; color: #5f5380 !important; }
+.cs-page.lx.lx-sub .lx-numbers { grid-template-columns: repeat(6, minmax(0, 1fr)) !important; max-width: 1040px !important; }
+.cs-page.lx.lx-sub .lx-decision { background: none !important; color: #a8106f !important; padding: 0 !important; font-variant-caps: all-small-caps; font-size: 15px !important; letter-spacing: .1em; }
+.cs-page.lx.lx-sub .lx-ms-title { font-weight: 450 !important; font-size: 19px !important; }
+.cs-page.lx.lx-sub .lx-owner-name { font-weight: 500 !important; }
+.cs-page.lx.lx-sub .lx-swatch { border-radius: 50% !important; }
+.cs-page.lx.lx-sub .lx-role { text-transform: none !important; font-variant-caps: all-small-caps; font-size: 13.5px !important; font-weight: 600 !important; letter-spacing: .1em !important; }
+.cs-page.lx.lx-sub .lx-ms-code { font-family: var(--lx-mono) !important; font-weight: 400 !important; }
+.cs-page.lx.lx-sub .lx-c-orange { color: #a8470f !important; }
+.cs-page.lx.lx-sub .lx-c-pink { color: #a8106f !important; }
+.cs-page.lx.lx-sub .lx-c-teal { color: #0b7466 !important; }
+.cs-page.lx.lx-sub .lx-c-green { color: #2e7a3c !important; }
+.cs-page.lx.lx-sub .lx-back-foot { font-size: 14px; color: var(--cs-text); text-decoration: none; transition: color .7s var(--lx-ease); }
+.cs-page.lx.lx-sub .lx-back-foot:hover { color: var(--cs-purple); }
+@media (max-width: 900px) { .cs-page.lx.lx-sub .lx-numbers { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; } }
+@media (max-width: 640px) { .cs-page.lx.lx-sub .lx-hdr { height: 52px; padding: 6px 20px 0; letter-spacing: .2em; } }
+/* the explorer gets a clear, pinned screen of its own: the last card scrolls away
+   before the canvas un-pins, and step cards never swallow taps meant for dots */
+.cs-page.lx .mc-step:last-child { min-height: 210svh; }
+.cs-page.lx .mc.explorer .mc-card { pointer-events: none; }
+@media (max-width: 480px) {
+  .cs-page.lx.lx-sub .lx-numbers { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+  .cs-page.lx.lx-sub .lx-figure { font-size: 28px !important; }
+  .cs-page.lx.lx-sub .lx-figure-label { font-size: 13.5px !important; letter-spacing: .05em; overflow-wrap: anywhere; }
+}
+/* step cards stay clear of the bands at desktop widths (bands start ~363px at 1280) */
+@media (min-width: 641px) { .cs-page.lx .mc-card { max-width: min(300px, 26vw); } }
+/* phones: the last card starts below the folded key */
+@media (max-width: 640px) { .cs-page.lx .mc-step:last-child { padding-top: 84px; } }
+/* once the explorer is live the folded key draws above the step cards, so the last card can never cover it */
+.cs-page.lx .mc.explorer .mc-key { z-index: 7; }

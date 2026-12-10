@@ -1,0 +1,268 @@
+{
+  "filterGroups": [
+    {
+      "id": "theme",
+      "label": "Theme",
+      "priority": "P1",
+      "values": [
+        {
+          "id": "rights",
+          "label": "Rights & Ownership",
+          "description": "Copyright, authorship, and intellectual property as they apply to AI-generated or AI-assisted creative work."
+        },
+        {
+          "id": "monetization",
+          "label": "Monetisation",
+          "description": "How creators and platforms generate revenue, including royalties, direct payments, subscriptions, and platform economics."
+        },
+        {
+          "id": "distribution",
+          "label": "Distribution",
+          "description": "How content reaches audiences — platform channels, direct channels, algorithmic discovery, and access barriers."
+        },
+        {
+          "id": "privacy",
+          "label": "Privacy & Data",
+          "description": "Data protection, consent for AI training, personal data flows, and LGPD compliance."
+        },
+        {
+          "id": "creative-labor",
+          "label": "Creative Labour",
+          "description": "How creative work is structured, compensated, and protected — formal vs. informal, platform dependency, worker rights."
+        },
+        {
+          "id": "localization",
+          "label": "Localisation",
+          "description": "Language, cultural adaptation, and the difference between translation and genuine localisation for Brazilian creative contexts."
+        },
+        {
+          "id": "platform-power",
+          "label": "Platform Power",
+          "description": "How dominant platforms shape creator behaviour, extract value, and set the rules — and where alternative models exist."
+        }
+      ]
+    },
+    {
+      "id": "user-type",
+      "label": "User Type",
+      "priority": "P1",
+      "values": [
+        {
+          "id": "consumer",
+          "label": "Consumer",
+          "description": "End users who primarily consume creative content."
+        },
+        {
+          "id": "creator",
+          "label": "Creator",
+          "description": "Individuals who produce original creative content — musicians, illustrators, filmmakers, streamers."
+        },
+        {
+          "id": "agency",
+          "label": "Agency",
+          "description": "Creative, advertising, or production agencies working on behalf of clients."
+        },
+        {
+          "id": "creative-professional",
+          "label": "Creative Professional",
+          "description": "Formally employed or contracted creative workers — designers, audio engineers, editors."
+        },
+        {
+          "id": "institution",
+          "label": "Institution",
+          "description": "Government bodies, collecting societies, universities, and other institutional actors."
+        },
+        {
+          "id": "brand",
+          "label": "Brand",
+          "description": "Companies using creative AI tools or platforms to produce marketing and brand content."
+        },
+        {
+          "id": "platform",
+          "label": "Platform",
+          "description": "Platforms that aggregate creators and consumers — or build infrastructure other platforms depend on."
+        }
+      ]
+    },
+    {
+      "id": "workflow-stage",
+      "label": "Workflow Stage",
+      "priority": "P1",
+      "values": [
+        {
+          "id": "ideation",
+          "label": "Ideation",
+          "description": "Concept generation, brainstorming, brief creation, and early creative direction."
+        },
+        {
+          "id": "production",
+          "label": "Production",
+          "description": "Active creation — recording, filming, writing, composing, designing."
+        },
+        {
+          "id": "editing",
+          "label": "Editing",
+          "description": "Post-production: mixing, colour, copy editing, video editing, retouching."
+        },
+        {
+          "id": "localization",
+          "label": "Localisation",
+          "description": "Adapting content for language, region, or cultural context — translation, dubbing, cultural adaptation."
+        },
+        {
+          "id": "publishing",
+          "label": "Publishing",
+          "description": "Preparing and uploading content for release on platforms, stores, or direct channels."
+        },
+        {
+          "id": "distribution",
+          "label": "Distribution",
+          "description": "Getting content to audiences — algorithmic placement, social sharing, physical or digital delivery."
+        },
+        {
+          "id": "monetization",
+          "label": "Monetisation",
+          "description": "Generating revenue from content — ads, subscriptions, direct sales, licensing, tipping."
+        },
+        {
+          "id": "rights-management",
+          "label": "Rights Management",
+          "description": "Tracking, registering, licensing, and enforcing creative rights across platforms."
+        },
+        {
+          "id": "analytics",
+          "label": "Analytics",
+          "description": "Measuring content performance, audience data, royalty reporting, and attribution."
+        },
+        {
+          "id": "operations",
+          "label": "Operations",
+          "description": "Business administration for creators — contracts, taxes, payments, compliance, team management."
+        }
+      ]
+    },
+    {
+      "id": "creative-sector",
+      "label": "Creative Sector",
+      "priority": "P1",
+      "values": [
+        {
+          "id": "music",
+          "label": "Music",
+          "description": "Recording, streaming, live performance, music production, and the music rights ecosystem."
+        },
+        {
+          "id": "audiovisual",
+          "label": "Audiovisual",
+          "description": "Film, TV, YouTube, OTT, streaming video, and short-form video content."
+        },
+        {
+          "id": "games",
+          "label": "Games",
+          "description": "Video game development, mobile gaming, game audio, and interactive entertainment."
+        },
+        {
+          "id": "advertising",
+          "label": "Advertising",
+          "description": "Commercial creative production, campaigns, branded content, and performance marketing."
+        },
+        {
+          "id": "design",
+          "label": "Design",
+          "description": "Graphic design, UI/UX, product design, motion graphics, and visual communication."
+        },
+        {
+          "id": "fashion",
+          "label": "Fashion",
+          "description": "Fashion design, styling, textile, and apparel with digital and AI components."
+        },
+        {
+          "id": "publishing",
+          "label": "Publishing",
+          "description": "Books, journalism, newsletters, blogs, and written digital content."
+        },
+        {
+          "id": "education",
+          "label": "Education",
+          "description": "Online courses, edtech content, tutoring, and educational media."
+        },
+        {
+          "id": "social-commerce",
+          "label": "Social Commerce",
+          "description": "Creator-led e-commerce, affiliate marketing, livestream shopping, and direct fan monetisation."
+        }
+      ]
+    },
+    {
+      "id": "geography",
+      "label": "Geography",
+      "priority": "P1",
+      "values": [
+        {
+          "id": "brazil",
+          "label": "Brazil",
+          "description": "Specific to the Brazilian market, legal context, or creative ecosystem."
+        },
+        {
+          "id": "united-states",
+          "label": "United States",
+          "description": "Specific to the U.S. market context, used primarily as a comparative reference."
+        },
+        {
+          "id": "latam",
+          "label": "Latin America",
+          "description": "Broader Latin American context; applies when dynamics extend beyond Brazil."
+        },
+        {
+          "id": "global",
+          "label": "Global",
+          "description": "Applies across multiple geographies without strong regional specificity."
+        }
+      ]
+    },
+    {
+      "id": "confidence",
+      "label": "Confidence",
+      "priority": "P1",
+      "values": [
+        {
+          "id": "high",
+          "label": "High",
+          "description": "Well-sourced from reliable primary or institutional sources; claim is stable and unlikely to change."
+        },
+        {
+          "id": "medium",
+          "label": "Medium",
+          "description": "Supported by evidence but relies on interpretation, single sources, or data with known limitations."
+        },
+        {
+          "id": "low",
+          "label": "Low / Hypothesis",
+          "description": "Unsourced, speculative, or based on incomplete information. Displayed with a visible 'hypothesis' label."
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "label": "Perspective",
+      "priority": "P0",
+      "values": [
+        {
+          "id": "us-assumption",
+          "label": "U.S. Assumption",
+          "description": "A belief or product default formed in the U.S. context that may not transfer to Brazil."
+        },
+        {
+          "id": "brazil-reality",
+          "label": "Brazil Reality",
+          "description": "How the Brazilian market actually works — often different from U.S. assumptions."
+        },
+        {
+          "id": "global-context",
+          "label": "Global Context",
+          "description": "How this dynamic plays out in other markets, providing comparative perspective."
+        }
+      ]
+    }
+  ]
+}

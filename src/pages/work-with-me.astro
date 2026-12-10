@@ -1,0 +1,95 @@
+---
+import { BOOKING_URL, CONTACT_FORM_KEY } from "../lib/site-config";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Container from "../components/Container.astro";
+import Section from "../components/Section.astro";
+
+const BOOK = BOOKING_URL;
+
+const offers = [
+  {
+    name: "AI Product Enablement",
+    terms: "A project. Four to eight weeks, one outcome, a fixed fee.",
+    body: "For a team with an AI mandate and a feature that has stalled, or a launch with no agreed definition of working. We find the real problem, agree what “working” means in a way engineering will not argue with, and move it. You get the metric, the decision record and the plan that survives me leaving.",
+  },
+  {
+    name: "Fractional Product Lead",
+    terms: "An ongoing retainer, embedded with your team.",
+    body: "For a scale-up past founder-led product, or the Brazilian arm of a multinational with no product function of its own. I sit inside the team, own the roadmap and the trade-offs, and build the operating habits so the function outlasts the engagement.",
+  },
+];
+
+const proof = [
+  {
+    head: "A launch with no agreed definition of working.",
+    result: "83% to 99% first-use availability before ship.",
+    forLine: "For any team about to launch something AI-shaped without an agreed definition of “working”.",
+  },
+  {
+    head: "The feature that shipped, and then stalled.",
+    result: "Daily usage up five times over, acceptance at 65%, inside two months.",
+    forLine: "For the post-launch stall, which is where most AI investment quietly dies.",
+  },
+  {
+    head: "The thing nobody found until a week before ship.",
+    result: "A legal obligation the plan did not meet, caught a week out and fixed. Shipped compliant.",
+    forLine: "For shipping where a decision three teams away can become a legal problem inside your release.",
+  },
+];
+---
+
+<BaseLayout
+  title="Work with me · Sally Kellaway"
+  description="AI product enablement, or a fractional product lead retainer."
+>
+  <main class="pt-20">
+    <Section id="work-with-me" bg="surface">
+      <Container>
+        <div class="mx-auto max-w-3xl">
+          <a href="/" class="mb-10 inline-block text-small text-text-secondary hover:text-purple-600">← Sally Kellaway</a>
+
+          <h1 class="mb-4 font-display text-h1 font-bold">How an engagement works</h1>
+          <p class="mb-14 text-lg text-text-secondary">
+            I help companies turn AI from experiment into shipped product, and build the product muscle to keep doing it.
+          </p>
+
+          <div class="mb-16 grid gap-6 md:grid-cols-2">
+            {offers.map((o) => (
+              <div class="rounded-2xl border border-purple-200 bg-white/80 p-6">
+                <h2 class="mb-2 font-display text-h3 font-bold">{o.name}</h2>
+                <p class="mb-3 font-semibold text-purple-700">{o.terms}</p>
+                <p class="text-text-secondary">{o.body}</p>
+              </div>
+            ))}
+          </div>
+
+          <h2 class="mb-6 font-display text-h2 font-bold">What that looks like</h2>
+          <div class="mb-16 space-y-8">
+            {proof.map((p) => (
+              <div class="border-l-4 border-purple-300 pl-5">
+                <h3 class="mb-1 font-display text-lg font-bold">{p.head}</h3>
+                <p class="mb-1">{p.result}</p>
+                <p class="italic text-text-secondary">{p.forLine}</p>
+              </div>
+            ))}
+          </div>
+
+          <div class="rounded-2xl p-8 text-center text-white" style="background: var(--gradient-signature)">
+            <p class="mb-3 font-display text-h3 font-bold">Shipping something AI-shaped?</p>
+            <p class="mx-auto mb-6 max-w-xl opacity-90">
+              The first conversation is thirty minutes and free, and it is mostly me asking what has stalled.
+            </p>
+            <a
+              href={BOOK}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-block rounded-full bg-white px-8 py-3 font-display font-semibold text-purple-700 transition hover:opacity-90"
+            >
+              Book a call
+            </a>
+          </div>
+        </div>
+      </Container>
+    </Section>
+  </main>
+</BaseLayout>

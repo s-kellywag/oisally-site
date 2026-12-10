@@ -1,0 +1,455 @@
+
+
+.v2-root {
+  
+  --v2-purple: #6a28d9;
+  --v2-purple-600: #5b21b6;
+  --v2-purple-700: #4a1d96;
+  --v2-pink: #ec4899;
+  --v2-coral: #f97316;
+  --v2-yellow: #fbbf24;
+  --v2-teal: #14b8a6;
+
+  --v2-ink: #2c1466;
+  --v2-ink-2: rgba(44, 20, 102, 0.68); /* audited to clear AA on cream/sand */
+  --v2-cream: #fbf6ee; /* warm off-white page field (the canvas between colour) */
+  --v2-sand: #f3ebdd; /* warm sand raised surface */
+  --v2-sand-mid: #e9dcc8; /* one warm mid-surface */
+  --v2-blush: #efe7ff; /* the one surviving light-purple tint (Say-hello door) */
+  --v2-bdr: rgba(44, 20, 102, 0.12);
+
+  /* control-room near-black — the one dark movement (Apple/Siri only) */
+  --v2-noir: #17111f;
+  --v2-noir-2: #221a30;
+  --v2-on-noir: #f3ece0;
+
+  --v2-mono: 'Space Mono', ui-monospace, monospace;
+  --v2-disp: 'Space Grotesk', system-ui, sans-serif;
+  --v2-body: 'Plus Jakarta Sans', system-ui, sans-serif;
+
+  --v2-g: linear-gradient(135deg, #6a28d9, #ec4899, #f97316, #fbbf24);
+  --v2-g90: linear-gradient(90deg, #6a28d9, #ec4899, #f97316, #fbbf24);
+  --v2-ease: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* depth scale (purple-tinted, soft) — for the elevated, less-flat visual system */
+  --v2-ink-deep: #17103a;
+  --v2-shadow-sm: 0 2px 10px rgba(44, 20, 102, 0.10);
+  --v2-shadow-md: 0 16px 40px -12px rgba(44, 20, 102, 0.28);
+  --v2-shadow-lg: 0 40px 80px -24px rgba(74, 29, 150, 0.5);
+
+  font-family: var(--v2-body);
+  color: var(--v2-ink);
+  background: transparent; 
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  position: relative;
+  min-height: 100svh;
+  overflow-x: hidden;
+}
+
+.v2-root * { box-sizing: border-box; }
+.v2-root h1, .v2-root h2, .v2-root h3 { font-family: var(--v2-disp); margin: 0; }
+.v2-root p { margin: 0; }
+.v2-root a { color: inherit; }
+
+/* ── tape-hiss grain (§7a): ONE barely-perceptible SVG-noise layer. Fixed,
+   non-interactive, above surfaces but below content contrast. Never drops text
+   contrast (it sits under text via low opacity + screen blend on light only). */
+.v2-root::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* skip link */
+.v2-root .v2-skip {
+  position: absolute; left: 12px; top: 12px; z-index: 3000;
+  background: var(--v2-ink); color: #fff; padding: 10px 16px; border-radius: 10px;
+  font-family: var(--v2-disp); font-weight: 700; font-size: 14px;
+  transform: translateY(-160%); transition: transform 0.2s;
+}
+.v2-root .v2-skip:focus { transform: translateY(0); }
+
+/* preview ribbon */
+.v2-root .v2-ribbon {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 1200;
+  background: var(--v2-ink); color: #fff;
+  font-family: var(--v2-disp); font-size: 12px; font-weight: 600; letter-spacing: 0.04em;
+  text-align: center; padding: 7px 16px;
+}
+.v2-root .v2-ribbon b { color: var(--v2-yellow); }
+
+/* layout wrapper (never the global `.w`) */
+.v2-root .v2-wrap { max-width: 1120px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 48px); position: relative; z-index: 2; }
+
+/* focus visibility (scoped) */
+.v2-root a:focus-visible,
+.v2-root button:focus-visible,
+.v2-root .v2-cover:focus-visible {
+  outline: 3px solid var(--v2-purple); outline-offset: 3px; border-radius: 6px;
+}
+
+
+.v2-root { position: relative; }
+/* page content sits above the fixed field */
+.v2-root > main, .v2-root > footer { position: relative; z-index: 1; }
+
+/* ── THE FIELD — one simplified, purple-led ombre shared across EVERY page
+   (fixed; persists across View Transitions) that reacts EVER SO SLIGHTLY to the
+   cursor: blobs parallax, a soft warm glow, and a signal that swells to the
+   pointer. Simplified palette (Sally): purple -> magenta -> pink, nothing else. */
+.v2-root .v2-bgfield { position: fixed; inset: 0; z-index: 0; overflow: hidden; background: linear-gradient(145deg, #6d28d9 0%, #a4309e 55%, #d64a7c 100%); }
+.v2-root .v2-field-blobs { position: absolute; inset: -8%; transform: translate(var(--par-x, 0px), var(--par-y, 0px)); transition: transform 0.6s var(--v2-ease); will-change: transform; }
+.v2-root .v2-blob { position: absolute; border-radius: 50%; filter: blur(80px); opacity: 0.7; will-change: transform; }
+.v2-root .v2-blob.b1 { width: 58vw; height: 58vw; background: #7c3aed; left: -12%; top: -16%; animation: v2-au1 30s ease-in-out infinite alternate; }
+.v2-root .v2-blob.b2 { width: 50vw; height: 50vw; background: #c33aa0; right: -10%; top: -6%; animation: v2-au2 34s ease-in-out infinite alternate; }
+.v2-root .v2-blob.b3 { width: 52vw; height: 52vw; background: #e0568f; right: 6%; bottom: -20%; opacity: 0.6; animation: v2-au3 32s ease-in-out infinite alternate; }
+@keyframes v2-au1 { from { transform: translate(0, 0) scale(1); } to { transform: translate(10%, 8%) scale(1.15); } }
+@keyframes v2-au2 { from { transform: translate(0, 0) scale(1.05); } to { transform: translate(-8%, 10%) scale(0.92); } }
+@keyframes v2-au3 { from { transform: translate(0, 0) scale(1); } to { transform: translate(-6%, -8%) scale(1.12); } }
+.v2-root .v2-bgfield::after { content: ''; position: absolute; inset: 0; background: linear-gradient(100deg, rgba(40, 14, 80, 0.36) 0%, rgba(40, 14, 80, 0.1) 42%, rgba(40, 14, 80, 0) 64%); }
+
+/* per-tier colour signatures — the palette SIMPLIFIES as you go deeper (Sally):
+   tier 1 sections = two-tone (purple -> the page's accent); tier 2 deep = near
+   mono purple. Each page renders its own field, so the View-Transition cross-fade
+   melts one tier's colour into the next. */
+.v2-root .v2-bgfield[data-tier='1'] { background: linear-gradient(150deg, #5b21b6 0%, var(--field-accent, #a4309e) 100%); }
+.v2-root .v2-bgfield[data-tier='1'] .v2-blob.b3 { display: none; }
+.v2-root .v2-bgfield[data-tier='2'] { background: linear-gradient(160deg, #3f1a86 0%, #6d28d9 100%); }
+.v2-root .v2-bgfield[data-tier='2'] .v2-blob.b2,
+.v2-root .v2-bgfield[data-tier='2'] .v2-blob.b3 { display: none; }
+.v2-root .v2-bgfield[data-tier='2'] .v2-blob.b1 { opacity: 0.42; }
+
+/* make the page-to-page cross-fade clearly visible (only fires with View
+   Transitions active + reduce-motion off; inert on the live site). */
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: 0.45s; }
+/* playable signal (idles; swells toward the cursor) */
+.v2-root .v2-signal-canvas { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.v2-root .v2-signal-canvas polyline { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.v2-root .v2-signal-canvas .sig-echo { stroke: rgba(255, 255, 255, 0.22); stroke-width: 2.4; }
+.v2-root .v2-signal-canvas .sig-glow { stroke: rgba(255, 255, 255, 0.72); stroke-width: 1.8; filter: drop-shadow(0 0 7px rgba(255, 246, 230, 0.5)); }
+.v2-root .v2-cursor-glow { position: absolute; z-index: 1; left: 0; top: 0; width: 40vmax; height: 40vmax; border-radius: 50%; margin: -20vmax 0 0 -20vmax; pointer-events: none; transform: translate(var(--gx, 50vw), var(--gy, 40vh)); background: radial-gradient(circle, rgba(255, 238, 205, 0.12), transparent 60%); mix-blend-mode: screen; opacity: 0; transition: opacity 0.5s var(--v2-ease); will-change: transform; }
+.v2-root.is-live-pointer .v2-cursor-glow { opacity: 1; }
+
+/* cream content SHEET for interior pages — content floats on the field, keeps
+   its own readable design; the field shows around it + carries the transition. */
+.v2-root .v2-sheet { position: relative; z-index: 1; background: var(--v2-cream); border-radius: 22px; box-shadow: var(--v2-shadow-lg); margin: clamp(12px, 2vw, 22px) auto clamp(24px, 4vw, 48px); max-width: 1180px; }
+
+/* landing is transparent — the fixed field shows through */
+.v2-root .v2-landing {
+  position: relative; z-index: 1; min-height: 100svh;
+  display: flex; flex-direction: column;
+  padding: clamp(18px, 2.6vw, 26px) clamp(20px, 4vw, 56px) clamp(24px, 3vw, 40px);
+  color: var(--v2-cream);
+}
+
+.v2-root .v2-top {
+  position: relative; z-index: 2;
+  display: flex; justify-content: space-between; align-items: center;
+  max-width: 1240px; width: 100%; margin: 0 auto;
+}
+.v2-root .v2-mark {
+  font-family: var(--v2-disp); font-weight: 700; font-size: 15px; letter-spacing: -0.01em;
+  border: 1.5px solid rgba(255, 255, 255, 0.5); color: #fff;
+  padding: 3px 9px; border-radius: 5px; text-decoration: none; line-height: 1;
+  display: inline-block; transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+.v2-root .v2-mark:hover { background: #fff; color: var(--v2-purple-700); border-color: #fff; }
+.v2-root .v2-lang { font-family: var(--v2-mono); font-size: 10px; letter-spacing: 0.08em; color: rgba(255, 255, 255, 0.65); }
+.v2-root .v2-lang b { color: #fff; font-weight: 700; }
+
+/* the split (over the aurora) */
+.v2-root .v2-hero {
+  position: relative; z-index: 2;
+  flex: 1; display: grid; align-items: center;
+  grid-template-columns: 1.05fr 0.95fr; gap: clamp(28px, 5vw, 72px);
+  max-width: 1240px; width: 100%; margin: 0 auto; padding: clamp(20px, 4vh, 56px) 0;
+}
+.v2-root .v2-hero-left { display: flex; flex-direction: column; align-items: flex-start; gap: clamp(16px, 2.2vw, 24px); }
+.v2-root .v2-hero-name {
+  font-family: var(--v2-disp); font-weight: 700; color: #fff;
+  font-size: clamp(2.9rem, 7.6vw, 5.4rem); line-height: 0.92; letter-spacing: -0.035em; margin: 0;
+  text-shadow: 0 2px 22px rgba(24, 8, 46, 0.55), 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+.v2-root .v2-hero-line {
+  font-family: var(--v2-body); font-weight: 500; color: rgba(255, 255, 255, 0.95);
+  font-size: clamp(1.05rem, 1.7vw, 1.35rem); line-height: 1.5; max-width: 34ch; margin: 0;
+  text-shadow: 0 1px 12px rgba(24, 8, 46, 0.62);
+}
+.v2-root .v2-hero-line b { color: #fff; font-weight: 700; }
+
+.v2-root .v2-hero-kicker {
+  font-family: var(--v2-mono); font-size: clamp(11px, 1.2vw, 13px); letter-spacing: 0.02em;
+  color: rgba(255, 255, 255, 0.86); margin: 0; text-shadow: 0 1px 10px rgba(24, 8, 46, 0.62);
+}
+.v2-root .v2-hero-kicker::before { content: '// '; color: var(--v2-yellow); }
+
+/* the photo — clean straight crop (no tilt), soft-rounded rectangle, cream frame */
+.v2-root .v2-hero-right { display: flex; justify-content: center; }
+.v2-root .v2-photo-stage { position: relative; width: 100%; max-width: 400px; aspect-ratio: 4 / 5; }
+.v2-root .v2-photo-frame {
+  position: absolute; inset: 0;
+  border-radius: 24px; overflow: hidden;
+  border: 4px solid var(--v2-cream);
+  box-shadow: 0 40px 80px -24px rgba(20, 10, 50, 0.55);
+}
+.v2-root .v2-photo { width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; }
+/* one crisp accent dot peeking (polka-dot nod), gently floating */
+.v2-root .v2-photo-accent { position: absolute; width: 76px; height: 76px; border-radius: 50%; background: var(--v2-yellow); right: -14px; bottom: 32px; z-index: -1; animation: v2-float 7s ease-in-out infinite alternate; }
+@keyframes v2-float { from { transform: translateY(-6%); } to { transform: translateY(8%); } }
+
+/* ── doors (Tier-0 IA). Base = light-field pills (also reused by /arc). ── */
+.v2-root .v2-doors { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+.v2-root .v2-door {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-family: var(--v2-disp); font-weight: 600; font-size: 15px;
+  border: 1.5px solid var(--v2-bdr); border-radius: 999px;
+  padding: 11px 20px; background: #fff; color: var(--v2-ink);
+  text-decoration: none; white-space: nowrap; line-height: 1; box-shadow: var(--v2-shadow-sm);
+  transition: transform 0.25s var(--v2-ease), box-shadow 0.25s var(--v2-ease), border-color 0.2s, background 0.2s, color 0.2s;
+}
+.v2-root .v2-door:hover { transform: translateY(-2px); border-color: var(--v2-purple); box-shadow: var(--v2-shadow-md); }
+.v2-root .v2-door:active { transform: translateY(0) scale(0.98); }
+.v2-root .v2-door.is-cta { background: var(--v2-purple); color: #fff; border-color: var(--v2-purple); padding-right: 8px; }
+.v2-root .v2-door.is-cta:hover { background: var(--v2-purple-700); border-color: var(--v2-purple-700); color: #fff; }
+.v2-root .v2-door-ico { display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px; border-radius: 999px; background: rgba(255, 255, 255, 0.16); font-size: 13px; transition: transform 0.25s var(--v2-ease); }
+.v2-root .v2-door.is-cta:hover .v2-door-ico { transform: translate(2px, -1px); }
+.v2-root .v2-door.is-soon { opacity: 0.5; cursor: not-allowed; pointer-events: none; box-shadow: none; }
+.v2-root .v2-door.is-soon::after { content: 'soon'; font-family: var(--v2-mono); font-size: 8px; letter-spacing: 0.06em; padding: 1px 5px; border: 1px solid var(--v2-bdr); border-radius: 4px; }
+
+/* landing doors sit on the dark living field → light/glass treatment */
+.v2-root .v2-landing .v2-door { background: rgba(255, 255, 255, 0.12); color: #fff; border-color: rgba(255, 255, 255, 0.34); box-shadow: none; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+.v2-root .v2-landing .v2-door:hover { background: rgba(255, 255, 255, 0.22); border-color: #fff; }
+.v2-root .v2-landing .v2-door.is-cta { background: var(--v2-cream); color: var(--v2-purple-700); border-color: var(--v2-cream); }
+.v2-root .v2-landing .v2-door.is-cta:hover { background: #fff; color: var(--v2-purple-700); }
+.v2-root .v2-landing .v2-door.is-cta .v2-door-ico { background: rgba(74, 29, 150, 0.14); }
+.v2-root .v2-landing .v2-door.is-soon { background: rgba(255, 255, 255, 0.06); color: rgba(255, 255, 255, 0.5); border-color: rgba(255, 255, 255, 0.18); }
+
+/* entry motion (MOTION 5): staggered fade-up on load; reduced-motion snaps to final */
+.v2-root .v2-rise-load { opacity: 0; transform: translateY(18px); animation: v2-rise-in 0.7s var(--v2-ease) forwards; }
+.v2-root .v2-rise-load.d1 { animation-delay: 0.05s; }
+.v2-root .v2-rise-load.d2 { animation-delay: 0.13s; }
+.v2-root .v2-rise-load.d3 { animation-delay: 0.21s; }
+.v2-root .v2-rise-load.d4 { animation-delay: 0.29s; }
+@keyframes v2-rise-in { to { opacity: 1; transform: none; } }
+.v2-root .v2-panel-in { opacity: 0; transform: translateY(24px) scale(0.98); animation: v2-panel-in 0.9s var(--v2-ease) 0.15s forwards; }
+@keyframes v2-panel-in { to { opacity: 1; transform: none; } }
+
+/* landing responsive: stack (photo above), doors full-width on phones */
+@media (max-width: 860px) {
+  .v2-root .v2-hero { grid-template-columns: 1fr; gap: clamp(24px, 6vw, 40px); padding: clamp(14px, 3vh, 30px) 0; }
+  .v2-root .v2-photo-stage { max-width: 280px; }
+  .v2-root .v2-hero-right { order: -1; justify-content: flex-start; }
+}
+@media (max-width: 560px) {
+  .v2-root .v2-doors { flex-direction: column; align-items: stretch; width: 100%; }
+  .v2-root .v2-door { justify-content: center; padding: 14px 20px; }
+  .v2-root .v2-photo-stage { max-width: 82%; }
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+   PERSISTENT NAV (wireframe 1g) — every route EXCEPT Tier 0. One thin bar,
+   mono-scale, SK → Tier 0.
+   ══════════════════════════════════════════════════════════════════════════ */
+.v2-root .v2-nav {
+  position: sticky; top: 0; z-index: 1100;
+  background: rgba(251, 246, 238, 0.86); backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--v2-bdr);
+}
+.v2-root .v2-nav-inner {
+  max-width: 1120px; margin: 0 auto; padding: 11px clamp(20px, 4vw, 48px);
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+}
+.v2-root .v2-nav-links { display: flex; align-items: center; list-style: none; gap: 22px; margin: 0; padding: 0; }
+.v2-root .v2-nav-links a {
+  font-family: var(--v2-disp); font-size: 14px; font-weight: 500; text-decoration: none;
+  color: var(--v2-ink); opacity: 0.7; transition: opacity 0.2s; padding: 4px 0;
+}
+.v2-root .v2-nav-links a:hover,
+.v2-root .v2-nav-links a[aria-current='page'] { opacity: 1; font-weight: 700; }
+.v2-root .v2-nav-links a.is-cta { color: var(--v2-purple); opacity: 1; }
+.v2-root .v2-nav-links span.is-soon {
+  font-family: var(--v2-disp); font-size: 14px; color: var(--v2-ink-2); opacity: 0.5; cursor: default;
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+   PAGE HEADER (Tier 1 index pages) — SK + title + mono meta (wireframe 12a/1c)
+   ══════════════════════════════════════════════════════════════════════════ */
+.v2-root .v2-idx { padding: clamp(28px, 5vw, 52px) 0 clamp(48px, 8vw, 88px); }
+.v2-root .v2-idx-hd {
+  display: flex; justify-content: space-between; align-items: baseline; gap: 16px;
+  margin-bottom: clamp(20px, 3vw, 30px); flex-wrap: wrap;
+}
+.v2-root .v2-idx-title { font-family: var(--v2-disp); font-weight: 700; font-size: clamp(1.6rem, 4vw, 2.2rem); letter-spacing: -0.02em; }
+.v2-root .v2-idx-meta { font-family: var(--v2-mono); font-size: 11px; color: var(--v2-ink-2); }
+
+/* ── the album grid (wireframe 1c / 12a): 3 cols → 2 → 1 ── */
+.v2-root .v2-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(12px, 2vw, 18px); }
+/* 2 columns at mobile (wireframe 1c). Small sleeves switch to the thumbnail
+   state via the container query below, not a viewport breakpoint. */
+@media (max-width: 760px) { .v2-root .v2-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; } }
+
+/* ══════════════════════════════════════════════════════════════════════════
+   THE COVER SLEEVE (wireframe 10a grammar · 11a/11b · 12a). Square, borderless,
+   edge-to-edge colour. Five fixed slots: field · catalog · year · motif · title.
+   Two grammars: .g-signal (motif hero) / .g-type (statement hero, motif accent).
+   ══════════════════════════════════════════════════════════════════════════ */
+.v2-root .v2-cover {
+  --pad: clamp(12px, 2.4vw, 16px);
+  container-type: inline-size; container-name: cover;
+  position: relative; aspect-ratio: 1; border-radius: 3px; overflow: hidden;
+  display: block; text-decoration: none; isolation: isolate;
+  font-family: var(--v2-body);
+  transition: transform 0.3s var(--v2-ease), box-shadow 0.3s var(--v2-ease);
+}
+.v2-root a.v2-cover:hover { transform: translateY(-3px); box-shadow: 0 18px 40px -14px rgba(44, 20, 102, 0.4); }
+.v2-root .v2-cover-field { position: absolute; inset: 0; z-index: 0; }
+
+.v2-root .v2-cover-cat,
+.v2-root .v2-cover-year {
+  position: absolute; top: var(--pad); z-index: 3;
+  font-family: var(--v2-mono); font-size: clamp(8px, 1.1vw, 10px); letter-spacing: 0.04em;
+}
+.v2-root .v2-cover-cat { left: var(--pad); }
+.v2-root .v2-cover-year { right: var(--pad); }
+
+/* motif layer — the era's signal shape, in the upper band (title reserves the
+   bottom third). g-type overrides this to a slim bottom accent strip. */
+.v2-root .v2-cover-motif { position: absolute; inset: 13% 8% 32% 8%; z-index: 1; display: flex; align-items: center; justify-content: center; }
+.v2-root .v2-cover-motif svg { width: 100%; height: 100%; overflow: visible; }
+
+/* full-bleed cover art — when a sleeve supplies `art`, the SVG becomes the
+   whole field layer (300x300 transparent, sits under the type slots). */
+.v2-root .v2-cover-art { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
+
+/* title block (bottom) */
+.v2-root .v2-cover-foot { position: absolute; left: var(--pad); right: var(--pad); bottom: var(--pad); z-index: 3; }
+.v2-root .v2-cover-title {
+  font-family: var(--v2-disp); font-weight: 700; letter-spacing: -0.02em;
+  font-size: clamp(1.05rem, 3.4vw, 1.35rem); line-height: 1;
+}
+.v2-root .v2-cover-role-row { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-top: 7px; }
+.v2-root .v2-cover-role { font-family: var(--v2-mono); font-size: clamp(7px, 1vw, 8px); letter-spacing: 0.02em; }
+.v2-root .v2-cover-metric { font-family: var(--v2-mono); font-size: clamp(7px, 1vw, 8px); opacity: 0.7; white-space: nowrap; }
+
+/* copy-review flag chip */
+.v2-root .v2-cover-flag {
+  position: absolute; left: var(--pad); bottom: calc(var(--pad) + clamp(46px, 9vw, 58px)); z-index: 3;
+  font-family: var(--v2-mono); font-size: 7px; letter-spacing: 0.05em; color: #161618;
+  background: #e6b95a; border-radius: 3px; padding: 1.5px 5px;
+}
+
+/* ── TYPE-FORWARD grammar (11b): statement dominates, motif → accent line ── */
+.v2-root .v2-cover.g-type .v2-cover-motif { align-items: flex-end; inset: auto 0 calc(var(--pad) + clamp(52px, 10vw, 64px)) 0; height: 30%; }
+.v2-root .v2-cover.g-type .v2-cover-bigtype {
+  position: absolute; left: var(--pad); right: var(--pad); top: clamp(30px, 8vw, 52px); z-index: 3;
+  font-family: var(--v2-disp); font-weight: 700; letter-spacing: -0.03em;
+  font-size: clamp(1.9rem, 6.6vw, 2.75rem); line-height: 0.92;
+}
+
+/* ── hover / tap / focus DISCLOSURE (wireframe 12b): field dims, motif recedes
+   to a watermark, scope→did→outcome rises. Focusable sleeve → works on tap +
+   keyboard with no JS (poster-first). ── */
+.v2-root .v2-cover-disc {
+  position: absolute; inset: 0; z-index: 4; padding: var(--pad);
+  display: flex; flex-direction: column; justify-content: flex-end; gap: 8px;
+  background: linear-gradient(180deg, rgba(12, 12, 14, 0.35), rgba(12, 12, 14, 0.82));
+  color: #eee; opacity: 0; pointer-events: none;
+  transition: opacity 0.28s var(--v2-ease);
+}
+.v2-root .v2-cover:hover .v2-cover-disc,
+.v2-root .v2-cover:focus .v2-cover-disc,
+.v2-root .v2-cover:focus-within .v2-cover-disc { opacity: 1; }
+.v2-root .v2-cover-disc-role { font-family: var(--v2-mono); font-size: 9px; color: #c9a4ff; letter-spacing: 0.03em; }
+.v2-root .v2-cover-disc-text { font-family: var(--v2-body); font-size: clamp(11px, 2.2vw, 12.5px); line-height: 1.5; color: #ece9e3; margin-top: auto; }
+.v2-root .v2-cover-disc-cta { font-family: var(--v2-mono); font-size: 9px; color: #c9a4ff; letter-spacing: 0.04em; }
+.v2-root .v2-cover-disc-cta.is-soon { color: rgba(255, 255, 255, 0.55); }
+
+/* thumbnail identifier: the single strongest legible token (outcome metric),
+   hidden until the sleeve renders small. */
+.v2-root .v2-cover-thumb-metric {
+  position: absolute; z-index: 3; left: var(--pad); right: var(--pad); bottom: var(--pad);
+  display: none;
+  font-family: var(--v2-disp); font-weight: 700; letter-spacing: -0.02em; line-height: 1;
+  font-size: clamp(15px, 16cqw, 30px);
+  color: var(--accent-c, var(--title-c));
+}
+
+/* ── THUMBNAIL STATE (container query: element size, not viewport). When a
+   sleeve renders below ~200px (phone 2-col grid, the sleeve-lab phone demo),
+   show ONLY the strongest identity: the signal motif (enlarged) + the era
+   field colour + the outcome metric. Title / role / year / flag are dropped so
+   nothing is cramped or illegible. The shape is the story (grammar A). The
+   hover / focus / tap disclosure still reveals the full 3 sentences. ── */
+@container cover (max-width: 200px) {
+  .v2-root .v2-cover-foot,
+  .v2-root .v2-cover-bigtype,
+  .v2-root .v2-cover-year,
+  .v2-root .v2-cover-flag { display: none; }
+  .v2-root .v2-cover.g-signal .v2-cover-motif { inset: 15% 12% 30% 12%; }
+  .v2-root .v2-cover.g-signal.has-metric .v2-cover-motif { inset: 12% 12% 36% 12%; }
+  .v2-root .v2-cover-thumb-metric { display: block; }
+  .v2-root .v2-cover-cat { font-size: 8px; }
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+   SLEEVE-LAB (the cover grammar A/B decision, wireframe 11a/11b/11c)
+   ══════════════════════════════════════════════════════════════════════════ */
+.v2-root .v2-lab { padding: clamp(28px, 5vw, 52px) 0 clamp(48px, 8vw, 88px); }
+.v2-root .v2-lab-lead { max-width: 62ch; color: var(--v2-ink-2); font-size: 1.05rem; margin: 12px 0 clamp(28px, 4vw, 44px); }
+.v2-root .v2-lab-lead b { color: var(--v2-ink); }
+.v2-root .v2-lab-pair { display: grid; grid-template-columns: repeat(2, 1fr); gap: clamp(20px, 4vw, 44px); align-items: start; }
+@media (max-width: 720px) { .v2-root .v2-lab-pair { grid-template-columns: 1fr; } }
+.v2-root .v2-lab-col { display: flex; flex-direction: column; gap: 14px; }
+.v2-root .v2-lab-cover { width: min(320px, 100%); }
+.v2-root .v2-lab-tag { font-family: var(--v2-mono); font-size: 11px; color: var(--v2-purple); letter-spacing: 0.04em; }
+.v2-root .v2-lab-note { font-size: 13px; line-height: 1.55; color: var(--v2-ink-2); max-width: 40ch; }
+.v2-root .v2-lab-thumbs { display: flex; align-items: flex-start; gap: 12px; }
+.v2-root .v2-lab-thumb { width: 104px; flex: none; }
+.v2-root .v2-lab-read { margin-top: clamp(30px, 5vw, 48px); max-width: 66ch; }
+.v2-root .v2-lab-read h2 { font-size: 1.3rem; margin-bottom: 12px; }
+.v2-root .v2-lab-read p { margin-bottom: 12px; line-height: 1.65; color: var(--v2-ink); }
+.v2-root .v2-lab-read code { font-family: var(--v2-mono); font-size: 0.9em; background: var(--v2-sand); padding: 1px 6px; border-radius: 4px; }
+
+/* ══════════════════════════════════════════════════════════════════════════
+   FOOTER
+   ══════════════════════════════════════════════════════════════════════════ */
+.v2-root .v2-footer {
+  border-top: 1px solid rgba(255, 255, 255, 0.16); color: rgba(255, 255, 255, 0.62);
+  padding: 26px 0; text-align: center; font-size: 12px; font-family: var(--v2-mono);
+  position: relative; z-index: 1;
+}
+.v2-root .v2-footer a { color: rgba(255, 255, 255, 0.85); }
+
+/* ══════════════════════════════════════════════════════════════════════════
+   MOBILE — doors full-width ≥48px (wireframe 1b)
+   ══════════════════════════════════════════════════════════════════════════ */
+@media (max-width: 560px) {
+  .v2-root .v2-doors { flex-direction: column; align-items: stretch; }
+  .v2-root .v2-door { text-align: center; padding: 14px 20px; }
+  .v2-root .v2-nav-links { gap: 15px; }
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+   REDUCED MOTION — full parity static states; nothing hidden.
+   (§11.2: disclosure content stays reachable; here we keep it hover/focus but
+   remove animation. The rest state already carries title + role + year, so the
+   disclosure is supplementary, never the only path to the information.)
+   ══════════════════════════════════════════════════════════════════════════ */
+@media (prefers-reduced-motion: reduce) {
+  .v2-root *, .v2-root *::before, .v2-root *::after {
+    animation-duration: 0.001ms !important; animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+  /* the living aurora + floating accent hold still (designed static field) */
+  .v2-root .v2-aurora-blob,
+  .v2-root .v2-photo-accent { animation: none !important; transform: none !important; }
+  /* load/entry motion resolves instantly to its final, visible state */
+  .v2-root .v2-rise-load,
+  .v2-root .v2-panel-in { opacity: 1 !important; transform: none !important; animation: none !important; }
+}

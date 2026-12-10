@@ -1,0 +1,192 @@
+---
+import BaseLayout from "@layouts/BaseLayout.astro";
+import '../../../styles/case-study.css';
+import '../../../styles/latam-restyle.css';
+import '../../../styles/latam-b.css';
+
+const pageTitle = "How This Case Study Was Made — Sally Kellaway";
+const pageDescription = "Team structure, research process, and learnings from building The Market Beneath the Model.";
+---
+
+<BaseLayout title={pageTitle} description={pageDescription}>
+
+  {/* Type from the home page: Fraunces, with Space Mono for figures only (restyle, Oct 2026) */}
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+
+  <div class="cs-page lx lx-sub">
+
+    <!-- the shared header, as on the other case studies -->
+    <header class="lx-hdr">
+      <a href="/">Sally Kellaway</a>
+      <a href="/work" class="lx-hdr-back">&larr; Work</a>
+    </header>
+
+
+    <!-- ══ HERO ══════════════════════════════════════════ -->
+    <section class="cs-section" data-section="hitm-hero" style="border-top:none;">
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:48px;">
+        <a href="/projects/latam-ai/" class="cs-back-link">&larr; Back to case study</a>
+      </div>
+
+      <div class="cs-section-grid">
+        <div>
+          <div style="display:flex;align-items:center;gap:12px;margin-bottom:16px;">
+            <span class="cs-section-dot" style="background:var(--cs-purple);"></span>
+            <span class="cs-section-label" style="color:var(--cs-purple);">Behind the research</span>
+          </div>
+          <h1 class="cs-section-title" style="font-size:clamp(32px,4vw,52px);">How this<br/>case study<br/>was made.</h1>
+        </div>
+        <div style="display:flex;align-items:flex-end;padding-bottom:8px;">
+          <p class="cs-section-body">This page documents the team, the process, and the decisions behind <em>The Market Beneath the Model</em>. It exists because how research gets built matters as much as what it finds.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ INITIAL IDEA ═════════════════════════════════ -->
+    <section class="cs-section" data-section="initial-idea">
+      <div class="cs-section-header">
+        <span class="cs-section-dot" style="background:var(--cs-orange);"></span>
+        <span class="cs-section-label" style="color:var(--cs-orange);">Initial idea</span>
+      </div>
+
+      <div class="lb-wrap">
+        <h2 class="cs-section-title">Why build this.</h2>
+        <p class="lb-lede">
+          I relocated to Brazil with a U.S.-formed product lens and noticed that most AI market analysis defaults to U.S./China framing. Brazil is either absent or reduced to an &ldquo;emerging market&rdquo; footnote.
+        </p>
+        <p class="lb-lede">
+          The question wasn&rsquo;t &ldquo;what AI tools exist in Brazil&rdquo; but &ldquo;what does a product leader need to understand about this market that won&rsquo;t show up in a Statista report?&rdquo;
+        </p>
+        <p class="lb-lede">
+          I decided to build the analysis as an interactive case study &mdash; not a slide deck, not a blog post &mdash; because the format itself demonstrates product thinking. I chose consumer and creative AI because those categories expose locally specific dynamics: culture, labour, monetisation, rights, dignity, platforms.
+        </p>
+      </div>
+    </section>
+
+    <!-- ══ TEAM DESIGN ══════════════════════════════════ -->
+    <section class="cs-section" data-section="team">
+      <div class="cs-section-header">
+        <span class="cs-section-dot" style="background:var(--cs-pink);"></span>
+        <span class="cs-section-label" style="color:var(--cs-pink);">Team design</span>
+      </div>
+
+      <div class="lb-wrap lb-wrap-gap">
+        <h2 class="cs-section-title">Eight agents,<br/>five streams,<br/>one thesis.</h2>
+        <p class="lb-lede">
+          I designed and managed a structured research operation with specialised roles, quality gates, and evidence standards &mdash; the same skills that run a product org.
+        </p>
+      </div>
+
+      <!-- Version B: the org chart as three plain lists, no boxes -->
+      <div class="lb-org">
+        <dl class="lb-roles lb-roles-owner">
+          <div><dt>Product Owner &amp; CEO</dt><dd><b>Sally Kellaway</b><span>Thesis, team design, product briefs, all strategic and framing decisions, final narrative approval</span></dd></div>
+        </dl>
+
+        <p class="lb-org-head">Direct reports &mdash; equal level</p>
+        <dl class="lb-roles">
+          <div><dt>Product Manager</dt><dd><b>PM Lead</b><span>Decision docs, scorecards, review agendas</span></dd></div>
+          <div><dt>Technical Director</dt><dd><b>Engineering Lead</b><span>Schema, build, data layer, code delivery</span></dd></div>
+          <div><dt>Data Architect</dt><dd><b>Agent 00</b><span>Entity model, types, filters, quality standards</span></dd></div>
+          <div><dt>UX Designer</dt><dd><b>Visual &amp; Interaction</b><span>Cards, layouts, mobile, visual language</span></dd></div>
+        </dl>
+
+        <p class="lb-org-head">Research Team &mdash; Parallel Execution</p>
+        <ul class="lb-researchers">
+          <li><b>Researcher 01</b> &mdash; Creative Economy</li>
+          <li><b>Researcher 02</b> &mdash; Consumer/Creator AI</li>
+          <li><b>Researcher 03</b> &mdash; Policy &amp; Legal</li>
+          <li><b>Researcher 04</b> &mdash; Digital Behaviour</li>
+          <li><b>Researcher 05</b> &mdash; Qualitative</li>
+          <li><b>Researcher 07</b> &mdash; Market Landscape</li>
+        </ul>
+
+        <dl class="lb-roles lb-roles-2">
+          <div><dt>Agent 06</dt><dd><b>Research Editor &amp; Synthesis</b><span>Turns five research streams into one coherent case study</span></dd></div>
+          <div><dt>Quality</dt><dd><b>QA &amp; Launch</b><span>Accessibility, performance, launch readiness</span></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ══ PROCESS ══════════════════════════════════════ -->
+    <section class="cs-section" data-section="process">
+      <div class="cs-section-header">
+        <span class="cs-section-dot" style="background:var(--cs-purple);"></span>
+        <span class="cs-section-label" style="color:var(--cs-purple);">Development process</span>
+      </div>
+
+      <div class="lb-wrap lb-wrap-gap">
+        <h2 class="cs-section-title">Milestones<br/>and gates.</h2>
+        <p class="lb-lede">
+          Objective-based milestones with quality gates. Each milestone produces a reviewable artefact before the next begins.
+        </p>
+      </div>
+
+      <!-- Version B: milestones as one numbered list on a single rule -->
+      <ol class="lb-ms">
+        <li><span class="lx-mono">M1</span><div><b>Data Architecture &amp; Schema</b><p>11 entity types, TypeScript interfaces, filter taxonomy, evidence classification, data layer utilities.</p></div></li>
+        <li><span class="lx-mono">M2</span><div><b>Research Execution</b><p>6 researchers working in parallel: five research streams produced the 381 structured records, and one designed the creator interviews. First-round memos from each agent.</p></div></li>
+        <li class="lb-ms-gate"><span class="lx-mono">M2.5</span><div><b>Research Review Checkpoint</b><p>19 PM decisions resolved. Hypothesis scorecard reviewed. Claims approved or caveated.</p><em>PM Decision Point</em></div></li>
+        <li><span class="lx-mono">M3</span><div><b>Design &amp; Interaction</b><p>Visual language, card formats, mobile-first</p></div></li>
+        <li><span class="lx-mono">M4</span><div><b>Explorer Build</b><p>Svelte components, filters, real data</p></div></li>
+        <li><span class="lx-mono">M5</span><div><b>Strategic POV &amp; Narrative</b><p>Sally&rsquo;s voice, not committee output</p></div></li>
+        <li><span class="lx-mono">M6</span><div><b>QA &amp; Launch</b><p>Accessibility, performance, the hiring manager test</p></div></li>
+      </ol>
+    </section>
+
+    <!-- ══ BY THE NUMBERS ═══════════════════════════════ -->
+    <section class="cs-section" data-section="numbers">
+      <div class="cs-section-header">
+        <span class="cs-section-dot" style="background:var(--cs-purple);"></span>
+        <span class="cs-section-label" style="color:var(--cs-purple);">By the numbers</span>
+      </div>
+
+      <!-- Version B: the house details strip, small-caps label over value -->
+      <dl class="lx-facts lb-numbers">
+        <div class="lx-fact"><dt>Research Team Agents</dt><dd class="lx-mono">8</dd></div>
+        <div class="lx-fact"><dt>Structured Records</dt><dd class="lx-mono">381</dd></div>
+        <div class="lx-fact"><dt>Cited Sources</dt><dd class="lx-mono">159</dd></div>
+        <div class="lx-fact"><dt>PM Decisions</dt><dd class="lx-mono">19</dd></div>
+        <div class="lx-fact"><dt>Strategic Claims</dt><dd class="lx-mono">11</dd></div>
+        <div class="lx-fact"><dt>Milestones</dt><dd class="lx-mono">7</dd></div>
+      </dl>
+    </section>
+
+    <!-- ══ EVIDENCE SYSTEM ══════════════════════════════ -->
+    <section class="cs-section" data-section="evidence">
+      <div class="cs-section-header">
+        <span class="cs-section-dot" style="background:var(--cs-purple);"></span>
+        <span class="cs-section-label" style="color:var(--cs-purple);">Evidence classification</span>
+      </div>
+
+      <div class="lb-wrap lb-wrap-gap">
+        <h2 class="cs-section-title">Every claim<br/>has a grade.</h2>
+        <p class="lb-lede">
+          The case study uses a six-level evidence classification system. Every finding, card, and strategic claim carries a confidence level and a classification. This prevents overclaiming and makes it clear what the research actually supports.
+        </p>
+      </div>
+
+      <!-- Version B: a definition list, no box -->
+      <dl class="lb-grades">
+        <div><dt><i style="background:oklch(60% 0.2 150);"></i>Validated Claim</dt><dd>2+ independent sources. Strong enough for the narrative.</dd></div>
+        <div><dt><i style="background:var(--cs-yellow);"></i>Emerging Hypothesis</dt><dd>Promising, not yet validated.</dd></div>
+        <div><dt><i style="background:var(--cs-orange);"></i>Open Question</dt><dd>Important but not safe to assert.</dd></div>
+        <div><dt><i style="background:var(--cs-pink);"></i>Contradictory Signal</dt><dd>Conflicting evidence.</dd></div>
+        <div><dt><i style="background:var(--cs-purple);"></i>Product Opportunity</dt><dd>Buildable direction.</dd></div>
+        <div><dt><i style="background:oklch(55% 0.25 25);"></i>Risk / Constraint</dt><dd>Barrier or limitation.</dd></div>
+      </dl>
+    </section>
+
+    <!-- ══ FOOTER ════════════════════════════════════════ -->
+    <footer class="cs-footer" data-section="footer">
+      <div>
+        <p style="font-size:13px;font-weight:600;color:var(--cs-text);margin-bottom:4px;">Sally Kellaway</p>
+        <p style="font-size:12px;color:var(--cs-muted);">Product Strategy &middot; Consumer &amp; Creative AI &middot; Brazil &middot; 2025&ndash;26</p>
+      </div>
+      <a href="/projects/latam-ai/" class="lx-back-foot">&larr; Back to case study</a>
+    </footer>
+
+  </div>
+</BaseLayout>

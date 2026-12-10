@@ -1,0 +1,159 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Container from "../components/Container.astro";
+import Section from "../components/Section.astro";
+import showcaseData from "../data/showcase.json";
+
+const caseStudies = [
+  {
+    title: "The Market Beneath the Model",
+    href: "/projects/latam-ai",
+    blurb:
+      "An original market analysis of AI in Brazil's creative industry, built from 381 research records across five research verticals.",
+    meta: "Market analysis · interactive explorer",
+  },
+  {
+    title: "Building an AI Executive Assistant",
+    href: "/projects/ai-exec-assistant",
+    blurb:
+      "A case study in applied AI: turning a general-purpose assistant into a persistent second brain. The reusable five-layer architecture, and an honest account of what works and what doesn't yet.",
+    meta: "Applied AI · with a companion piece",
+  },
+  {
+    title: "Running AI Like a Workforce",
+    href: "/projects/running-ai-like-a-workforce",
+    blurb: "",
+    meta: "Applied AI",
+  },
+  {
+    title: "The Coffee Experiment",
+    href: "/projects/the-coffee-experiment",
+    blurb: "",
+    meta: "Pricing and method",
+  },
+];
+
+// Shipped-work grid, grouped the same way the home page groups showcase.json
+// by era. Card markup (.wc/.wg/.coh/.cco/.cyr/.ctit/.crl/.cds/.cdet/.cimp/.cft/.tg/.mt)
+// is the home page's own, defined once in src/styles/global.css — reused here
+// rather than inventing a second visual language for the same data. Every
+// string below comes straight from showcase.json; no new copy. The detail
+// pane renders open (no client-side toggle) so the page works with
+// JavaScript disabled, same bar Nav.astro's fix was held to.
+const ERA_GROUPS = [
+  { key: "apple", label: "Apple" },
+  { key: "microsoft", label: "Microsoft" },
+  { key: "community", label: "Community & Startup" },
+];
+const PILL_CLASS: Record<string, string> = {
+  purple: "tp",
+  coral: "tc",
+  teal: "tt",
+  pink: "tpk",
+  yellow: "ty",
+};
+---
+
+<BaseLayout
+  title="Shipped Work — Sally Kellaway"
+  description="What I have shipped, and what each one proves."
+>
+  <main class="pt-20">
+    <Section id="work" bg="surface">
+      <Container>
+        <h1 class="mb-8 font-display text-h1 font-bold">Things That Shipped</h1>
+
+        <ul class="not-prose grid gap-4 sm:grid-cols-2" style="list-style:none;padding:0;margin:0">
+          {
+            caseStudies.map((c) => (
+              <li>
+                <a
+                  href={c.href}
+                  class="block h-full rounded-2xl border border-black/10 bg-white/70 p-5 transition hover:-translate-y-1 hover:shadow-lg focus-visible:outline focus-visible:outline-2"
+                >
+                  <p class="mb-1 font-mono text-xs uppercase tracking-wider text-[#826aae]">
+                    {c.meta}
+                  </p>
+                  <p class="mb-2 font-display text-lg font-bold">{c.title}</p>
+                  {c.blurb && <p class="text-sm opacity-80">{c.blurb}</p>}
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+
+        <div class="not-prose">
+          {ERA_GROUPS.map((g) => {
+            const items = showcaseData.filter((c) => c.era === g.key);
+            if (!items.length) return null;
+            return (
+              <>
+                <h3 class="coh">{g.label}</h3>
+                <div class="wg">
+                  {items.map((c) => (
+                    <div class="wc" id={c.id} data-cat={c.category} style="scroll-margin-top:96px">
+                      {c.media ? (
+                        <img
+                          class="cmed"
+                          src={c.media}
+                          alt={c.mediaAlt}
+                          width="800"
+                          height="450"
+                          loading="lazy"
+                          decoding="async"
+                        />
+                      ) : (
+                        <div class={`cmed cph ${PILL_CLASS[c.pillColor] || "tp"}`} aria-hidden="true">
+                          {c.company}
+                        </div>
+                      )}
+                      <div class="ct">
+                        <div style="display:flex;align-items:center;gap:7px">
+                          <span class="cco">{c.company}</span>
+                          {c.ownership === "my team" && <span class="mt">My Team</span>}
+                        </div>
+                        <span class="cyr" style="color:#8d54ef">{c.year}</span>
+                      </div>
+                      <div class="ctit">{c.title}</div>
+                      <div class="crl">{c.role}</div>
+                      <div class="cds">{c.description}</div>
+                      <div class="cdet" style="display:block">
+                        <p>{c.expandedDetail}</p>
+                        <p class="cimp">Impact: {c.impact}</p>
+                        {c.link && (
+                          <a
+                            href={c.link}
+                            target={c.link.startsWith("/") ? undefined : "_blank"}
+                            rel={c.link.startsWith("/") ? undefined : "noopener noreferrer"}
+                            style="display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:700;color:var(--p);text-decoration:none;margin-top:6px"
+                          >
+                            {c.linkLabel}
+                          </a>
+                        )}
+                        {c.media && (
+                          <p class="ccr">
+                            Image:{" "}
+                            {c.mediaSource ? (
+                              <a href={c.mediaSource} target="_blank" rel="noopener noreferrer">
+                                {c.mediaCredit}
+                              </a>
+                            ) : (
+                              c.mediaCredit
+                            )}
+                          </p>
+                        )}
+                      </div>
+                      <div class="cft">
+                        <span class={`tg ${PILL_CLASS[c.pillColor] || "tp"}`}>{c.category}</span>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </>
+            );
+          })}
+        </div>
+      </Container>
+    </Section>
+  </main>
+</BaseLayout>

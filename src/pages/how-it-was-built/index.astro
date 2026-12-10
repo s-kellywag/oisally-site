@@ -1,0 +1,309 @@
+---
+import BaseLayout from "@layouts/BaseLayout.astro";
+import '../../styles/case-study.css';
+import OrgChart from '../../components/latam-ai/OrgChart.svelte';
+import BuildTimeline from '../../components/latam-ai/BuildTimeline.svelte';
+
+const pageTitle = "How This Website Was Built — Sally Kellaway";
+const pageDescription = "The team, process, and decisions behind building this portfolio site.";
+---
+
+<BaseLayout title={pageTitle} description={pageDescription}>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300;1,400&display=swap" rel="stylesheet" />
+
+  <div class="cs-page">
+
+    <!-- ══ HEADER ═══════════════════════════════════════ -->
+    <section class="cs-section" data-section="hero" style="border-top:none;">
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:48px;">
+        <a href="/" class="cs-back-link">&larr; Back to portfolio</a>
+      </div>
+
+      <div class="cs-section-grid">
+        <div>
+          <div style="display:flex;align-items:center;gap:12px;margin-bottom:16px;">
+            <span class="cs-section-dot" style="background:var(--cs-purple);"></span>
+            <span class="cs-section-label" style="color:var(--cs-purple);">Behind the build</span>
+          </div>
+          <h1 class="cs-section-title" style="font-size:clamp(32px,4vw,52px);">How this<br/>site was built.</h1>
+        </div>
+        <div style="display:flex;align-items:flex-end;padding-bottom:8px;">
+          <p class="cs-section-body">I designed and ran this as a product. Defined the brief, structured the team, set quality gates, reviewed every deliverable, made every framing decision. Here&rsquo;s the structure, the process, and what I learned.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ INTENT ═══════════════════════════════════════ -->
+    <section class="cs-section" data-section="intent">
+      <div class="cs-section-header">
+        <span class="cs-section-dot" style="background:var(--cs-orange);"></span>
+        <span class="cs-section-label" style="color:var(--cs-orange);">Original intent</span>
+      </div>
+
+      <div style="max-width:720px;">
+        <h2 class="cs-section-title">Not a template.<br/>A product.</h2>
+        <p style="font-size:16px;line-height:1.75;color:var(--cs-text);margin-bottom:20px;">
+          The brief was specific: position for product leadership roles at AI/ML companies in Brazil. Answer three unspoken questions in under 60 seconds. Feel warm, colorful, personal &mdash; Farm Rio energy, not McKinsey.
+        </p>
+        <p style="font-size:15px;line-height:1.7;color:var(--cs-muted);margin-bottom:24px;">
+          I treated it as a product build:
+        </p>
+        <ul style="list-style:none;padding:0;margin:0 0 24px;display:flex;flex-direction:column;gap:6px;">
+          <li style="font-size:14px;color:var(--cs-muted);padding-left:16px;position:relative;"><span style="position:absolute;left:0;color:var(--cs-purple);">&bull;</span>Defined the audience and positioning</li>
+          <li style="font-size:14px;color:var(--cs-muted);padding-left:16px;position:relative;"><span style="position:absolute;left:0;color:var(--cs-purple);">&bull;</span>Wrote the project brief</li>
+          <li style="font-size:14px;color:var(--cs-muted);padding-left:16px;position:relative;"><span style="position:absolute;left:0;color:var(--cs-purple);">&bull;</span>Designed the team structure (8 agents, 4 waves)</li>
+          <li style="font-size:14px;color:var(--cs-muted);padding-left:16px;position:relative;"><span style="position:absolute;left:0;color:var(--cs-purple);">&bull;</span>Set quality standards and review gates</li>
+          <li style="font-size:14px;color:var(--cs-muted);padding-left:16px;position:relative;"><span style="position:absolute;left:0;color:var(--cs-purple);">&bull;</span>Ran iterative reviews with revision rounds</li>
+          <li style="font-size:14px;color:var(--cs-muted);padding-left:16px;position:relative;"><span style="position:absolute;left:0;color:var(--cs-purple);">&bull;</span>Made all scope and framing decisions</li>
+        </ul>
+
+        <h3 style="font-family:'Syne',sans-serif;font-size:15px;font-weight:600;margin-bottom:12px;color:var(--cs-text);">Starting artefacts</h3>
+        <div style="display:flex;flex-direction:column;gap:8px;">
+          <details style="background:var(--cs-surface);border:1px solid var(--cs-border);border-left:3px solid var(--cs-purple);border-radius:var(--cs-radius-sm);overflow:hidden;">
+            <summary style="padding:12px 16px;font-size:13px;cursor:pointer;"><strong>My CV</strong> &mdash; games-focused, needed repositioning for AI/product leadership</summary>
+            <div style="padding:12px 16px;border-top:1px dashed var(--cs-border);font-size:12px;color:var(--cs-muted);line-height:1.6;">
+              <p>The CV I started with was written for games/audio roles. It emphasised SEGA, Zero Latency VR, FMOD, and OSSIC. The portfolio needed to reposition the same career arc toward AI product leadership &mdash; keeping the creative foundation but leading with Apple, Microsoft, and AI/ML delivery.</p>
+            </div>
+          </details>
+          <details style="background:var(--cs-surface);border:1px solid var(--cs-border);border-left:3px solid var(--cs-purple);border-radius:var(--cs-radius-sm);overflow:hidden;">
+            <summary style="padding:12px 16px;font-size:13px;cursor:pointer;"><strong>Career narrative</strong> &mdash; drafted by me: Creative Foundation &rarr; Big-Tech &rarr; Intentional Move</summary>
+            <div style="padding:12px 16px;border-top:1px dashed var(--cs-border);font-size:12px;color:var(--cs-muted);line-height:1.6;">
+              <p style="margin-bottom:8px;">Three chapters, written by me before the agents started:</p>
+              <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:4px;">
+                <li>&bull; <strong>Creative Foundation:</strong> Games, VR, developer ecosystems, community building</li>
+                <li>&bull; <strong>Big-Tech Upgrade:</strong> Microsoft (Design &rarr; Product), Apple (Platform &rarr; Management)</li>
+                <li>&bull; <strong>Intentional Move:</strong> Brazil, an Executive MBA, LATAM AI market</li>
+              </ul>
+            </div>
+          </details>
+          <details style="background:var(--cs-surface);border:1px solid var(--cs-border);border-left:3px solid var(--cs-purple);border-radius:var(--cs-radius-sm);overflow:hidden;">
+            <summary style="padding:12px 16px;font-size:13px;cursor:pointer;"><strong>Visual references</strong> &mdash; Farm Rio energy, bright colors, purple anchor</summary>
+            <div style="padding:12px 16px;border-top:1px dashed var(--cs-border);font-size:12px;color:var(--cs-muted);line-height:1.6;">
+              <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:4px;">
+                <li>&bull; Anchor color: purple (joyful, saturated &mdash; not corporate)</li>
+                <li>&bull; Palette: multi-color, bright, rainbow-adjacent. Farm Rio: lush, tropical, bold.</li>
+                <li>&bull; Mode: light-first. Warm off-white backgrounds, not sterile white.</li>
+                <li>&bull; Typography: modern, slightly warm. Not geometric/cold.</li>
+                <li>&bull; Generous whitespace, rounded corners, soft shadows.</li>
+              </ul>
+            </div>
+          </details>
+          <details style="background:var(--cs-surface);border:1px solid var(--cs-border);border-left:3px solid var(--cs-purple);border-radius:var(--cs-radius-sm);overflow:hidden;">
+            <summary style="padding:12px 16px;font-size:13px;cursor:pointer;"><strong>Anti-pattern list</strong> &mdash; what the site must NOT be</summary>
+            <div style="padding:12px 16px;border-top:1px dashed var(--cs-border);font-size:12px;color:var(--cs-muted);line-height:1.6;">
+              <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:4px;">
+                <li>&bull; No skill percentage bars</li>
+                <li>&bull; No timeline graphics</li>
+                <li>&bull; No &ldquo;I&rsquo;m passionate about...&rdquo; copy</li>
+                <li>&bull; No dark-mode-default</li>
+                <li>&bull; No corporate blue-and-grey</li>
+                <li>&bull; No stock testimonials</li>
+                <li>&bull; No template feeling</li>
+              </ul>
+            </div>
+          </details>
+          <details style="background:var(--cs-surface);border:1px solid var(--cs-border);border-left:3px solid var(--cs-purple);border-radius:var(--cs-radius-sm);overflow:hidden;">
+            <summary style="padding:12px 16px;font-size:13px;cursor:pointer;"><strong>Agent team design doc</strong> &mdash; 8 agents, 4 waves, quality gates, handoff protocol</summary>
+            <div style="padding:12px 16px;border-top:1px dashed var(--cs-border);font-size:12px;color:var(--cs-muted);line-height:1.6;">
+              <p style="margin-bottom:8px;">A 700-line document specifying:</p>
+              <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:4px;">
+                <li>&bull; Each agent&rsquo;s role, responsibilities, and deliverables</li>
+                <li>&bull; Quality checks each agent must pass before handoff</li>
+                <li>&bull; Wave sequencing and dependency chain</li>
+                <li>&bull; Communication protocol between agents</li>
+                <li>&bull; Definition of Done for the full project</li>
+                <li>&bull; Anti-patterns to avoid (10 specific failure modes)</li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ ORG CHART ════════════════════════════════════ -->
+    <section class="cs-section" data-section="org">
+      <div class="cs-section-header">
+        <span class="cs-section-dot" style="background:var(--cs-purple);"></span>
+        <span class="cs-section-label" style="color:var(--cs-purple);">Team structure</span>
+      </div>
+
+      <div style="max-width:900px;margin-bottom:40px;">
+        <h2 class="cs-section-title">My role: product<br/>owner &amp; CEO.</h2>
+        <p style="font-size:15px;line-height:1.7;color:var(--cs-muted);max-width:620px;margin-bottom:12px;">
+          Eight AI agents, organised into four waves:
+        </p>
+        <ul style="list-style:none;padding:0;margin:0 0 16px;display:flex;flex-direction:column;gap:4px;max-width:620px;">
+          <li style="font-size:14px;color:var(--cs-muted);padding-left:16px;position:relative;"><span style="position:absolute;left:0;color:var(--cs-purple);">&bull;</span>Two management agents ran continuously (Project Lead + Sally Proxy)</li>
+          <li style="font-size:14px;color:var(--cs-muted);padding-left:16px;position:relative;"><span style="position:absolute;left:0;color:var(--cs-purple);">&bull;</span>Six execution agents worked sequentially with quality gates between each wave</li>
+          <li style="font-size:14px;color:var(--cs-muted);padding-left:16px;position:relative;"><span style="position:absolute;left:0;color:var(--cs-purple);">&bull;</span>I wrote every brief, reviewed every output, and made all scope and framing decisions</li>
+        </ul>
+        <p style="font-size:14px;color:var(--cs-muted);max-width:620px;">Click any agent below to see their role, deliverables, and quality bar.</p>
+      </div>
+
+      <!-- Interactive org chart with hover details -->
+      <OrgChart client:visible />
+
+      <!-- Wave explanation -->
+      <div style="max-width:720px;margin:40px auto 0;">
+        <h3 style="font-family:'Syne',sans-serif;font-size:16px;font-weight:600;margin-bottom:16px;color:var(--cs-text);">How the waves worked</h3>
+        <p style="font-size:14px;line-height:1.7;color:var(--cs-muted);margin-bottom:12px;">
+          <strong style="color:var(--cs-purple);">Wave 1 (Foundation)</strong> ran first &mdash; the architect and design system agent worked in parallel to build the scaffold and visual language. Nothing else started until Wave 1 passed quality review.
+        </p>
+        <p style="font-size:14px;line-height:1.7;color:var(--cs-muted);margin-bottom:12px;">
+          <strong style="color:var(--cs-pink);">Wave 2 (Content &amp; Build)</strong> started only after Wave 1 was approved. The copywriter and builder worked in parallel &mdash; one producing words, the other assembling pages from the design system. Both needed the scaffold and components from Wave 1.
+        </p>
+        <p style="font-size:14px;line-height:1.7;color:var(--cs-muted);margin-bottom:12px;">
+          <strong style="color:var(--cs-orange);">Wave 3 (Integration)</strong> merged copy into pages. Could only start once both the copy and the built pages were approved.
+        </p>
+        <p style="font-size:14px;line-height:1.7;color:var(--cs-muted);">
+          <strong style="color:oklch(60% 0.2 150);">Wave 4 (Quality)</strong> was the final gate. Full accessibility, performance, and content audit. Adversarial QA with three independent AI testers running different review angles simultaneously.
+        </p>
+      </div>
+    </section>
+
+    <!-- ══ TIMELINE ══════════════════════════════════════ -->
+    <section class="cs-section" data-section="timeline">
+      <div class="cs-section-header">
+        <span class="cs-section-dot" style="background:var(--cs-pink);"></span>
+        <span class="cs-section-label" style="color:var(--cs-pink);">Timeline</span>
+      </div>
+
+      <div style="max-width:720px;margin-bottom:40px;">
+        <h2 class="cs-section-title">Phases, waves,<br/>decisions, gates.</h2>
+        <p style="font-size:15px;line-height:1.7;color:var(--cs-muted);">
+          Phases are the macro delivery arcs. Waves are how agents were sequenced within Phase 1. Key decisions (&#9733;) and quality gates (&#9671;) show where I intervened. Click any item to expand details and build log highlights.
+        </p>
+      </div>
+
+      <div style="max-width:720px;margin:0 auto;">
+        <BuildTimeline client:visible />
+      </div>
+    </section>
+
+    <!-- ══ INFORMATION FLOW ═════════════════════════════ -->
+    <section class="cs-section" data-section="flow">
+      <div class="cs-section-header">
+        <span class="cs-section-dot" style="background:var(--cs-orange);"></span>
+        <span class="cs-section-label" style="color:var(--cs-orange);">Information &amp; approvals</span>
+      </div>
+
+      <div style="max-width:720px;margin-bottom:32px;">
+        <h2 class="cs-section-title">How decisions<br/>flowed.</h2>
+        <p style="font-size:15px;line-height:1.7;color:var(--cs-muted);">
+          Every approval went through me. Agents produced; I reviewed and decided. The project-lead made tactical calls; I made strategic ones.
+        </p>
+      </div>
+
+      <div style="max-width:720px;margin:0 auto;">
+        <!-- Flow diagram as styled HTML -->
+        <div style="display:flex;flex-direction:column;gap:4px;">
+          <div style="display:grid;grid-template-columns:140px 24px 1fr;gap:8px;align-items:center;padding:12px 0;">
+            <span style="font-size:13px;font-weight:600;text-align:right;">Sally (me)</span>
+            <span style="text-align:center;color:var(--cs-purple);">&rarr;</span>
+            <span style="font-size:13px;color:var(--cs-muted);">Writes brief, defines team, sets quality bar</span>
+          </div>
+          <div style="display:grid;grid-template-columns:140px 24px 1fr;gap:8px;align-items:center;padding:12px 0;border-top:1px solid var(--cs-border);">
+            <span style="font-size:13px;font-weight:600;text-align:right;">Project Lead</span>
+            <span style="text-align:center;color:var(--cs-pink);">&rarr;</span>
+            <span style="font-size:13px;color:var(--cs-muted);">Assigns tasks, runs gates, resolves agent conflicts, escalates to Sally when needed</span>
+          </div>
+          <div style="display:grid;grid-template-columns:140px 24px 1fr;gap:8px;align-items:center;padding:12px 0;border-top:1px solid var(--cs-border);">
+            <span style="font-size:13px;font-weight:600;text-align:right;">Sally Proxy</span>
+            <span style="text-align:center;color:var(--cs-pink);">&rarr;</span>
+            <span style="font-size:13px;color:var(--cs-muted);">Answers agent questions about Sally&rsquo;s career, tone, intent &mdash; agents never guess</span>
+          </div>
+          <div style="display:grid;grid-template-columns:140px 24px 1fr;gap:8px;align-items:start;padding:12px 0;border-top:1px solid var(--cs-border);">
+            <span style="font-size:13px;font-weight:600;text-align:right;">Execution agents</span>
+            <span style="text-align:center;color:var(--cs-orange);">&rarr;</span>
+            <div style="font-size:13px;color:var(--cs-muted);">
+              <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:2px;">
+                <li>&bull; Architect &mdash; project scaffold</li>
+                <li>&bull; Design System &mdash; visual foundation</li>
+                <li>&bull; Copywriter &mdash; all site text</li>
+                <li>&bull; Builder &mdash; page assembly</li>
+                <li>&bull; Integrator &mdash; copy into pages</li>
+                <li>&bull; QA &mdash; final quality pass</li>
+              </ul>
+            </div>
+          </div>
+          <div style="display:grid;grid-template-columns:140px 24px 1fr;gap:8px;align-items:center;padding:12px 0;border-top:1px solid var(--cs-border);">
+            <span style="font-size:13px;font-weight:600;text-align:right;">Project Lead</span>
+            <span style="text-align:center;color:var(--cs-purple);">&larr;</span>
+            <span style="font-size:13px;color:var(--cs-muted);">Reviews deliverables against brief, passes or sends back</span>
+          </div>
+          <div style="display:grid;grid-template-columns:140px 24px 1fr;gap:8px;align-items:center;padding:12px 0;border-top:1px solid var(--cs-border);">
+            <span style="font-size:13px;font-weight:600;text-align:right;">Sally (me)</span>
+            <span style="text-align:center;color:var(--cs-purple);">&larr;</span>
+            <span style="font-size:13px;color:var(--cs-muted);">Final approval on all copy, visual direction, and framing decisions</span>
+          </div>
+        </div>
+
+        <div style="background:var(--cs-orange-dim);border-left:3px solid var(--cs-orange);border-radius:var(--cs-radius-sm);padding:14px 18px;margin-top:24px;">
+          <p style="font-size:13px;font-weight:600;color:var(--cs-text);margin-bottom:8px;">What only I decided:</p>
+          <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:4px;">
+            <li style="font-size:13px;color:var(--cs-text);padding-left:14px;position:relative;"><span style="position:absolute;left:0;color:var(--cs-orange);">&bull;</span>Voice direction (third &rarr; first person)</li>
+            <li style="font-size:13px;color:var(--cs-text);padding-left:14px;position:relative;"><span style="position:absolute;left:0;color:var(--cs-orange);">&bull;</span>Which skills to keep (22 &rarr; 10)</li>
+            <li style="font-size:13px;color:var(--cs-text);padding-left:14px;position:relative;"><span style="position:absolute;left:0;color:var(--cs-orange);">&bull;</span>Which shipped work to showcase (20 &rarr; 16)</li>
+            <li style="font-size:13px;color:var(--cs-text);padding-left:14px;position:relative;"><span style="position:absolute;left:0;color:var(--cs-orange);">&bull;</span>Visual direction and brand energy</li>
+            <li style="font-size:13px;color:var(--cs-text);padding-left:14px;position:relative;"><span style="position:absolute;left:0;color:var(--cs-orange);">&bull;</span>What can and can&rsquo;t be shared publicly</li>
+            <li style="font-size:13px;color:var(--cs-text);padding-left:14px;position:relative;"><span style="position:absolute;left:0;color:var(--cs-orange);">&bull;</span>Every sentence of copy</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ LEARNINGS ════════════════════════════════════ -->
+    <section class="cs-section" data-section="learnings">
+      <div class="cs-section-header">
+        <span class="cs-section-dot" style="background:var(--cs-yellow);"></span>
+        <span class="cs-section-label" style="color:var(--cs-purple);">What I learned</span>
+      </div>
+
+      <div style="max-width:720px;">
+        <h2 class="cs-section-title">Running a<br/>product org<br/>of AI agents.</h2>
+
+        <div style="display:flex;flex-direction:column;gap:24px;margin-top:32px;">
+          <div>
+            <p style="font-size:16px;font-weight:600;color:var(--cs-text);margin-bottom:8px;">Briefs are the product.</p>
+            <p style="font-size:15px;line-height:1.7;color:var(--cs-muted);">The quality of an agent&rsquo;s output is directly proportional to the specificity of the brief. Vague instructions produce generic work. Detailed briefs with research questions, deliverable formats, quality gates, and anti-patterns was the highest-leverage work in this project.</p>
+          </div>
+          <div>
+            <p style="font-size:16px;font-weight:600;color:var(--cs-text);margin-bottom:8px;">Quality gates prevent compounding errors.</p>
+            <p style="font-size:15px;line-height:1.7;color:var(--cs-muted);">Without gates between waves, downstream agents build on upstream mistakes. The project-lead caught design system issues before the builder started, and copy tone issues before integration. Fixing problems early is cheaper in tokens, too.</p>
+          </div>
+          <div>
+            <p style="font-size:16px;font-weight:600;color:var(--cs-text);margin-bottom:8px;">The proxy pattern eliminates guessing.</p>
+            <p style="font-size:15px;line-height:1.7;color:var(--cs-muted);">A dedicated agent holding all context about me &mdash; career facts, tone, preferences, what I can and can&rsquo;t share &mdash; meant execution agents never had to guess. They asked the proxy, got a grounded answer, and kept building.</p>
+          </div>
+          <div>
+            <p style="font-size:16px;font-weight:600;color:var(--cs-text);margin-bottom:8px;">The human in the loop is the product leader, not the QA.</p>
+            <p style="font-size:15px;line-height:1.7;color:var(--cs-muted);">The most important interventions weren&rsquo;t bug fixes. They were framing decisions: switching to first person, cutting skills, choosing which work to showcase. These are judgement calls that define how the world sees you. They can&rsquo;t be delegated.</p>
+          </div>
+          <div>
+            <p style="font-size:16px;font-weight:600;color:var(--cs-text);margin-bottom:8px;">The same skills that run a product org run an agent team.</p>
+            <p style="font-size:15px;line-height:1.7;color:var(--cs-muted);">Scoping work into clear tasks. Writing briefs that eliminate ambiguity. Setting quality bars. Reviewing outputs against intent. Making priority calls when resources are constrained. Managing an AI agent team is product management &mdash; just with a different kind of team.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ BUILD YOUR OWN CTA ═══════════════════════════ -->
+    <section class="cs-section" data-section="starter" style="text-align:center;">
+      <h2 style="font-family:'Syne',sans-serif;font-size:clamp(22px,3vw,36px);font-weight:600;margin-bottom:16px;">Want to build your own?</h2>
+      <p style="font-size:16px;color:var(--cs-muted);margin-bottom:28px;max-width:500px;margin-left:auto;margin-right:auto;">I&rsquo;ve put together a starter kit with the prompt, the process, and tips for people new to building with AI tools.</p>
+      <a href="/how-it-was-built/starter-kit" class="cs-btn-primary">Get the starter kit &rarr;</a>
+    </section>
+
+    <!-- ══ FOOTER ════════════════════════════════════════ -->
+    <footer class="cs-footer" data-section="footer">
+      <div>
+        <p style="font-family:'Syne',sans-serif;font-size:13px;font-weight:600;color:var(--cs-text);margin-bottom:4px;">Sally Kellaway</p>
+        <p style="font-size:12px;color:var(--cs-muted);">Product Strategy &middot; Built with Astro + AI-assisted agent team &middot; 2026</p>
+      </div>
+      <a href="/" style="font-size:12px;color:var(--cs-muted);text-decoration:none;">&larr; Back to portfolio</a>
+    </footer>
+
+  </div>
+</BaseLayout>

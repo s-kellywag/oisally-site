@@ -1,0 +1,294 @@
+---
+import BaseLayout from "@layouts/BaseLayout.astro";
+import '../../../styles/case-study.css';
+
+import type { StrategicClaim } from "@/types/latam-ai";
+
+import strategicClaims from "@data/latam-ai/strategicClaims.json";
+
+// -- Svelte island imports
+import ClaimList from '../../../components/latam-ai/ClaimList.svelte';
+import MarketCentrepiece from '../../../components/latam-ai/MarketCentrepiece.svelte';
+import LatamHeroes from '../../../components/latam-ai/LatamHeroes.astro';
+import LensContrast from '../../../components/latam-ai/LensContrast.svelte';
+import { FEATURED_CLAIM_IDS } from '../../../lib/latam-ai/featuredClaims';
+import CreatorStack from '../../../components/latam-ai/CreatorStack.astro';
+import '../../../styles/latam-restyle.css';
+import '../../../styles/latam-b.css';
+
+const pageTitle = "The Market Beneath the Model — Sally Kellaway";
+
+const nMoreClaims = (strategicClaims as StrategicClaim[]).filter((c) => !FEATURED_CLAIM_IDS.includes(c.id)).length;
+const moreClaimsLabel = `${nMoreClaims} more claims`;
+const pageDescription = "Consumer and creative AI in Brazil — an interactive case study exploring what a U.S. product lens might miss.";
+---
+
+<BaseLayout title={pageTitle} description={pageDescription} ogImage="/images/og-latam-ai-2026.jpg">
+
+  {/* Type from the home page: Fraunces, with Space Mono for figures only (restyle, Oct 2026) */}
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+
+  <!-- reference only: ?hero=1|2 shows the earlier opening treatments (no on-page control); set before paint -->
+  <script is:inline>
+    (function () { try { var q = new URLSearchParams(location.search), d = document.documentElement;
+      d.classList.add('lx-js'); /* the globe's pinned scrub is only laid out when JS can run it */
+      if (q.get('hero') === '1' || q.get('hero') === '2') d.dataset.hero = q.get('hero');
+      /* the editorial opening's lede reflows when Fraunces arrives; hold it (and what sits under it)
+         until the font is ready (at most 2.5s), so it never visibly jumps. No JS: never held. */
+      if (d.dataset.hero === '2' && document.fonts) { d.classList.add('lx-fonts-pending');
+        var done = function () { d.classList.remove('lx-fonts-pending'); };
+        addEventListener('load', function () { Promise.all([document.fonts.load('300 18px Fraunces'), document.fonts.load('italic 300 18px Fraunces')]).then(function () { return document.fonts.ready; }).then(done, done); });
+        setTimeout(done, 2500); } } catch (e) {} })();
+  </script>
+
+  <div class="cs-page lx">
+
+    <!-- ══ OPENING: full-screen, the study's 72 dots settling beneath the title ══ -->
+    <LatamHeroes scrollTo="orientation" />
+
+    <!-- ══ THE RECORD: what the old hero carried, as home-style chips ══ -->
+    <section class="lx-record" id="record" data-section="record">
+      <dl class="lx-facts">
+        <div class="lx-fact"><dt>Lens</dt><dd>Consumer &amp; Creative AI</dd></div>
+        <div class="lx-fact"><dt>Market</dt><dd>Brazil, with U.S. as comparison</dd></div>
+        <div class="lx-fact"><dt>Status</dt><dd>Active research &middot; 2026</dd></div>
+        <div class="lx-fact"><dt>Format</dt><dd>Guided case study + explorer</dd></div>
+      </dl>
+      <div class="lx-actions">
+        <span class="lx-live">Live research &middot; Still evolving</span>
+        <a href="#orientation" class="cs-btn-primary">Start reading</a>
+        <a href="#explorer" class="cs-btn-ghost">
+          Jump to explorer
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+            <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+    </section>
+
+
+    <!-- ══ ORIENTATION ════════════════════════════════════ -->
+    <section class="cs-orientation lb-sec" id="orientation" data-section="orientation">
+      <div class="lb-narrow">
+        <div class="cs-orientation-label">Why this project</div>
+        <h2 class="lb-thesis">I arrived with a U.S.&nbsp;lens.<br/>Brazil complicated it.</h2>
+        <p class="lb-lede">
+          I came to this project with a broad question: what does the AI landscape for creative industries look like in Brazil?
+          Not a thesis. Not a target segment. I&rsquo;m interested in the tools that help creative people do their jobs &mdash;
+          and I wanted to map what that looked like here, on Brazil&rsquo;s own terms.
+        </p>
+        <details class="lb-more">
+          <summary data-proposed="ui-label">Read more</summary>
+          <p>
+            The creator segment wasn&rsquo;t my starting point. It became my focal point as the research developed.
+            The patterns kept pointing to the same place: a large, commercially active group doing creative work for a living.
+            <strong>They were systematically underserved by the tools being built for them.</strong>
+            The creator operations question turned out to be more structurally interesting than anything else I found.
+          </p>
+          <p>This is that research, and my analysis of the product opportunities in this space.</p>
+        </details>
+        <ol class="lb-contents" data-proposed="cut-tags">
+          <li><span class="lx-mono">01</span>Why consumer and creative AI are the chosen lens</li>
+          <li><span class="lx-mono">02</span>How Brazil complicates U.S.-formed product assumptions</li>
+          <li><span class="lx-mono">03</span>Why the strongest opportunities may sit beneath content generation</li>
+          <li><span class="lx-mono">04</span>How creator operations, rights, monetisation, and platforms shape the market</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ══ THE U.S. LENS ═════════════════════════════════ -->
+    <section class="cs-section lb-sec" id="us-lens" data-section="us-lens">
+      <div class="lb-narrow">
+        <div class="cs-section-header">
+          <span class="cs-section-dot" style="background:var(--cs-purple);"></span>
+          <span class="cs-section-label" style="color:var(--cs-purple);">The U.S. Lens</span>
+        </div>
+        <h2 class="lb-thesis">What I assumed before I looked.</h2>
+        <blockquote class="lb-quote">
+          <p>&ldquo;I came in thinking creator AI was primarily about <strong>content generation</strong>. The more I looked, the more I suspected the real product opportunity sat one layer deeper &mdash; in how creators capture value, protect their work, and participate economically in the first place.&rdquo;</p>
+          <footer>&mdash; Sally Kellaway</footer>
+        </blockquote>
+        <p class="lb-note">These are the product frameworks I arrived with &mdash; formed in U.S. contexts, mostly valid there. Each one deserves a harder look when applied to Brazil.</p>
+      </div>
+      <LensContrast client:visible />
+      <!-- the ledger above makes the argument; the full eighteen are one click away -->
+      <details class="lb-more lb-all">
+        <summary data-proposed="ui-label-all">All 18 assumptions</summary>
+        <div id="lx-assumptions"></div>
+      </details>
+    </section>
+
+    <!-- ══ THE MARKET BENEATH THE MODEL ══════════════════ -->
+    <section class="cs-section lb-sec" id="market" data-section="market-beneath">
+      <div class="lb-narrow">
+        <div class="cs-section-header">
+          <span class="cs-section-dot" style="background:var(--cs-pink);"></span>
+          <span class="cs-section-label" style="color:var(--cs-pink);">The Market Beneath the Model</span>
+        </div>
+        <h2 class="lb-thesis">Same surface.<br/>Different infrastructure.</h2>
+        <p class="lb-lede">Brazil and the U.S. both have massive creator economies. But the infrastructure beneath them &mdash; how money moves, how rights work, how platforms are used, how trust is built &mdash; is structurally different. These differences aren&rsquo;t edge cases. They reshape what products are needed.</p>
+      </div>
+
+      <!-- one visual system: the stack, its two figures and the break between every piece -->
+      <CreatorStack />
+
+      <div class="lb-narrow lb-after">
+        <p class="lb-lede">The market isn&rsquo;t empty. It&rsquo;s fragmented and under-integrated. That&rsquo;s a different kind of opportunity.</p>
+        <details class="lb-more">
+          <summary data-proposed="ui-label">Read more</summary>
+          <h3>What a creator economy needs to function</h3>
+          <p>Creators run small businesses. Those businesses need: a way to get paid, a way to invoice formally, a way to manage contracts and brand relationships, a way to comply with local tax and rights law, a way to measure performance across all income channels, and a way to deliver products to customers.</p>
+          <p>Global tooling has built solutions for all of these. But the solutions are built for U.S. and Western European business and legal infrastructure.</p>
+          <h3>The infrastructure gap</h3>
+          <p>The typical mid-tier creator in Brazil runs something like this: WhatsApp for community management and customer service. Instagram DMs for brand deal negotiation. Google Forms for course enrolment. Pix for payment. Hotmart or Kiwify for delivery (of digital products). Each piece works. Nothing connects. The manual work of bridging them is done by humans &mdash; invisible in platform dashboards and invisible to brand partners trying to value creators.</p>
+          <p>The tools built globally to solve this &mdash; Bonsai for contracts and invoices, Karat for creator banking, Beacons for brand deal management &mdash; have zero Brazil presence. No BRL pricing. No Pix integration. No nota fiscal support. They are built for legal and payment infrastructure that doesn&rsquo;t map to Brazil.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- ══ WHO IS IN THIS CASE STUDY ═══════════════════ -->
+    <section class="cs-section lb-sec" id="who" data-section="who">
+      <div class="lb-narrow">
+        <div class="cs-section-header">
+          <span class="cs-section-dot" style="background:var(--cs-orange);"></span>
+          <span class="cs-section-label" style="color:var(--cs-orange);">Who is in this case study</span>
+        </div>
+        <h2 class="lb-thesis">The creators and their working reality.</h2>
+        <p class="lb-lede">This research centres on a specific kind of professional: someone doing creative work for a living in Brazil, who has built a direct audience and is trying to run that activity as a business.</p>
+        <details class="lb-more">
+          <summary data-proposed="ui-label">Read more</summary>
+          <p>This is not the top 0.1% of creators with management teams. It&rsquo;s the Instagram creator with 50,000 followers, a Hotmart course, and a WhatsApp community of paying subscribers. The professional musician navigating ECAD royalties and booking shows without a label. The illustrator who uses GenAI to generate logos for SMB clients, but is uncertain what it means for her own creative work.</p>
+          <p>For these people, &ldquo;back office&rdquo; is specific. It means tracking which of yesterday&rsquo;s forty WhatsApp messages was a brand inquiry versus a customer service question. Issuing a nota fiscal for a brand deal when the invoicing system doesn&rsquo;t recognise digital content creation as a valid business category. Reconciling three weeks of Pix payments &mdash; some from course sales, some from a fan subscription, one from a brand deal &mdash; none of which appear in any platform dashboard.</p>
+        </details>
+
+      </div>
+      <!-- visual: five streams, one conclusion -->
+      <div class="lb-verts lb-plane">
+        <h3 class="lb-verts-h">Five independent research streams reached the same conclusion.</h3>
+        <ol class="lb-vgrid">
+          <li><span class="lx-mono">01</span><b>Brazil&rsquo;s creative economy</b><p>The <em>economia criativa</em> is institutionally distinct from the creator economy. MinC, FIRJAN, and ECAD operate in a different register than IAB Brasil, Hotmart, and the influencer industry.</p></li>
+          <li><span class="lx-mono">02</span><b>Consumer and creator AI products</b><p>Content generation is already addressed. The unaddressed layer is operational. Analytics tools miss off-platform Pix income entirely.</p></li>
+          <li><span class="lx-mono">03</span><b>Policy, rights, and legal</b><p>Brazil has no fair use equivalent. MEI excludes most cultural producers. Moral rights are inalienable. These are architectural constraints, not edge cases.</p></li>
+          <li><span class="lx-mono">04</span><b>Digital behaviour and platforms</b><p>Brazil is a four-platform short-video market. Pix processes R$24.9T annually but isn&rsquo;t a proven SaaS subscription rail.</p></li>
+          <li><span class="lx-mono">05</span><b>Creator ops market landscape</b><p>Every sub-segment has at least one partial solution &mdash; and none connect. No creator-specific nota fiscal tool exists. The market is fragmented and under-integrated, not empty.</p></li>
+        </ol>
+        <svg class="lb-merge" viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M10 0 L50 38 M30 0 L50 38 M50 0 L50 38 M70 0 L50 38 M90 0 L50 38" />
+        </svg>
+        <span class="lb-merge-dot" aria-hidden="true"></span>
+      </div>
+      <div class="lb-narrow">
+        <p class="lb-body">The operations gap is real, it is specifically Brazilian, and it is the most underserved layer in the creator tools market. Cross-agent convergence is the strongest evidentiary signal available before qualitative creator interviews have been conducted.</p>
+      </div>
+    </section>
+
+    <!-- ══ STRATEGIC POV ═════════════════════════════════ -->
+    <section class="cs-section lb-sec" id="pov" data-section="strategic-pov">
+      <div class="lb-narrow">
+        <div class="cs-section-header">
+          <span class="cs-section-dot" style="background:var(--cs-purple);"></span>
+          <span class="cs-section-label" style="color:var(--cs-purple);">Strategic POV</span>
+        </div>
+        <h2 class="lb-thesis">What I now believe.</h2>
+        <p class="lb-pull lb-pull-lg">The most valuable AI opportunity in Brazilian creator tools is not content generation. It&rsquo;s operations.</p>
+        <p class="lb-lede">Brazilian creators already have CapCut, Canva, and ChatGPT. What isn&rsquo;t served is the business running underneath the content: tax compliance, rights management, revenue visibility across platform and off-platform income, and brand deal infrastructure built for creators rather than brands.</p>
+        <p class="lb-note">These aren&rsquo;t conclusions. They&rsquo;re strong working hypotheses &mdash; formed from evidence, still open to challenge. Each one has an evidence grade, a confidence level, and an explicit statement of what would change my mind.</p>
+        <details class="lb-more">
+          <summary data-proposed="ui-label">Read more</summary>
+          <p>I&rsquo;ve structured the evidence into eleven claims. Each has a confidence level, a source basis, and a statement of what would change my mind. Intellectual honesty is a product skill I believe is extremely important. The confidence levels are honest, not aspirational.</p>
+        </details>
+        <ClaimList client:visible claims={strategicClaims as StrategicClaim[]} featuredIds={FEATURED_CLAIM_IDS} moreLabel={moreClaimsLabel} />
+      </div>
+    </section>
+
+    <!-- ══ EXPLORER ══════════════════════════════════════ -->
+    <section class="cs-section lb-sec lb-sec-tight" id="explorer" data-section="explorer">
+      <div class="lb-narrow">
+        <div class="cs-section-header">
+          <span class="cs-section-dot" style="background:var(--cs-pink);"></span>
+          <span class="cs-section-label" style="color:var(--cs-pink);">Explorer</span>
+        </div>
+        <h2 class="lb-thesis">The underlying evidence.</h2>
+        <p class="lb-lede">This is the raw material &mdash; the observations, tensions, and questions that informed the claims above. Still growing.</p>
+        <div class="lb-figs lb-figs-3 lb-figs-pair">
+          <figure><p class="lb-fig lx-mono">381</p><figcaption>Structured Records</figcaption></figure>
+          <figure><p class="lb-fig lx-mono">6</p><figcaption>Documented gaps</figcaption></figure>
+        </div>
+        <p class="lb-note">The full dataset &mdash; 381 records across tools, platforms, policies, creator workflows, ecosystem nodes, and strategic claims &mdash; is available here. Filter by theme or type.</p>
+      </div>
+    </section>
+
+    <!-- ══ CENTREPIECE: map → stack → explorer. Version B teaches each
+         encoding inside the step that introduces it (no legend panel
+         during the story), clusters the Global dots under their label,
+         and moves every dot to the stack in one ordered flight. -->
+    <MarketCentrepiece client:visible={{ rootMargin: '100%' }} />
+
+    <!-- ══ RESEARCH LOG ══════════════════════════════════ -->
+    <section class="cs-section lb-sec" id="research-log" data-section="research-log">
+      <div class="lb-narrow">
+        <div class="cs-section-header">
+          <span class="cs-section-dot" style="background:var(--cs-muted);"></span>
+          <span class="cs-section-label" style="color:var(--cs-muted);">Research Log</span>
+        </div>
+        <h2 class="lb-thesis">How the research was built.</h2>
+        <p class="lb-lede">Five research agents built 381 records across ten JSON files. I synthesized them into claims, resolved contradictions where the evidence allowed, and held the rest as open questions. Six claims remain at medium confidence, pending creator interviews that were designed but not yet conducted.</p>
+        <details class="lb-more">
+          <summary data-proposed="ui-label">Read more</summary>
+          <p>The field notes document the hypothesis shifts, the contradictions I couldn&rsquo;t resolve, and the places where the research hit a limit. Intellectual honesty is a product skill I believe is extremely important. The open questions are here because the case study is stronger for acknowledging them &mdash; we&rsquo;ll know the claims that are solid are actually solid.</p>
+        </details>
+        <p><a href="/projects/latam-ai/how-it-was-made" class="cs-btn-ghost lx-inline-btn">How this case study was made &rarr;</a></p>
+      </div>
+    </section>
+
+    <!-- ══ CLOSING ═══════════════════════════════════════ -->
+    <section class="cs-section lb-sec" id="closing" data-section="closing">
+      <div class="lb-narrow">
+        <h2 class="lb-thesis">Three things I&rsquo;ll carry into my next product role.</h2>
+        <ol class="lb-three">
+          <li><span class="lx-mono">01</span><p><strong>First:</strong> &ldquo;localisation&rdquo; is a default, but misleading frame. Brazil is not a localisation project for U.S. AI tools &mdash; it&rsquo;s a different product problem. Consumer behaviour differences (Pix payment habits, WhatsApp-first communication, platform fragmentation), combined with categorical differences in business and legal infrastructure, require different architectural choices from the start.</p></li>
+          <li><span class="lx-mono">02</span><p><strong>Second:</strong> the creator economy and the creative economy are not the same thing &mdash; globally or in Brazil. But in Brazil, the distinction carries institutional weight. The two worlds have separate infrastructure &mdash; MinC/FIRJAN/ECAD on one side, IAB Brasil/Hotmart/the influencer industry on the other &mdash; and products that straddle both without choosing will struggle in either.</p></li>
+          <li><span class="lx-mono">03</span><p><strong>Third:</strong> the back-office of the creator business is the largest unaddressed opportunity I found. Not because no one has seen it &mdash; but because building it requires deep integration with infrastructure that global tools have no incentive to build.</p></li>
+        </ol>
+        <p class="lb-cta"><a href="/#contact" class="cs-btn-primary">Let&rsquo;s talk</a></p>
+      </div>
+    </section>
+
+    <!-- ══ FOOTER ════════════════════════════════════════ -->
+    <footer class="cs-footer" data-section="footer">
+      <div>
+        <p style="font-size:13px;font-weight:600;color:var(--cs-text);margin-bottom:4px;">Sally Kellaway</p>
+        <p style="font-size:12px;color:var(--cs-muted);">Product Strategy &middot; Consumer &amp; Creative AI &middot; Brazil &middot; 2025&ndash;26</p>
+      </div>
+      <p style="font-size:12px;color:var(--cs-muted);font-style:italic;">Live research. Still evolving.</p>
+    </footer>
+
+  </div>
+</BaseLayout>
+
+<script>
+  // The eighteen assumptions sit behind a closed disclosure. Their code, data and markup are not in the
+  // page: they are fetched and mounted about a viewport before the disclosure is reached (or the moment it
+  // is opened, whichever comes first), so opening it never waits and nothing above it moves.
+  const host = document.getElementById('lx-assumptions');
+  const details = host?.closest('details');
+  if (host && details) {
+    let started = false;
+    const start = async () => {
+      if (started) return;
+      started = true;
+      io.disconnect();
+      const [{ mount }, list, data] = await Promise.all([
+        import('svelte'),
+        import('../../../components/latam-ai/AssumptionList.svelte'),
+        import('../../../data/latam-ai/assumptions.json'),
+      ]);
+      mount(list.default, { target: host, props: { assumptions: (data as any).default ?? data } });
+    };
+    const io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) start(); }, { rootMargin: '100% 0px' });
+    io.observe(details);
+    details.addEventListener('toggle', start, { once: true });
+  }
+</script>

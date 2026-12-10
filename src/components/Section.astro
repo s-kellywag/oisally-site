@@ -1,0 +1,23 @@
+---
+interface Props {
+  id?: string;
+  bg?: 'surface' | 'raised' | 'white' | 'purple';
+  class?: string;
+}
+
+const { id, bg = 'surface', class: className = '' } = Astro.props;
+
+const bgClasses: Record<string, string> = {
+  surface: 'bg-surface',
+  raised: 'bg-surface-raised',
+  white: 'bg-white',
+  purple: 'bg-purple-500 text-white',
+};
+---
+
+<section
+  id={id}
+  class:list={['w-full py-section-y', bgClasses[bg], className]}
+>
+  <slot />
+</section>

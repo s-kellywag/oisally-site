@@ -1,0 +1,240 @@
+[
+  {
+    "id": "pix-bypasses-platform-economics",
+    "claim": "The Pix-plus-WhatsApp stack has created a direct creator-to-fan monetisation layer in Brazil that structurally bypasses platform economics — and any product that ignores it will misread the market.",
+    "evidence": "Pix processes billions of transactions monthly at zero cost to individuals, enabling creators to collect direct fan payments with no intermediary fee. WhatsApp's 147+ million Brazilian users make it a viable distribution channel alongside traditional social platforms. Brazilian creators already run paid communities via WhatsApp with Pix QR codes, operating subscription businesses entirely outside platform ecosystems. This combination has no structural equivalent in the U.S. market.",
+    "productImplication": "Creator monetisation products entering Brazil should treat Pix as a native payment layer and WhatsApp as a first-class distribution channel; products designed solely around platform ad revenue or app-store subscriptions will address only a portion of Brazilian creator revenue.",
+    "relatedAssumptions": [
+      "pix-monetization-assumption",
+      "whatsapp-distribution-assumption"
+    ],
+    "relatedNodes": [
+      "pix-payment-system",
+      "whatsapp-business-br"
+    ],
+    "confidenceLevel": "high",
+    "sourceIds": [
+      "bcb-pix-report-2024",
+      "datareportal-brazil-2025"
+    ],
+    "whatWouldChangeThis": "If independent research showed that the majority of Brazilian creator revenue actually flows through traditional platform monetisation (YouTube AdSense, Spotify streams, TikTok creator fund) rather than direct Pix payments, this claim would need significant revision."
+  },
+  {
+    "id": "localization-not-translation",
+    "claim": "The opportunity in Brazilian AI tools for creators is not localising existing U.S. products — it is building natively for Brazilian creative genres, informal business models, and Pix-based monetisation, which requires fundamentally different product decisions.",
+    "evidence": "AI models trained primarily on English-language and Western creative data produce outputs in Brazilian Portuguese that are grammatically awkward and culturally incongruent. Brazil's dominant music genres (sertanejo, funk carioca, forró, pagode, axé) have distinct harmonic, rhythmic, and production conventions underrepresented in current AI music training data. Dollar-denominated SaaS pricing creates structural access barriers for the majority of Brazilian creators. Hotmart's success demonstrates that Brazilian-native product design — built for Pix, boleto, parcelamento, MEI-level creators — can achieve global scale.",
+    "productImplication": "Teams building AI creative tools for Brazil should invest in Portuguese-native training data, Brazilian-genre-specific fine-tuning, and informal-creator-native onboarding flows rather than treating Brazil as a translation project for existing English-language products.",
+    "relatedAssumptions": [
+      "ai-tool-access-assumption"
+    ],
+    "relatedNodes": [
+      "portuguese-ai-gap",
+      "canva-brazil"
+    ],
+    "confidenceLevel": "medium",
+    "sourceIds": [
+      "datareportal-brazil-2025",
+      "distrito-radar-2025"
+    ],
+    "whatWouldChangeThis": "If a localised version of a U.S. AI creative tool (e.g., Canva AI, Adobe Firefly) achieved dominant market share among Brazilian creators at Brazilian price points with only translation-level adaptation, that would suggest the localisation-vs-native-build distinction matters less than assumed."
+  },
+  {
+    "id": "informal-sector-is-tam",
+    "claim": "The real total addressable market for creator tools in Brazil is the informal creative economy — not the small formal sector — and products designed only for registered businesses will systematically underserve it.",
+    "evidence": "FGV research indicates that the majority of Brazilian creative workers operate without formal business registration (CNPJ). The informal creative sector includes musicians, illustrators, video creators, and social media producers who collectively generate substantial economic activity that does not appear in formal employment statistics. Hotmart's design for individual-tax-ID-only users and Pix-native checkout — rather than requiring business registration — contributed to its growth to 35+ million users.",
+    "productImplication": "Creator tools must design for individual-tax-ID-only onboarding as a baseline, with formalisation as an optional upgrade path — not a prerequisite for access. Products requiring CNPJ, formal business banking, or W-9-equivalent documentation will exclude the majority of the market.",
+    "relatedAssumptions": [
+      "creator-professionalization-assumption"
+    ],
+    "relatedNodes": [
+      "hotmart",
+      "pix-payment-system"
+    ],
+    "confidenceLevel": "high",
+    "sourceIds": [
+      "fgv-economia-criativa-2023",
+      "bcb-pix-report-2024"
+    ],
+    "whatWouldChangeThis": "If Brazilian government formalisation programs (MEI expansion, digital nomad visa) drove rapid adoption of formal business structures among creators, shifting the majority from informal to registered businesses, the product design implications would change significantly."
+  },
+  {
+    "id": "dignity-over-copyright",
+    "claim": "Brazilian creative workers are resisting AI on grounds of dignity and economic inclusion — not copyright law — and that distinction demands different product responses than U.S. legal debates suggest.",
+    "evidence": "The 'Dublagem Viva' manifesto states explicitly: 'our interest is not to prohibit any technological evolution; we just want to ensure that what is merely a creative tool is not mistaken for our creator.' Brazil's AI bill (PL 2338/2023) grounds obligations in fundamental human rights provisions in Brazil's Constitution, not primarily in IP frameworks. The CONAR Elis Regina case turned on respect for a deceased person's image and confusion of reality — not copyright infringement. The April 2024 open letter from 26 organisations demanded: authorization, remuneration, and transparency — in that order.",
+    "productImplication": "Products built around U.S. legal compliance frames (fair use, DMCA safe harbors) will miss the Brazilian market's actual cultural expectations. Products that lead with consent mechanics, attribution visibility, and revenue sharing — not just legal compliance — will find structural cultural tailwind.",
+    "relatedAssumptions": [],
+    "relatedNodes": [
+      "dublagem-viva-movement",
+      "conar-brazil",
+      "toda-criacao-campaign",
+      "pl-2338-2023-ai-bill"
+    ],
+    "confidenceLevel": "medium",
+    "sourceIds": [
+      "dublagem-viva-ids-2024",
+      "conar-elis-regina-case",
+      "cisac-brazil-coalition-2024",
+      "data-privacy-brasil-analysis"
+    ],
+    "whatWouldChangeThis": "Evidence that Brazilian creators' primary concerns are actually about royalty percentages and contract terms rather than identity, dignity, and recognition. A survey showing Brazilian creators rate 'getting paid fairly' significantly higher than 'being credited' as their AI concern would weaken this claim."
+  },
+  {
+    "id": "mei-exclusion-product-constraint",
+    "claim": "Brazil's dominant small-business formalisation vehicle (MEI) legally excludes most musicians, composers, and cultural producers — the core users of AI creative tools — making it a concrete product design constraint, not a policy footnote.",
+    "evidence": "MEI excludes intellectual activities under Lei Complementar 128/2008, explicitly affecting composers, musicians performing under union agreements, most cultural event producers, and fine artists. Design is partially eligible: non-intellectual graphic and commercial design can use MEI; UX/product design typically cannot. IBGE 2022: 1.4M MEI registrants in the cultural sector, but the 44.9% concentration in design/creative services suggests most cultural-sector MEIs are in design — not in music or audiovisual, precisely the sectors with the most AI exposure. The autônomo structure requires RPA or NFS-e invoices, INSS contributions of ~20% of gross (vs. MEI's fixed R$60/month), and more complex record-keeping.",
+    "productImplication": "Any AI product with workflow components (invoicing, contracts, tax, payment processing) targeting Brazilian creative professionals must support both MEI and autônomo formats natively. Building MEI-only is building for designers and some game developers — not for musicians, voice actors, or most audiovisual professionals.",
+    "relatedAssumptions": [],
+    "relatedNodes": [
+      "digital-content-creation-brazil",
+      "music-sector-brazil",
+      "hotmart-platform"
+    ],
+    "confidenceLevel": "high",
+    "sourceIds": [
+      "ibge-mei-cultural-2022",
+      "firjan-mapeamento-2025",
+      "fgv-hotmart-creator-study-2024"
+    ],
+    "whatWouldChangeThis": "Legislative changes to MEI eligibility that extend coverage to intellectual activities. Or evidence that the affected population predominantly uses informal invoicing rather than either MEI or autônomo — in which case the formal structure is less relevant as a product constraint."
+  },
+  {
+    "id": "music-arc-repeating-in-audiovisual-advertising",
+    "claim": "Music is not a preview of what will happen in Brazilian creative AI — it is the completed first chapter. The same arc (adoption → viral AI content → organised resistance → legislative action) is now beginning in audiovisual and advertising.",
+    "evidence": "Music completed the full arc: Music.AI/Moises reached 70M users; 'Sina de Ofélia' went viral and was pulled in 48 hours; 'Toda criação tem dono' campaign led to copyright provisions in PL 2338/2023, passed by Senate Dec 2024. Audiovisual is at the organised-resistance phase: 'Dublagem Viva' (nearly 100,000 signatures, Ministry endorsement) maps to music's 2024 resistance phase; streaming quota bill (passed Chamber Nov 2025) maps to legislative action. Advertising: CONAR Elis Regina case (2023) is the first AI ethics ruling; CADE Google AI Overviews probe (April 2026) is the antitrust escalation. Publishing: Folha v. OpenAI (filed Aug 2025, settled May 2026) was Brazil's most advanced AI litigation.",
+    "productImplication": "For AI product builders: the legal and cultural environment in audiovisual and advertising is currently at the organised-resistance phase. Companies entering these sectors have 12–18 months to establish themselves before regulatory requirements crystallise. First movers who establish ethical frameworks proactively will have a structural advantage.",
+    "relatedAssumptions": [],
+    "relatedNodes": [
+      "music-ai-moises",
+      "toda-criacao-campaign",
+      "dublagem-viva-movement",
+      "pl-2338-2023-ai-bill",
+      "folha-openai-case-2024",
+      "conar-brazil"
+    ],
+    "confidenceLevel": "medium",
+    "sourceIds": [
+      "music-ai-series-a-2025",
+      "cisac-senate-approval",
+      "dublagem-viva-ids-2024",
+      "conar-elis-regina-case",
+      "folha-openai-daniel-law",
+      "cade-google-probe-2026",
+      "folha-openai-settlement-poder360-2026"
+    ],
+    "whatWouldChangeThis": "Evidence that the audiovisual or advertising AI discourse does not escalate to legislative action — for example, if PL 2338/2023 is substantially weakened in the Chamber and the audiovisual sector does not re-organise around sector-specific legislation. Or evidence that the Brazilian AI tools market is too small to attract the investment needed to drive the adoption phase forward."
+  },
+  {
+    "id": "two-institutional-worlds",
+    "claim": "In Brazil, the economia criativa (MinC, FIRJAN, ECAD) and the creator economy (IAB Brasil, Hotmart, influencer industry) are parallel institutional universes — and AI products that straddle both without a clear identity will struggle to find traction in either.",
+    "evidence": "MinC's 'Brasil Criativo' national policy framework (15 guidelines, August 2024) does not address digital content creators or influencers — its focus is cultural production and the 13-segment FIRJAN taxonomy. IAB Brasil identified the creator economy as its 2024 strategic focus, citing USD $300B global market, with no connection to MinC's work. FGV's creator economy research is commissioned by Hotmart, entirely outside the traditional creative economy academic ecosystem. PL 3444/2023 (digital content creator profession) is proceeding independently of PL 2338/2023 (AI regulation) — different bills, different committees, different coalitions.",
+    "productImplication": "An AI music tool should cultivate ECAD, UBC, Pro-Música Brasil, and MinC relationships and frame value in economia criativa terms. An AI content creation tool for influencers should cultivate IAB Brasil, Hotmart, and CONAR relationships. A product serving both simultaneously, without a clear institutional identity, will find it hard to win champions in either world.",
+    "relatedAssumptions": [],
+    "relatedNodes": [
+      "minc-brasil-criativo",
+      "firjan-creative-mapping",
+      "hotmart-platform",
+      "ecad-brazil"
+    ],
+    "confidenceLevel": "high",
+    "sourceIds": [
+      "minc-brasil-criativo-2024",
+      "fgv-hotmart-creator-study-2024",
+      "cisac-brazil-coalition-2024",
+      "firjan-mapeamento-2025"
+    ],
+    "whatWouldChangeThis": "Evidence that the two worlds are converging — for example, if MinC launched a program specifically for digital content creators, or if IAB Brasil began engaging with ECAD on streaming creator rights. As of April 2026, this convergence has not been observed."
+  },
+  {
+    "id": "brazil-not-us-defaults",
+    "claim": "U.S.-built AI products that assume English-first interfaces, ASCAP/BMI rights structures, LLC/1099 tax workflows, Amazon retail media dominance, and SAG-AFTRA labour frameworks will face compounding friction in Brazil — not because Brazil is behind, but because Brazil's AI adoption is proceeding on a structurally different foundation.",
+    "evidence": "Brazil leads the three Latin American markets in Salesforce's 2025 Global AI Readiness Index. IBGE: AI adoption in Brazilian businesses jumped from 16.9% (2022) to 41.9% (2024). Music.AI/Moises — 70M global users, $50.2M raised — was founded in João Pessoa, Paraíba, not a coastal tech hub. Kwai (60M MAU) has no U.S. equivalent. Hotmart ($10B GMV) is not Gumroad. Mercado Livre is not Amazon. ECAD is not ASCAP. MEI is not an LLC. PL 2338/2023 is stricter than EU AI Act on training data.",
+    "productImplication": "The structural differences are not gaps to be closed in a localisation sprint. They are architectural differences requiring deliberate product choices from the start: Brazilian Portuguese NLP with cultural competency; Kwai API integration; MEI + autônomo invoice support; ECAD-compatible licensing; CONAR-compliant consent flows. Products built with these as first-class constraints will be structurally harder to displace.",
+    "relatedAssumptions": [],
+    "relatedNodes": [
+      "portuguese-ai-gap",
+      "kwai-brazil",
+      "hotmart",
+      "ecad-institution",
+      "pl-2338-ai-regulation"
+    ],
+    "confidenceLevel": "high",
+    "sourceIds": [
+      "firjan-mapeamento-2025",
+      "music-ai-series-a-2025",
+      "caixin-kwai-brazil-2025",
+      "cenp-kantar-2024",
+      "cisac-senate-approval",
+      "data-privacy-brasil-analysis",
+      "hotmart-10b-press-release",
+      "salesforce-ai-readiness-2025"
+    ],
+    "whatWouldChangeThis": "Evidence of successful U.S.-built AI creative tools with dominant market share in Brazil achieved without Brazil-specific adaptation. Or evidence that Brazilian creators are adopting U.S.-built tools at comparable rates to U.S. creators, suggesting structural differences are less commercially significant than hypothesized."
+  },
+  {
+    "id": "brazil-creator-ops-not-content-gen",
+    "claim": "The most valuable AI product opportunity for Brazilian creators is not content generation — it is creator operations: tax compliance, rights management, and unified revenue intelligence across platform and off-platform income streams.",
+    "evidence": "Brazilian creators face a uniquely complex operational environment: a 2025 tax reform with creator-specific implications, a mandatory ECAD rights layer with no U.S. equivalent, and a large portion of revenue flowing through WhatsApp-Pix channels that are invisible to every existing analytics tool. Meanwhile, content generation (ChatGPT, Canva, CapCut) is already commoditized and competitive. The unaddressed gap is operational infrastructure — the back-office of the creator business — where no current tool is built for Brazilian regulatory and payment realities.",
+    "productImplication": "A Brazilian creator operations platform that integrates MEI/CNPJ tax automation, ECAD royalty tracking, Pix income ingestion via Open Finance, and multi-platform revenue reconciliation would have a defensible moat against U.S. tools that cannot replicate Brazil-specific compliance features.",
+    "relatedAssumptions": [
+      "creator-tool-digital-business-assumption",
+      "saas-subscription-pricing-assumption",
+      "music-rights-management-assumption"
+    ],
+    "relatedNodes": [
+      "brazil-creator-tax-ops-gap",
+      "whatsapp-analytics-blind-spot",
+      "open-finance-creator-opportunity",
+      "ecad-ai-rights-gap"
+    ],
+    "confidenceLevel": "medium",
+    "sourceIds": [
+      "02-molina-creator-tax-reform-2025",
+      "02-fgv-creator-economy-2024",
+      "02-ids-ecad-ai-ruling-2025",
+      "02-communipass-whatsapp-monetization-2026"
+    ],
+    "whatWouldChangeThis": "Evidence that a significant portion of Brazilian creators are already served by existing tools (e.g., a Brazilian accounting SaaS with high creator adoption), or that content generation tools have begun addressing Brazilian genre/language gaps faster than the operations gap."
+  },
+  {
+    "id": "genre-native-ai-music-first-mover",
+    "claim": "The first AI music production tool trained specifically on Brazilian genre data — funk carioca, sertanejo, and forró — will have a durable first-mover advantage in the world's fastest-growing top-10 recorded music market.",
+    "evidence": "Brazil is the ninth-largest recorded music market globally and grew 21.7% in 2024 — the fastest growth of any country in the top 10. Brazilian funk was the fastest-growing genre on Spotify worldwide (+36% in 2024). Independent artists account for 70%+ of Spotify royalties paid to Brazilian artists. Yet no current AI music tool — Suno, Udio, ElevenLabs Music — produces genre-correct output in baile funk, sertanejo, or forró. The training data deficit is structural and cannot be solved by prompt engineering; it requires deliberate data acquisition.",
+    "productImplication": "Investment in Brazilian music genre training data is the technical moat; the product moat comes from first-mover relationships with independent Brazilian producers who become power users and advocates before U.S.-based tools address the gap.",
+    "relatedAssumptions": [
+      "ai-music-genre-neutrality-assumption"
+    ],
+    "relatedNodes": [
+      "brazilian-funk-ai-music-opportunity",
+      "suno-ai-music"
+    ],
+    "confidenceLevel": "medium",
+    "sourceIds": [
+      "02-spotify-brazil-loud-clear-2025",
+      "02-routenote-brazil-spotify-2025",
+      "02-royaltyexchange-brazil-music-2024"
+    ],
+    "whatWouldChangeThis": "A major AI music lab (Suno, Udio, Google MusicLM) releasing a Brazil-specific model trained on licensed Brazilian genre data, or evidence that Brazilian producers do not actually want AI assistance in their production workflows (possible given genre authenticity norms in funk and sertanejo communities)."
+  },
+  {
+    "id": "whatsapp-pix-invisible-economy",
+    "claim": "Brazil has a substantial creator revenue economy that is structurally invisible to global creator analytics, brand partnerships, and valuation frameworks — because it flows through WhatsApp and Pix rather than platform APIs.",
+    "evidence": "WhatsApp reaches 147+ million Brazilians at near-total adult population coverage. Brazilian creators routinely use Pix-paid WhatsApp communities as a primary monetization channel, with vendor-reported message open rates far above those of email. These transactions generate no platform-reportable data, meaning a creator's true revenue may be 2-4x what platform dashboards show. Brazil's Open Finance framework creates a legal and technical pathway to make this invisible income visible through bank transaction APIs — a capability that does not exist in the U.S. context.",
+    "productImplication": "Brand partners systematically undervalue Brazilian creators by evaluating only platform-visible metrics; a creator analytics product that ingests Pix income via Open Finance and presents unified creator revenue (platform + direct) would both help creators negotiate better brand deals and help brands make more accurate influencer investment decisions.",
+    "relatedAssumptions": [
+      "creator-analytics-platform-completeness-assumption"
+    ],
+    "relatedNodes": [
+      "whatsapp-analytics-blind-spot",
+      "open-finance-creator-opportunity",
+      "pix-payment-system",
+      "whatsapp-business-br"
+    ],
+    "confidenceLevel": "medium",
+    "sourceIds": [
+      "02-communipass-whatsapp-monetization-2026",
+      "02-favikon-brazil-creator-2025",
+      "02-fgv-creator-economy-2024"
+    ],
+    "whatWouldChangeThis": "Data showing that WhatsApp-Pix monetization is actually a small fraction of Brazilian creator revenue (possible if formal platform monetization has grown to dominate since 2024), or evidence that Open Finance API adoption among creators is too low to make bank-feed integration practical."
+  }
+]

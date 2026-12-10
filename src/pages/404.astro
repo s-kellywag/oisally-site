@@ -1,0 +1,43 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Container from "../components/Container.astro";
+import Section from "../components/Section.astro";
+
+---
+
+<BaseLayout
+  title="Page not found — Sally Kellaway"
+  description="This page doesn't exist. Find your way back to Sally Kellaway's work."
+  canonical={false}
+>
+  <meta slot="head" name="robots" content="noindex" />
+  <main class="pt-20">
+    <Section id="not-found" bg="surface">
+      <Container>
+        <div class="mx-auto max-w-2xl text-center">
+          <h1 class="font-display text-h1 font-bold" style="font-size: clamp(4rem, 12vw, 7rem); line-height: 1;">
+            404
+          </h1>
+          <p class="mt-4 text-text-secondary">
+            This page doesn't exist.
+          </p>
+          <div class="mt-8 flex flex-wrap items-center justify-center gap-4">
+            <a
+              href="/"
+              class="rounded-full px-8 py-3 font-display font-semibold text-white transition-all duration-200 hover:opacity-90 hover:shadow-card-hover"
+              style="background: var(--gradient-signature)"
+            >
+              Back home
+            </a>
+            <a
+              href="/work"
+              class="rounded-full border border-purple-200 px-8 py-3 font-display font-semibold transition-colors hover:border-purple-500"
+            >
+              See the work
+            </a>
+          </div>
+        </div>
+      </Container>
+    </Section>
+  </main>
+</BaseLayout>

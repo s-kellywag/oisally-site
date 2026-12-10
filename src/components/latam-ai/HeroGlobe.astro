@@ -1,0 +1,160 @@
+---
+// ============================================================
+// Opening (default): from the globe to Brazil, on scroll.
+// The page ships two static posters, drawn at build time from the same
+// camera (lib/latam-ai/globe.ts): the globe (t=0) and the finished map A
+// (t=1). No geometry and no animation code is in the initial load: the
+// GlobeScrub island fetches globe.json, d3-geo and GSAP on first scroll or
+// when the browser is idle, then takes over from the poster without a seam.
+// No JS, reduced motion and short screens get the finished map, unpinned.
+// ============================================================
+import globeData from '../../assets/latam-ai/globe.json';
+import { createGlobe, globeCities, W, H } from '../../lib/latam-ai/globe';
+import { caption, CITY_LONLAT, brazilDots, mapAToLonLat, KIND_COLOUR, MAP_LABEL } from '../../lib/latam-ai/hero';
+import GlobeFrame from './GlobeFrame.astro';
+import GlobeScrub from './GlobeScrub.svelte';
+
+const { scrollTo = 'orientation' } = Astro.props;
+const cities = globeCities(CITY_LONLAT as Record<string, [number, number]>);
+const records = brazilDots.map((d) => ({ id: d.id, colour: KIND_COLOUR[d.kind], ll: mapAToLonLat(d.x, d.y) }));
+const g = createGlobe(globeData, cities, records);
+const start = g.frame(0, false, true), end = g.frame(1, false, true);
+---
+<div class="hg">
+  <div class="pin">
+    <div class="field" aria-hidden="true"></div>
+    <header class="hdr">
+      <a href="/">Sally Kellaway</a>
+      <a href="/work" class="back">← Work</a>
+    </header>
+
+    <div class="body">
+      <div class="text">
+        <div class="k"><span></span>Consumer &amp; Creative AI &middot; Brazil</div>
+        <h1>The Market<br /><em>Beneath</em><br /><span class="g">the Model.</span></h1>
+        <p class="lede">
+          The most interesting creator AI opportunities in Brazil may not be content generation. They may be about helping creators
+          <em>capture value, protect attribution, and participate economically</em>
+          in a market where creativity already functions as infrastructure.
+        </p>
+        <p class="cap">{caption}</p>
+        <a class="down" href={`#${scrollTo}`} aria-label="Start reading">↓</a>
+      </div>
+
+      <figure class="fig">
+        <!-- shared paint for the posters and the live globe -->
+        <svg class="defs" aria-hidden="true" width="0" height="0">
+          <defs>
+            <radialGradient id="hg-ocean" cx="40%" cy="36%" r="70%">
+              <stop offset="0" stop-color="#f3eef7" /><stop offset=".7" stop-color="#e2d8ec" /><stop offset="1" stop-color="#cfc0df" />
+            </radialGradient>
+            <radialGradient id="hg-shade" cx="32%" cy="28%" r="78%">
+              <stop offset=".45" stop-color="#1c0b33" stop-opacity="0" /><stop offset=".82" stop-color="#1c0b33" stop-opacity=".22" /><stop offset="1" stop-color="#1c0b33" stop-opacity=".46" />
+            </radialGradient>
+            <radialGradient id="hg-rim" cx="50%" cy="50%" r="50%">
+              <stop offset=".9" stop-color="oklch(70% 0.12 300)" stop-opacity="0" /><stop offset=".955" stop-color="oklch(78% 0.10 300)" stop-opacity=".55" /><stop offset="1" stop-color="oklch(85% 0.08 300)" stop-opacity="0" />
+            </radialGradient>
+            <linearGradient id="hg-brazil" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#fbdcc4" /><stop offset=".6" stop-color="#f4bf98" /><stop offset="1" stop-color="#ea9d72" />
+            </linearGradient>
+            <!-- the calçadão of Ipanema (Burle Marx): staggered columns of soft squares, each lobe holding a square of the other tone.
+                 Tiles are anchored on Brazil and scaled with the map. -->
+            <pattern id="hg-wave" patternUnits="userSpaceOnUse" width="400" height="365">
+              <rect x="0" y="0" width="200" height="365" rx="0" fill="#e29a78" /><rect x="0" y="20" width="200" height="325" rx="66" fill="#f7cfb0" /><rect x="35" y="92.5" width="130" height="180" rx="42" fill="#e29a78" /><rect x="200" y="0" width="200" height="365" rx="0" fill="#f7cfb0" /><rect x="200" y="-162.5" width="200" height="325" rx="66" fill="#e29a78" /><rect x="235" y="-90" width="130" height="180" rx="42" fill="#f7cfb0" /><rect x="200" y="202.5" width="200" height="325" rx="66" fill="#e29a78" /><rect x="235" y="275" width="130" height="180" rx="42" fill="#f7cfb0" />
+            </pattern>
+            <pattern id="hg-tess" patternUnits="userSpaceOnUse" width="400" height="365">
+              <path d="M20 0V365M40 0V365M60 0V365M80 0V365M100 0V365M120 0V365M140 0V365M160 0V365M180 0V365M200 0V365M220 0V365M240 0V365M260 0V365M280 0V365M300 0V365M320 0V365M340 0V365M360 0V365M380 0V365M0 18.25H400M0 36.5H400M0 54.75H400M0 73.0H400M0 91.25H400M0 109.5H400M0 127.75H400M0 146.0H400M0 164.25H400M0 182.5H400M0 200.75H400M0 219.0H400M0 237.25H400M0 255.5H400M0 273.75H400M0 292.0H400M0 310.25H400M0 328.5H400M0 346.75H400" fill="none" stroke="#fff6ea" stroke-opacity=".16" stroke-width="1.6" />
+            </pattern>
+            <filter id="hg-bloom" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.4" result="b" /><feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge></filter>
+          </defs>
+        </svg>
+        <svg class="stage poster poster-start" viewBox={`0 0 ${W} ${H}`} role="img" aria-label={MAP_LABEL}><GlobeFrame f={start} cities={cities} records={records} id="hg-p0" /></svg>
+        <svg class="stage poster poster-final" viewBox={`0 0 ${W} ${H}`} role="img" aria-label={MAP_LABEL}><GlobeFrame f={end} cities={cities} records={records} id="hg-p1" /></svg>
+        <GlobeScrub client:idle cities={cities} records={records} label={MAP_LABEL} />
+      </figure>
+    </div>
+  </div>
+</div>
+
+<style is:global>
+  .hg { --ink: #0f0a1e; --lbl: 17px; position: relative; background: #f3ede1; }
+  .hg .pin { position: relative; overflow: hidden; min-height: max(520px, min(100svh, 920px)); display: flex; flex-direction: column; }
+  /* the pinned scrub: JS present, motion welcome, a screen tall enough for the globe and the ↓ */
+  @media (prefers-reduced-motion: no-preference) and (min-height: 640px) {
+    html.lx-js .hg { height: 300svh; }
+    html.lx-js .hg .pin { position: sticky; top: 0; height: 100svh; min-height: 0; }
+    html.lx-js .hg:not(.live) .cap { opacity: 0; }
+  }
+  /* which poster: the globe when the scrub will run, else the finished map; neither once live */
+  .hg .stage.poster-start { display: none; }
+  @media (prefers-reduced-motion: no-preference) and (min-height: 640px) {
+    html.lx-js .hg .stage.poster-start { display: block; }
+    html.lx-js .hg .stage.poster-final { display: none; }
+  }
+  .hg.live .poster { display: none !important; }
+  .hg .defs { position: absolute; width: 0; height: 0; overflow: hidden; }
+
+  .hg .field { position: absolute; inset: 0; pointer-events: none;
+    background:
+      radial-gradient(48% 55% at 72% 46%, rgba(255, 242, 226, .95), rgba(255, 242, 226, 0) 72%),
+      radial-gradient(40% 45% at 94% 88%, oklch(58% 0.28 335 / .08), transparent 70%),
+      radial-gradient(45% 45% at 6% 6%, oklch(48% 0.27 285 / .07), transparent 70%); }
+  .hg .field::after { content: ''; position: absolute; inset: 0; opacity: .45; mix-blend-mode: multiply;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .38 0 0 0 0 .32 0 0 0 .16 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+  .hg .hdr { position: relative; z-index: 5; height: 61px; flex: none; display: flex; justify-content: space-between; align-items: center; padding: 8px 26px 0; border-bottom: 1px solid rgba(15,10,40,.12); font-size: 12px; letter-spacing: .24em; text-transform: uppercase; }
+  .hg .hdr a { color: var(--ink); text-decoration: none; }
+  .hg .hdr .back { text-transform: none; letter-spacing: 0; font-size: 15px; }
+  .hg .hdr a:focus-visible, .hg .down:focus-visible { outline: 2px solid var(--cs-purple); outline-offset: 3px; }
+  /* everything below the header line: the globe never crosses it */
+  .hg .body { position: relative; z-index: 2; flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: clamp(24px, 4vw, 64px); align-items: center; padding: 18px clamp(20px, 5vw, 64px) 18px;
+    clip-path: inset(0 -100vw -100vh -100vw); }
+  .hg .text { position: relative; z-index: 3; }
+  .hg .k { display: flex; align-items: center; gap: 14px; margin: 0 0 min(22px, 2.6svh); font-size: 11px; letter-spacing: .28em; text-transform: uppercase; color: #a8470f; }
+  .hg .k span { width: 34px; height: 1px; background: currentColor; opacity: .7; }
+  /* sized by width and by height, so the ↓ stays above the fold on short screens */
+  .hg h1 { font-weight: 300; font-size: clamp(44px, min(7vw, 11svh), 104px); line-height: .98; letter-spacing: -.025em; margin: 0 0 24px; color: var(--ink); }
+  .hg h1 em { font-style: italic; font-weight: 300; background: linear-gradient(90deg, var(--cs-pink), var(--cs-purple)); -webkit-background-clip: text; background-clip: text; color: transparent; padding-right: .06em; }
+  .hg h1 .g { background: linear-gradient(90deg, var(--cs-purple), var(--cs-pink)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .hg .lede { margin: 0; max-width: 40ch; font-size: clamp(16px, 2.6svh, 18px); line-height: 1.55; font-weight: 300; color: rgba(15,10,30,.84); }
+  .hg .lede em { font-style: italic; color: var(--ink); background: linear-gradient(transparent 58%, oklch(78% 0.20 82 / .45) 58%, oklch(78% 0.20 82 / .45) 92%, transparent 92%); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+  .hg .cap { margin: min(22px, 2.4svh) 0 0; max-width: 46ch; border-top: 1px solid rgba(15,10,40,.14); padding-top: 12px; font-size: 14.5px; font-style: italic; line-height: 1.45; color: #5f5380; }
+  .hg .down { margin-top: 14px; width: 38px; height: 38px; border-radius: 50%; box-shadow: inset 0 0 0 1px rgba(15,10,40,.3); display: grid; place-items: center; color: var(--ink); text-decoration: none; }
+
+  .hg .fig { position: relative; z-index: 1; margin: 0; height: 100%; min-height: 0; display: flex; align-items: center; justify-content: center; }
+  .hg .stage { display: block; width: 100%; height: auto; max-height: 100%; aspect-ratio: 640 / 600; overflow: visible; }
+  .hg .rim { fill: url(#hg-rim); }
+  .hg .cast { fill: #3b1d4a; opacity: .2; filter: blur(14px); }
+  .hg .ocean { fill: url(#hg-ocean); }
+  .hg .grat { fill: none; stroke: oklch(48% 0.27 285 / .16); stroke-width: .8; }
+  .hg .land path { fill: #ece3d2; stroke: rgba(15, 10, 30, .3); stroke-width: .7; stroke-linejoin: round; }
+  .hg .br-shadow { fill: #3b1d4a; opacity: .1; filter: blur(11px); }
+  .hg .br { fill: url(#hg-brazil); }
+  .hg .br-wave { opacity: .78; }
+  .hg .br-wave, .hg .br-tess { pointer-events: none; }
+  .hg .br-edge { fill: none; stroke: var(--cs-orange); stroke-opacity: .72; stroke-width: .9; stroke-linejoin: round; }
+  .hg .shade { fill: url(#hg-shade); pointer-events: none; }
+  .hg .city line { stroke: rgba(15,10,30,.42); stroke-width: 1px; }
+  .hg .city .halo { fill: oklch(48% 0.27 285 / .22); }
+  .hg .city .pt { fill: var(--cs-purple); stroke: #fff6ea; stroke-width: 1.5; }
+  /* label size in stage units, set from the stage's rendered scale so it is never under 12px on screen */
+  .hg .city text { font-family: 'Fraunces', Georgia, serif; font-size: var(--lbl); fill: #22183a; paint-order: stroke; stroke: #fbf3e7; stroke-width: 3.4px; stroke-linejoin: round; }
+
+  @media (max-width: 1023px) { .hg .body { align-items: start; } }
+  @media (max-width: 719px) {
+    .hg { --lbl: 21px; }
+    .hg .hdr { padding: 6px 20px 0; height: 52px; letter-spacing: .2em; }
+    .hg .body { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); padding: 12px 20px 10px; gap: 6px; }
+    .hg .k { letter-spacing: .2em; margin-bottom: 10px; font-size: 10.5px; }
+    .hg h1 { font-size: clamp(38px, 11vw, 50px); margin-bottom: 10px; }
+    .hg .lede { font-size: 14.5px; line-height: 1.48; }
+    .hg .cap { font-size: 12.5px; margin-top: 10px; padding-top: 8px; }
+    .hg .down { width: 32px; height: 32px; margin-top: 8px; }
+    /* the map area under the text: the globe never rises into the caption or the ↓ */
+    .hg .fig { clip-path: inset(0 -100vw -100vh -100vw); }
+    .hg .stage { width: auto; height: 100%; max-height: 42svh; max-width: 100%; }
+    .hg .city text { stroke-width: 3px; }
+  }
+  @media (max-width: 719px) and (prefers-reduced-motion: no-preference) and (min-height: 640px) {
+    html.lx-js .hg { height: 210svh; }
+  }
+</style>

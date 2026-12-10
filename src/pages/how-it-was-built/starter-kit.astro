@@ -1,0 +1,317 @@
+---
+import BaseLayout from "@layouts/BaseLayout.astro";
+import '../../styles/case-study.css';
+
+const pageTitle = "Build Your Own — Starter Kit";
+const pageDescription = "A step-by-step guide and starter prompt for building your own AI-assisted portfolio site.";
+---
+
+<BaseLayout title={pageTitle} description={pageDescription}>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300;1,400&display=swap" rel="stylesheet" />
+
+  <div class="cs-page">
+
+    <!-- ══ HEADER ═══════════════════════════════════════ -->
+    <section class="cs-section" data-section="hero" style="border-top:none;">
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:48px;">
+        <a href="/how-it-was-built" class="cs-back-link">&larr; How this site was built</a>
+      </div>
+
+      <div class="cs-section-grid">
+        <div>
+          <div style="display:flex;align-items:center;gap:12px;margin-bottom:16px;">
+            <span class="cs-section-dot" style="background:var(--cs-orange);"></span>
+            <span class="cs-section-label" style="color:var(--cs-orange);">Starter kit</span>
+          </div>
+          <h1 class="cs-section-title" style="font-size:clamp(32px,4vw,52px);">Build your<br/>own version.</h1>
+        </div>
+        <div style="display:flex;align-items:flex-end;padding-bottom:8px;">
+          <p class="cs-section-body">A guide for building an AI-assisted portfolio site using Claude Code. Not a template &mdash; a process. Your site should look and feel like you, not like mine.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ WHAT THIS IS ═════════════════════════════════ -->
+    <section class="cs-section" data-section="what">
+      <div class="cs-section-header">
+        <span class="cs-section-dot" style="background:var(--cs-purple);"></span>
+        <span class="cs-section-label" style="color:var(--cs-purple);">What this is</span>
+      </div>
+
+      <div style="max-width:720px;">
+        <h2 class="cs-section-title">A process,<br/>not a template.</h2>
+        <p style="font-size:16px;line-height:1.75;color:var(--cs-text);margin-bottom:20px;">
+          This guide gives you the prompt structure and step-by-step process to build a portfolio site with Claude Code as your technical partner. But the important parts &mdash; your story, your visual direction, your quality bar &mdash; come from you.
+        </p>
+
+        <div style="background:var(--cs-orange-dim);border:1px solid var(--cs-border);border-left:4px solid var(--cs-orange);border-radius:var(--cs-radius);padding:20px 24px;margin-bottom:24px;">
+          <p style="font-size:14px;font-weight:600;color:var(--cs-text);margin-bottom:6px;">This is not fully automated, on purpose.</p>
+          <p style="font-size:13px;color:var(--cs-muted);">You could paste a prompt and get a site in 20 minutes. It would look generic. The value of this process is the thinking it forces: what do you want people to understand about you? What should your site feel like? What are you not? Those answers can&rsquo;t be delegated.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ BEFORE YOU START ═════════════════════════════ -->
+    <section class="cs-section" data-section="before">
+      <div class="cs-section-header">
+        <span class="cs-section-dot" style="background:var(--cs-pink);"></span>
+        <span class="cs-section-label" style="color:var(--cs-pink);">Before you start</span>
+      </div>
+
+      <div style="max-width:720px;">
+        <h2 class="cs-section-title">What you need<br/>to bring.</h2>
+        <p style="font-size:15px;line-height:1.7;color:var(--cs-muted);margin-bottom:24px;">
+          Claude Code is your builder, but you are the product owner. You need to arrive with answers to these questions &mdash; or be willing to think through them in the process.
+        </p>
+
+        <div style="display:flex;flex-direction:column;gap:12px;">
+          <div style="background:var(--cs-surface);border:1px solid var(--cs-border);border-radius:var(--cs-radius);padding:16px 20px;">
+            <p style="font-size:14px;font-weight:600;color:var(--cs-text);margin-bottom:4px;">1. Your positioning</p>
+            <p style="font-size:13px;color:var(--cs-muted);">What role are you targeting? What audience will see this? What should they understand in 30 seconds? What&rsquo;s your career arc in 3 sentences?</p>
+          </div>
+          <div style="background:var(--cs-surface);border:1px solid var(--cs-border);border-radius:var(--cs-radius);padding:16px 20px;">
+            <p style="font-size:14px;font-weight:600;color:var(--cs-text);margin-bottom:4px;">2. Your visual direction</p>
+            <p style="font-size:13px;color:var(--cs-muted);">Find 2-3 sites whose visual energy you admire. Not portfolios &mdash; any site with a feeling you want. Share these as reference. Claude Code can&rsquo;t invent taste; it can execute a direction you define.</p>
+          </div>
+          <div style="background:var(--cs-surface);border:1px solid var(--cs-border);border-radius:var(--cs-radius);padding:16px 20px;">
+            <p style="font-size:14px;font-weight:600;color:var(--cs-text);margin-bottom:4px;">3. Your shipped work</p>
+            <p style="font-size:13px;color:var(--cs-muted);">A list of 8&ndash;20 things you&rsquo;ve shipped, with: title, company, 1-line description, public link (if available), and a category tag. This is your evidence.</p>
+          </div>
+          <div style="background:var(--cs-surface);border:1px solid var(--cs-border);border-radius:var(--cs-radius);padding:16px 20px;">
+            <p style="font-size:14px;font-weight:600;color:var(--cs-text);margin-bottom:4px;">4. Your anti-patterns</p>
+            <p style="font-size:13px;color:var(--cs-muted);">What do you NOT want? Skill bars? Dark mode? Timeline graphics? Corporate tone? &ldquo;Passionate about&rdquo; copy? Knowing what to avoid is as important as knowing what to build.</p>
+          </div>
+          <div style="background:var(--cs-surface);border:1px solid var(--cs-border);border-radius:var(--cs-radius);padding:16px 20px;">
+            <p style="font-size:14px;font-weight:600;color:var(--cs-text);margin-bottom:4px;">5. Your willingness to review and decide</p>
+            <p style="font-size:13px;color:var(--cs-muted);">The AI will produce draft copy, layout options, and design directions. You need to review them, say what works, say what doesn&rsquo;t, and make the call. This is the job.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ STEP BY STEP ═════════════════════════════════ -->
+    <section class="cs-section" data-section="steps">
+      <div class="cs-section-header">
+        <span class="cs-section-dot" style="background:var(--cs-purple);"></span>
+        <span class="cs-section-label" style="color:var(--cs-purple);">Step by step</span>
+      </div>
+
+      <div style="max-width:720px;margin-bottom:40px;">
+        <h2 class="cs-section-title">The build process.</h2>
+      </div>
+
+      <div style="max-width:720px;display:flex;flex-direction:column;gap:0;">
+
+        <div style="background:var(--cs-surface);border:1px solid var(--cs-border);border-radius:var(--cs-radius);padding:24px 28px;">
+          <div style="display:flex;align-items:center;gap:12px;margin-bottom:12px;">
+            <span style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:10px;background:var(--cs-purple);color:white;font-size:14px;font-weight:700;">1</span>
+            <span style="font-size:16px;font-weight:700;font-family:'Syne',sans-serif;">Write your brief</span>
+          </div>
+          <p style="font-size:14px;color:var(--cs-muted);padding-left:48px;margin-bottom:12px;">Use the starter prompt below. Fill in every blank. The more specific you are about positioning, audience, and visual direction, the better the output. Spend 30&ndash;60 minutes on this.</p>
+          <p style="font-size:12px;font-weight:600;color:var(--cs-orange);padding-left:48px;">&#9888; YOU DO THIS. Claude cannot invent your career story or aesthetic taste.</p>
+        </div>
+
+        <div style="display:flex;justify-content:center;"><div style="width:2px;height:16px;background:linear-gradient(180deg,rgba(124,58,237,0.3),rgba(124,58,237,0.1));"></div></div>
+
+        <div style="background:var(--cs-surface);border:1px solid var(--cs-border);border-radius:var(--cs-radius);padding:24px 28px;">
+          <div style="display:flex;align-items:center;gap:12px;margin-bottom:12px;">
+            <span style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:10px;background:var(--cs-purple);color:white;font-size:14px;font-weight:700;">2</span>
+            <span style="font-size:16px;font-weight:700;font-family:'Syne',sans-serif;">Get a visual direction from Claude Design</span>
+          </div>
+          <p style="font-size:14px;color:var(--cs-muted);padding-left:48px;margin-bottom:12px;">Take your brief to <strong>claude.ai</strong> and ask it to produce a visual design prototype (HTML mockup). Share your reference sites. Ask for 2&ndash;3 directions. Pick one and refine it.</p>
+          <p style="font-size:12px;font-weight:600;color:var(--cs-orange);padding-left:48px;">&#9888; YOU DO THIS. You must choose and refine the visual direction. Don&rsquo;t skip this step &mdash; a generic-looking site wastes everything that follows.</p>
+        </div>
+
+        <div style="display:flex;justify-content:center;"><div style="width:2px;height:16px;background:linear-gradient(180deg,rgba(124,58,237,0.3),rgba(124,58,237,0.1));"></div></div>
+
+        <div style="background:var(--cs-surface);border:1px solid var(--cs-border);border-radius:var(--cs-radius);padding:24px 28px;">
+          <div style="display:flex;align-items:center;gap:12px;margin-bottom:12px;">
+            <span style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:10px;background:var(--cs-pink);color:white;font-size:14px;font-weight:700;">3</span>
+            <span style="font-size:16px;font-weight:700;font-family:'Syne',sans-serif;">Scaffold with Claude Code</span>
+          </div>
+          <p style="font-size:14px;color:var(--cs-muted);padding-left:48px;margin-bottom:12px;">Open Claude Code in your terminal. Give it your brief and your approved visual direction. Ask it to scaffold the project, set up the tech stack, and build the page structure. It will create the files, install dependencies, and get a development server running.</p>
+          <p style="font-size:12px;font-weight:600;color:var(--cs-purple);padding-left:48px;">Claude Code does this. You review the result.</p>
+        </div>
+
+        <div style="display:flex;justify-content:center;"><div style="width:2px;height:16px;background:linear-gradient(180deg,rgba(124,58,237,0.3),rgba(124,58,237,0.1));"></div></div>
+
+        <div style="background:var(--cs-surface);border:1px solid var(--cs-border);border-radius:var(--cs-radius);padding:24px 28px;">
+          <div style="display:flex;align-items:center;gap:12px;margin-bottom:12px;">
+            <span style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:10px;background:var(--cs-pink);color:white;font-size:14px;font-weight:700;">4</span>
+            <span style="font-size:16px;font-weight:700;font-family:'Syne',sans-serif;">Write copy (with AI assistance)</span>
+          </div>
+          <p style="font-size:14px;color:var(--cs-muted);padding-left:48px;margin-bottom:12px;">Ask Claude to draft copy for each section. Then <strong>review every word</strong>. Read it out loud. Does it sound like you? Would you say this in a conversation? If not, ask for revisions. Be specific about what feels off.</p>
+          <p style="font-size:12px;font-weight:600;color:var(--cs-orange);padding-left:48px;">&#9888; YOU DO THIS. The copy is how the world sees you. You approve every sentence. Expect 2&ndash;3 revision rounds.</p>
+        </div>
+
+        <div style="display:flex;justify-content:center;"><div style="width:2px;height:16px;background:linear-gradient(180deg,rgba(124,58,237,0.3),rgba(124,58,237,0.1));"></div></div>
+
+        <div style="background:var(--cs-surface);border:1px solid var(--cs-border);border-radius:var(--cs-radius);padding:24px 28px;">
+          <div style="display:flex;align-items:center;gap:12px;margin-bottom:12px;">
+            <span style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:10px;background:var(--cs-orange);color:white;font-size:14px;font-weight:700;">5</span>
+            <span style="font-size:16px;font-weight:700;font-family:'Syne',sans-serif;">Build, review, iterate</span>
+          </div>
+          <p style="font-size:14px;color:var(--cs-muted);padding-left:48px;margin-bottom:12px;">Claude Code builds the pages, components, and interactions. You preview in the browser. You give feedback: &ldquo;the cards feel too cramped,&rdquo; &ldquo;the hero needs more breathing room,&rdquo; &ldquo;this section doesn&rsquo;t need to exist.&rdquo; Iterate until it feels right.</p>
+          <p style="font-size:12px;font-weight:600;color:var(--cs-purple);padding-left:48px;">This is collaborative. Claude builds, you direct.</p>
+        </div>
+
+        <div style="display:flex;justify-content:center;"><div style="width:2px;height:16px;background:linear-gradient(180deg,rgba(124,58,237,0.3),rgba(124,58,237,0.1));"></div></div>
+
+        <div style="background:var(--cs-surface);border:1px solid var(--cs-border);border-radius:var(--cs-radius);padding:24px 28px;">
+          <div style="display:flex;align-items:center;gap:12px;margin-bottom:12px;">
+            <span style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:10px;background:oklch(60% 0.2 150);color:white;font-size:14px;font-weight:700;">6</span>
+            <span style="font-size:16px;font-weight:700;font-family:'Syne',sans-serif;">Deploy</span>
+          </div>
+          <p style="font-size:14px;color:var(--cs-muted);padding-left:48px;">Push to GitHub, deploy to Vercel (free). Connect your domain. Done. Claude Code can walk you through every step.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ STARTER PROMPT ═══════════════════════════════ -->
+    <section class="cs-section" data-section="prompt">
+      <div class="cs-section-header">
+        <span class="cs-section-dot" style="background:var(--cs-orange);"></span>
+        <span class="cs-section-label" style="color:var(--cs-orange);">Starter prompt</span>
+      </div>
+
+      <div style="max-width:720px;margin-bottom:24px;">
+        <h2 class="cs-section-title">Copy this. Fill in<br/>the blanks.</h2>
+        <p style="font-size:15px;line-height:1.7;color:var(--cs-muted);">
+          This is the prompt you give to Claude Code (or Claude on the web for the design phase). Replace everything in [brackets] with your own information.
+        </p>
+      </div>
+
+      <div style="max-width:800px;background:var(--cs-surface2);border:1px solid var(--cs-border);border-radius:var(--cs-radius);padding:28px 32px;font-family:monospace;font-size:13px;line-height:1.8;color:var(--cs-text);white-space:pre-wrap;overflow-x:auto;">I want to build a personal portfolio website. Here is my brief:
+
+<strong style="color:var(--cs-purple);">## About Me</strong>
+Name: [Your name]
+Current role: [Title, company]
+Target role: [What you're looking for next]
+Location: [Where you are / where you want to work]
+Career arc in 3 sentences: [Your story — not a resume, a narrative]
+
+<strong style="color:var(--cs-purple);">## Audience</strong>
+Primary reader: [Who will see this — recruiters? hiring managers? clients?]
+What they should understand in 30 seconds: [Your one key message]
+Desired action: [Schedule a call? Download resume? Reach out?]
+
+<strong style="color:var(--cs-purple);">## Shipped Work</strong>
+[List 8-20 items. For each: title, company, 1-line description, link if public, category tag]
+
+<strong style="color:var(--cs-purple);">## Visual Direction</strong>
+Sites I admire the feeling of: [2-3 URLs]
+What I like about them: [Be specific — color, typography, spacing, energy]
+My preferred palette direction: [Warm/cool/bold/minimal/etc.]
+Absolutely NOT: [What you don't want it to look like]
+
+<strong style="color:var(--cs-purple);">## Voice & Tone</strong>
+If my site were a person speaking, it would sound: [3-5 adjectives]
+Words/phrases I would never use: [List them]
+First person or third person: [Choose]
+
+<strong style="color:var(--cs-purple);">## Sections</strong>
+Must have: [e.g., hero, about, work, education, contact]
+Nice to have: [e.g., blog, projects, testimonials]
+Do NOT include: [e.g., skill bars, timeline, dark mode]
+
+<strong style="color:var(--cs-purple);">## Technical</strong>
+Hosting preference: [Vercel / Netlify / other / no preference]
+Domain: [If you have one, or "TBD"]
+Any technical constraints: [e.g., "must be static", "no React"]
+
+Please scaffold this project and build me a site that matches this brief.
+Do not use placeholder content — use my real information.
+Show me a first draft, then I will review and give feedback.</div>
+    </section>
+
+    <!-- ══ TIPS FOR NEWCOMERS ═══════════════════════════ -->
+    <section class="cs-section" data-section="tips">
+      <div class="cs-section-header">
+        <span class="cs-section-dot" style="background:var(--cs-pink);"></span>
+        <span class="cs-section-label" style="color:var(--cs-pink);">If you&rsquo;re new to Claude Code</span>
+      </div>
+
+      <div style="max-width:720px;">
+        <h2 class="cs-section-title">Things I wish<br/>I&rsquo;d known.</h2>
+
+        <div style="display:flex;flex-direction:column;gap:16px;margin-top:24px;">
+          <div style="padding:16px 20px;background:var(--cs-surface);border-left:3px solid var(--cs-purple);border-radius:var(--cs-radius-sm);">
+            <p style="font-size:14px;font-weight:600;color:var(--cs-text);margin-bottom:4px;">Claude Code is a terminal tool, not a web app.</p>
+            <p style="font-size:13px;color:var(--cs-muted);">Install it with <code style="background:var(--cs-surface2);padding:1px 6px;border-radius:4px;">npm install -g @anthropic-ai/claude-code</code>, then run <code style="background:var(--cs-surface2);padding:1px 6px;border-radius:4px;">claude</code> in your project folder. It reads and writes files directly on your machine.</p>
+          </div>
+          <div style="padding:16px 20px;background:var(--cs-surface);border-left:3px solid var(--cs-purple);border-radius:var(--cs-radius-sm);">
+            <p style="font-size:14px;font-weight:600;color:var(--cs-text);margin-bottom:4px;">Start with the brief, not the code.</p>
+            <p style="font-size:13px;color:var(--cs-muted);">Don&rsquo;t jump into &ldquo;build me a site.&rdquo; Give it the full brief. The more context it has about you, your audience, and your visual direction, the less iteration you&rsquo;ll need.</p>
+          </div>
+          <div style="padding:16px 20px;background:var(--cs-surface);border-left:3px solid var(--cs-purple);border-radius:var(--cs-radius-sm);">
+            <p style="font-size:14px;font-weight:600;color:var(--cs-text);margin-bottom:4px;">Use Claude Design (claude.ai) for visual exploration first.</p>
+            <p style="font-size:13px;color:var(--cs-muted);">Claude on the web can produce HTML mockups quickly. Use it to explore visual directions before committing to code. Paste your reference sites and ask for 2&ndash;3 prototype directions. Once you pick one, bring it to Claude Code for the real build.</p>
+          </div>
+          <div style="padding:16px 20px;background:var(--cs-surface);border-left:3px solid var(--cs-purple);border-radius:var(--cs-radius-sm);">
+            <p style="font-size:14px;font-weight:600;color:var(--cs-text);margin-bottom:4px;">Preview constantly.</p>
+            <p style="font-size:13px;color:var(--cs-muted);">After Claude Code makes changes, preview in your browser. Give feedback on what you see, not what you imagine. &ldquo;The spacing between cards feels tight&rdquo; is better feedback than &ldquo;make it look better.&rdquo;</p>
+          </div>
+          <div style="padding:16px 20px;background:var(--cs-surface);border-left:3px solid var(--cs-purple);border-radius:var(--cs-radius-sm);">
+            <p style="font-size:14px;font-weight:600;color:var(--cs-text);margin-bottom:4px;">Read the copy out loud.</p>
+            <p style="font-size:13px;color:var(--cs-muted);">The biggest risk with AI-assisted copy is that it sounds like AI. Read every section out loud. If a sentence doesn&rsquo;t sound like something you&rsquo;d say in a conversation, change it. This is the most important quality gate.</p>
+          </div>
+          <div style="padding:16px 20px;background:var(--cs-surface);border-left:3px solid var(--cs-purple);border-radius:var(--cs-radius-sm);">
+            <p style="font-size:14px;font-weight:600;color:var(--cs-text);margin-bottom:4px;">You can use a CLAUDE.md file for persistent context.</p>
+            <p style="font-size:13px;color:var(--cs-muted);">Create a <code style="background:var(--cs-surface2);padding:1px 6px;border-radius:4px;">CLAUDE.md</code> file in your project root with your brief, brand guidelines, and key decisions. Claude Code reads it automatically every session &mdash; so you don&rsquo;t have to repeat yourself.</p>
+          </div>
+          <div style="padding:16px 20px;background:var(--cs-surface);border-left:3px solid var(--cs-purple);border-radius:var(--cs-radius-sm);">
+            <p style="font-size:14px;font-weight:600;color:var(--cs-text);margin-bottom:4px;">Commit often. Push to GitHub.</p>
+            <p style="font-size:13px;color:var(--cs-muted);">Claude Code can commit for you. Ask it to commit after each meaningful change. This gives you a safety net &mdash; you can always go back. Push to GitHub for backup and for Vercel auto-deploy.</p>
+          </div>
+          <div style="padding:16px 20px;background:var(--cs-surface);border-left:3px solid var(--cs-orange);border-radius:var(--cs-radius-sm);">
+            <p style="font-size:14px;font-weight:600;color:var(--cs-text);margin-bottom:4px;">Don&rsquo;t accept the first draft.</p>
+            <p style="font-size:13px;color:var(--cs-muted);">The first version will be competent but generic. The second version, after your feedback, will be better. The third version, after you&rsquo;ve made specific decisions about tone, content, and visual details, will actually feel like yours. Budget 3&ndash;5 iteration rounds for a site you&rsquo;re proud of.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ WHAT THIS WON'T DO ═══════════════════════════ -->
+    <section class="cs-section" data-section="wont">
+      <div class="cs-section-header">
+        <span class="cs-section-dot" style="background:var(--cs-muted);"></span>
+        <span class="cs-section-label" style="color:var(--cs-muted);">Honest expectations</span>
+      </div>
+
+      <div style="max-width:720px;">
+        <h2 class="cs-section-title">What this<br/>won&rsquo;t do for you.</h2>
+
+        <div style="display:flex;flex-direction:column;gap:12px;margin-top:24px;">
+          <div style="display:flex;gap:12px;align-items:baseline;">
+            <span style="color:var(--cs-pink);font-weight:700;flex-shrink:0;">&times;</span>
+            <p style="font-size:15px;color:var(--cs-muted);"><strong style="color:var(--cs-text);">Decide your positioning for you.</strong> You need to know who you&rsquo;re talking to and what you want them to do. The AI builds the container; you fill it with meaning.</p>
+          </div>
+          <div style="display:flex;gap:12px;align-items:baseline;">
+            <span style="color:var(--cs-pink);font-weight:700;flex-shrink:0;">&times;</span>
+            <p style="font-size:15px;color:var(--cs-muted);"><strong style="color:var(--cs-text);">Replace taste.</strong> If you don&rsquo;t have opinions about how your site should feel, the output will be mediocre. Bring references. Be specific about what you like and don&rsquo;t like.</p>
+          </div>
+          <div style="display:flex;gap:12px;align-items:baseline;">
+            <span style="color:var(--cs-pink);font-weight:700;flex-shrink:0;">&times;</span>
+            <p style="font-size:15px;color:var(--cs-muted);"><strong style="color:var(--cs-text);">Write your story.</strong> It can help you structure and edit, but the raw material &mdash; your career arc, your key achievements, your point of view &mdash; comes from you.</p>
+          </div>
+          <div style="display:flex;gap:12px;align-items:baseline;">
+            <span style="color:var(--cs-pink);font-weight:700;flex-shrink:0;">&times;</span>
+            <p style="font-size:15px;color:var(--cs-muted);"><strong style="color:var(--cs-text);">Produce a unique-looking site without direction.</strong> Without visual references and specific anti-patterns, you&rsquo;ll get a competent but forgettable template. The uniqueness comes from your inputs.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ FOOTER ════════════════════════════════════════ -->
+    <footer class="cs-footer" data-section="footer">
+      <div>
+        <p style="font-family:'Syne',sans-serif;font-size:13px;font-weight:600;color:var(--cs-text);margin-bottom:4px;">Sally Kellaway</p>
+        <p style="font-size:12px;color:var(--cs-muted);">Built with Astro + Claude Code &middot; 2026</p>
+      </div>
+      <a href="/how-it-was-built" style="font-size:12px;color:var(--cs-muted);text-decoration:none;">&larr; How this site was built</a>
+    </footer>
+
+  </div>
+</BaseLayout>

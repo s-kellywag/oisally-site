@@ -1,0 +1,555 @@
+---
+import BaseLayout from '@layouts/BaseLayout.astro';
+import { ClientRouter } from 'astro:transitions';
+import { getImage } from 'astro:assets';
+import '@styles/v2-hub.css';
+import '@styles/v2-exec-assistant.css';
+import '@styles/exec-restyle.css';
+import note1 from '@/assets/exec/room/note-1.png';
+import note2 from '@/assets/exec/room/note-2.png';
+import note3 from '@/assets/exec/room/note-3.png';
+import note4 from '@/assets/exec/room/note-4.png';
+import note5 from '@/assets/exec/room/note-5.png';
+import robotWave from '@/assets/exec/robot-4.png';
+
+// Restyled Oct 2026 to match the case study's storybook room: paper, Fraunces,
+// the five layer colours, and the painted post-its as the rung markers.
+const notes = await Promise.all([note1, note2, note3, note4, note5].map((n) => getImage({ src: n, width: 140, format: 'webp' })));
+const ROBOT = await getImage({ src: robotWave, height: 240, format: 'webp' });
+const NOTE_VARS = notes.map((n, i) => `--note-${i + 1}:url(${n.src})`).join(';');
+
+const CASE = '/projects/ai-exec-assistant';
+---
+
+<BaseLayout
+  title="Team, skill, or just a session? · Sally Kellaway"
+  description="A companion to the AI Executive Assistant case study: three ways to start a piece of work, the real decisions behind each, and the tell that would have said so sooner."
+>
+  <ClientRouter slot="head" />
+  <link slot="head" rel="preconnect" href="https://fonts.googleapis.com" />
+  <link slot="head" rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    slot="head"
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..400&family=Space+Mono:wght@400;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <div class="v2-root aea-r" style={NOTE_VARS}>
+    <a href="#rung-1" class="v2-skip">Skip to the three rungs</a>
+
+    <main>
+      <div class="aea-sheet">
+        <article class="aea avw">
+          <header class="avw-hdr">
+            <a href="/">Sally Kellaway</a>
+            <a href={CASE} class="back">← AI Exec Assistant</a>
+          </header>
+
+          {/* ── HERO ── */}
+          <header class="aea-hero">
+            <div class="aea-hero-blobs" aria-hidden="true"><span></span><span></span><span></span></div>
+            <div class="aea-hero-inner avw-hero-inner">
+              <img class="avw-robot" src={ROBOT.src} alt="" aria-hidden="true" width={Math.round(120 * robotWave.width / robotWave.height)} height="120" loading="eager" decoding="async" />
+              <div class="aea-hero-text">
+                <div class="aea-hdr-cat"><span>Companion piece</span><span>2026</span></div>
+                <p class="aea-seat">Three ways to start a piece of work</p>
+                <h1>Team, skill, or just a session?</h1>
+                <p class="aea-dek">
+                  The case study gives you four questions to ask before you build an agent team. Here's
+                  the same question from the practitioner's end: the three shapes I actually reached for, the one I
+                  got wrong, and the tell that would have said so sooner.
+                </p>
+              </div>
+            </div>
+          </header>
+
+          <div class="aea-chiprow">
+            <span class="aea-chip">Companion to · <b><a href={CASE}>the EA case study</a></b></span>
+            <span class="aea-chip">Scope · <b>my own systems, not a field guide</b></span>
+          </div>
+
+          {/* ── FRAME ── */}
+          <section class="aea-section">
+            <div class="aea-wrap">
+              <p class="intro avw-lede">
+                Every piece of work starts at the same fork. Open a chat and work it through yourself.
+                Package it as a skill, so next time it runs without you describing it again. Or hand it
+                to a team of specialists working in parallel.
+              </p>
+              <p class="avw-body">
+                <a href={`${CASE}#model`}>The case study</a> gives you the four questions for that
+                choice — complexity, value, viability, cost of error. Good questions, hard to use cold:
+                at the fork you don't yet know how the work will go. So here are three real decisions
+                instead, lightest rung first — the order you should actually reach for them in.
+              </p>
+            </div>
+          </section>
+
+          {/* ── RUNG 1 ── */}
+          <section class="aea-section alt" id="rung-1">
+            <div class="aea-wrap">
+              <div class="avw-rung" style="--rc: var(--l-foundation); --rn: var(--note-1)">
+                <div class="avw-rung-hd">
+                  <span class="avw-rung-n">1</span>
+                  <div>
+                    <p class="avw-rung-freq">Most work · most of the time</p>
+                    <h2>Just open a session</h2>
+                  </div>
+                </div>
+                <div class="avw-rung-body">
+                  <p>
+                    The first rung is just the chat window. You, the assistant, and however long the job
+                    takes. Nothing set up in advance.
+                  </p>
+                  <p>
+                    The most useful thing I've built started in a session like that: a knowledge base
+                    that pins down what we decided about a feature area and why, so the plan of record
+                    and the open risks stay accurate.
+                  </p>
+                  <p>
+                    The document isn't the interesting part — the assistant sitting over it is.
+                    Documentation dies of friction: you have to stop, find the right section, and rewrite
+                    it, so you don't. Here I say what changed in a sentence and it does that part. And because it has read the whole thing, it comes back with what's
+                    already recorded, what this contradicts, and what's now out of date. That's the part
+                    I'd miss on my own.
+                  </p>
+                  <p>
+                    I keep it open while I work. I never turned it into a skill and never put it on a
+                    schedule. And it's still the thing I use most — worth saying, because once you
+                    <em>can</em> build skills, schedules and agent teams, the pull is to build one. Most
+                    work doesn't need one.
+                  </p>
+                  <div class="avw-tell">
+                    <span class="avw-tell-lbl">The tell</span>
+                    <p class="avw-tell-line">It has no cadence, and it doesn't split.</p>
+                    <p class="avw-tell-note">
+                      This rung is the default. You only leave it when one of the other two tells fires:
+                      the work picks up a cadence, or it splits across experts who can all work at once.
+                      The knowledge base never did either.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          {/* ── RUNG 2 ── */}
+          <section class="aea-section" id="rung-2">
+            <div class="aea-wrap">
+              <div class="avw-rung" style="--rc: var(--l-skills); --rn: var(--note-3)">
+                <div class="avw-rung-hd">
+                  <span class="avw-rung-n">2</span>
+                  <div>
+                    <p class="avw-rung-freq">Sometimes · once it repeats</p>
+                    <h2>Make it a skill</h2>
+                  </div>
+                </div>
+                <div class="avw-rung-body">
+                  <p>
+                    Take the 5am brief. It sweeps the job tracker, pulls what's due and overdue, checks
+                    the day's calendar, and picks out three things worth actually doing. Same shape every
+                    morning — which is exactly why it's a skill and not a conversation.
+                  </p>
+                  <p>
+                    You don't have to prove a routine by repeating it. Usually you can see it on the
+                    first run: this has a fixed shape and I'm going to want it again on Monday. That
+                    recognition is the trigger, not a repetition count. And you don't write the skill
+                    yourself — you say "turn what we just did into a skill" while you're still doing it
+                    the slow way, and it writes itself down.
+                  </p>
+                  <p>
+                    But routines come in two kinds, and only one of them earns a skill.
+                    <b>High frequency</b> has a clock on it: daily, weekly, monthly.
+                    <b>Low frequency</b> is still a real routine — you genuinely will do it again — just
+                    months apart.
+                  </p>
+                  <p>
+                    That's the one I get wrong. I built a requirements-doc generator and a project
+                    scaffolder. Both were fine, and both were real routines. They were low-frequency
+                    ones, and I treated them like high-frequency ones. I used each about twice.
+                  </p>
+                  <p>
+                    Getting that wrong isn't free. A skill you rarely run <b>atrophies</b>: it drifts
+                    out of step with how you actually work now, so the next time you reach for it you
+                    spend longer repairing it than the job would have taken. It's <b>harder to find</b>,
+                    too, in a folder full of ones you never run.
+                  </p>
+
+                  <div class="avw-skills">
+                    <p class="avw-skills-lbl">The ones that stuck, by rhythm</p>
+                    <dl class="avw-cadence">
+                      <div>
+                        <dt>Daily</dt>
+                        <dd>
+                          <code>daily-momentum-brief</code>
+                          <code>macro-pack-builder</code>
+                          <code>mba-decks</code>
+                        </dd>
+                      </div>
+                      <div>
+                        <dt>Weekly</dt>
+                        <dd>
+                          <code>sunday-week-review</code>
+                          <code>brazil-ai-events-scan</code>
+                          <code>weekly-job-trend-review</code>
+                          <code>weekly-emba-distill</code>
+                          <code>mba-sweep</code> (Wednesday and Friday)
+                        </dd>
+                      </div>
+                      <div>
+                        <dt>On demand</dt>
+                        <dd><code>apply-cv-improvements</code></dd>
+                      </div>
+                    </dl>
+                  </div>
+
+                  <div class="avw-tell">
+                    <span class="avw-tell-lbl">The tell</span>
+                    <p class="avw-tell-line">It has a cadence.</p>
+                    <p class="avw-tell-note">
+                      Not "is this any good?" — the generator was good, and it was a real routine. The
+                      question is how often: a clock you can name, or a trigger specific enough to say
+                      out loud. Low-frequency work is better left on rung one, where it costs you
+                      nothing to keep.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          {/* ── RUNG 3 ── */}
+          <section class="aea-section alt" id="rung-3">
+            <div class="aea-wrap">
+              <div class="avw-rung" style="--rc: var(--l-agents); --rn: var(--note-4)">
+                <div class="avw-rung-hd">
+                  <span class="avw-rung-n">3</span>
+                  <div>
+                    <p class="avw-rung-freq">Rarely · and on purpose</p>
+                    <h2>Spin up a team</h2>
+                  </div>
+                </div>
+                <div class="avw-rung-body">
+                  <p>
+                    This site, and the case study you came here from, were built by an orchestrated team.
+                    Two agents coordinating; six doing the work. One scaffolding the repo, one on the
+                    design system, one writing every word of copy, one assembling pages, one on the
+                    integration, one on the final quality pass.
+                  </p>
+                  <p>
+                    One lead agent splits the work, sends out the pieces that don't depend on each other,
+                    and puts the answers back together. Each subagent runs in its
+                    <b>own context window</b>, so they can't see each other while they work — which is
+                    what makes running them at the same time safe.
+                  </p>
+                  <p>
+                    So the question was never whether the job was big, but whether the parts were
+                    independent. The architect and the design-system agent went first, together, needing
+                    nothing from each other. The copywriter couldn't start until there was a design
+                    system to write into, so it waited. That's the wave structure, and it's the honest
+                    shape: some of it parallelised, some of it queued.
+                  </p>
+                  <div class="avw-tell">
+                    <span class="avw-tell-lbl">The tell</span>
+                    <p class="avw-tell-line">It splits across experts who can all work at once.</p>
+                    <p class="avw-tell-note">
+                      Because each subagent has its own context window, they can't share state mid-run.
+                      If the parts have to hand work back and forth, that isn't a parallel workload —
+                      it's a sequential one carrying orchestration overhead.
+                    </p>
+                  </div>
+                  <p class="avw-also">
+                    Mine is a <b>fixed roster</b>, defined up front rather than sized by the orchestrator
+                    at run time — because asking for parallelism doesn't reliably get you parallelism.
+                    Writing the split down in advance is how you stop that being a coin toss.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          {/* ── CUTTING ACROSS ── */}
+          <section class="aea-section" id="gate">
+            <div class="aea-wrap">
+              <p class="aea-eyebrow">Cutting across all three</p>
+              <h2>Where you stay in the loop</h2>
+              <p class="intro avw-lede">
+                None of the three tells you how much should run without you. That's a separate question,
+                and it's about what happens if something goes wrong while nobody's looking.
+              </p>
+              <div class="avw-body">
+                <p>
+                  My job search runs daily and unattended. It scans the sources, scores the roles, drops
+                  the duplicates, publishes a shortlist. The research on a particular role, and the
+                  decision to apply, stay manual. That handover point — where it stops and waits for me —
+                  is the <b>gate</b>.
+                </p>
+                <p>
+                  That split has nothing to do with difficulty — the research would parallelise fine. A
+                  wrong row on a shortlist costs me a scroll. A wrong application costs me a role.
+                </p>
+                <p>
+                  I didn't reason that line into place. Two things taught it to me. A posting API served
+                  me a role whose live page had already gone 404 — the feed was a cache, not the truth.
+                  And the dedupe kept resetting, surfacing the same roles every morning, until I worked
+                  out that its memory was being written into a sandbox that got thrown away between runs.
+                </p>
+                <p>
+                  Both were cheap, because a human was reading the output. Neither would have been cheap
+                  in something that publishes unattended.
+                </p>
+              </div>
+              <div class="aea-callout avw-gate-callout">
+                <p>
+                  <b>Automate the funnel, keep the gate.</b> And confirm at the source of truth before
+                  anything expensive or irreversible.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          {/* ── CLOSE ── */}
+          <section class="aea-section alt" id="close" style="border-bottom:none;">
+            <div class="aea-wrap">
+              <p class="aea-eyebrow">The short version</p>
+              <h2>Three tells</h2>
+              <ul class="avw-tells">
+                <li style="--rc: var(--l-foundation)">
+                  <b>Open a session</b> when it has no cadence and doesn't split.
+                </li>
+                <li style="--rc: var(--l-skills)">
+                  <b>Write a skill</b> when it has a cadence — a clock, or a trigger you can name.
+                </li>
+                <li style="--rc: var(--l-agents)">
+                  <b>Spin up a team</b> when it splits across experts who can all work at once.
+                </li>
+              </ul>
+              <p class="avw-body" style="margin-top:26px;">
+                And underneath all three: the gate goes wherever being wrong is expensive and nobody's
+                watching. Pick the lightest rung that still clears it.
+              </p>
+              <p class="aea-endnote">
+                Scoped to one pipeline on purpose — this is what these choices looked like in one
+                assistant, not a general account of how anyone should build one.
+              </p>
+            </div>
+          </section>
+
+          <hr class="aea-signoff" />
+          <nav class="aea-next" aria-label="Back to the case study">
+            <div class="aea-wrap aea-next-inner">
+              <span class="aea-next-label">This is a companion to</span>
+              <a class="aea-next-pill" href={CASE}>Building an AI Executive Assistant →</a>
+              <a class="aea-next-back" href="/#going-deeper">↑ All work</a>
+            </div>
+          </nav>
+        </article>
+      </div>
+    </main>
+  </div>
+</BaseLayout>
+
+<style>
+  /* Narrative page: one idea per block, prose held to the reading measure, and
+     nothing competing with the three "tell" blocks — those carry the payload. */
+
+  .avw-hero-inner { grid-template-columns: 1fr; position: relative; }
+  /* one helper robot, waving, beside the title */
+  .avw-robot { position: absolute; right: clamp(16px, 8vw, 120px); bottom: 34px; height: 120px; width: auto; }
+  @media (max-width: 640px) {
+    .avw-robot { height: 72px; right: 16px; bottom: 16px; }
+  }
+
+  /* the site header, as on the case study's opening */
+  .avw-hdr { height: 61px; display: flex; justify-content: space-between; align-items: center; padding: 8px 26px 0; border-bottom: 1px solid rgba(43, 33, 25, 0.14); font-family: 'Fraunces', Georgia, serif; font-size: 12px; letter-spacing: 0.24em; text-transform: uppercase; }
+  .avw-hdr a, .avw-hdr a:hover { color: #2B2119; text-decoration: none; }
+  .avw-hdr .back { text-transform: none; letter-spacing: 0; font-size: 15px; }
+  :global(.v2-root.aea-r) .avw-tell::before { background: var(--rc); }
+
+  /* the header on plain paper, in the room's type: no field, no blobs */
+  :global(.v2-root.aea-r) .aea-hero { background: #FAF8F3; color: #2B2119; border-bottom: 1px solid rgba(43, 33, 25, 0.14); }
+  :global(.v2-root.aea-r) .aea-hero::before, :global(.v2-root.aea-r) .aea-hero-blobs { display: none; }
+  :global(.v2-root.aea-r) .aea-hero-inner { padding-top: clamp(56px, 8vw, 96px); padding-bottom: clamp(40px, 6vw, 64px); }
+  /* phones: room under the text for the robot, so it never sits on a word */
+  @media (max-width: 640px) { :global(.v2-root.aea-r) .aea-hero-inner.avw-hero-inner { padding-bottom: 104px; } }
+  :global(.v2-root.aea-r) .aea-hdr-cat { color: #4F2F1B; font-family: 'Fraunces', Georgia, serif; font-weight: 500; letter-spacing: 0.2em; }
+  :global(.v2-root.aea-r) .aea p.aea-seat { color: #4F2F1B; font-family: 'Fraunces', Georgia, serif; font-size: 11px; font-weight: 500; letter-spacing: 0.24em; text-transform: uppercase; display: flex; align-items: center; gap: 14px; }
+  :global(.v2-root.aea-r) .aea p.aea-seat::before { content: ''; width: 34px; height: 1px; background: #6B4226; flex: none; }
+  :global(.v2-root.aea-r) .aea-hero h1 { color: #2B2119; font-family: 'Fraunces', Georgia, serif; font-weight: 300; font-size: clamp(38px, 5vw, 64px); letter-spacing: -0.025em; line-height: 1.04; max-width: 18ch; }
+  :global(.v2-root.aea-r) .aea-hero .aea-dek { color: #2B2119; font-family: 'Fraunces', Georgia, serif; font-weight: 300; font-size: clamp(17px, 1.6vw, 19px); max-width: 38em; }
+
+  .aea-endnote,
+  .aea-next-label { color: var(--aea-ink-2); }
+
+  /* WCAG F73: these links sat at 1.24:1 against surrounding body text with no
+     underline until hover, so colour was the only cue. */
+  .avw-body a,
+  .aea-chiprow a { text-decoration: underline; text-underline-offset: 2px; }
+
+  .avw-lede { max-width: 34em; }
+  .avw-body { max-width: var(--aea-measure); }
+  .avw-body p { margin: 0 0 1.05em; }
+  .avw-body p:last-child { margin-bottom: 0; }
+
+  /* ink-2, not the ink-3 the case study uses for captions: this line carries an
+     argument and sits at body size, where 0.5α measures 3.16:1 on cream. */
+  .avw-kicker {
+    font-size: 15px;
+    color: var(--aea-ink-2);
+    margin-top: 4px;
+  }
+
+  /* ── a rung ── */
+  .avw-rung-hd {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 20px;
+    align-items: center;
+    margin-bottom: 26px;
+  }
+  /* the rung number is written on its layer's painted post-it */
+  .avw-rung-n {
+    font-family: 'Space Mono', ui-monospace, monospace;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1;
+    color: #2B2119;
+    background: var(--rn) center / contain no-repeat;
+    filter: drop-shadow(0 3px 3px rgba(43, 33, 25, 0.2));
+    mix-blend-mode: multiply;
+    width: 46px;
+    height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .avw-rung-freq {
+    font-family: var(--v2-mono);
+    font-size: 11px;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--rc);
+    margin: 0 0 5px;
+  }
+  .avw-rung-hd h2 { margin: 0; }
+
+  .avw-rung-body { max-width: var(--aea-measure); padding-left: 60px; }
+  .avw-rung-body > p { margin: 0 0 1.05em; }
+
+  @media (max-width: 640px) {
+    .avw-rung-hd { gap: 14px; margin-bottom: 20px; }
+    .avw-rung-n { width: 40px; height: 40px; font-size: 14px; }
+    .avw-rung-body { padding-left: 0; }
+  }
+
+  /* ── the tell: the one thing to remember per rung ── */
+  /* the tell is a torn paper slip pinned in the rung's colour (exec-restyle.css) */
+  .avw-tell { margin: 34px 0; }
+  .avw-tell-lbl {
+    display: block;
+    font-family: var(--v2-mono);
+    font-size: 10.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--rc);
+    margin-bottom: 9px;
+  }
+  .avw-tell-line {
+    font-family: 'Fraunces', Georgia, serif;
+    font-size: 1.24rem;
+    line-height: 1.3;
+    letter-spacing: -0.015em;
+    font-weight: 500;
+    font-style: italic;
+    color: var(--aea-ink);
+    margin: 0 0 10px;
+  }
+  .avw-tell-note {
+    font-size: 14.5px;
+    color: var(--aea-ink-2);
+    margin: 0;
+  }
+
+  /* ── the real skill list: names left as they are on disk, each with the
+     rhythm that kept it alive. Two columns from 560px; the cadence is the
+     point, so it never wraps away from its name. ── */
+  .avw-skills {
+    background: var(--aea-surface);
+    border: 1px solid var(--aea-line);
+    border-radius: var(--aea-radius);
+    padding: 20px 22px;
+    margin: 26px 0 18px;
+  }
+  .avw-skills-lbl {
+    font-family: var(--v2-mono);
+    font-size: 10.5px;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--rc);
+    margin: 0 0 14px;
+  }
+  /* rhythm is the organising principle, so it gets its own aligned column —
+     inline cadences after each chip left nothing to scan down. */
+  .avw-cadence { margin: 0; display: grid; gap: 13px; }
+  .avw-cadence > div {
+    display: grid;
+    grid-template-columns: 132px minmax(0, 1fr);
+    gap: 6px 18px;
+    align-items: baseline;
+  }
+  .avw-cadence dt {
+    font-family: var(--v2-mono);
+    font-size: 10.5px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--aea-ink-2);
+    line-height: 1.9;
+  }
+  .avw-cadence dd {
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  @media (max-width: 560px) {
+    .avw-cadence > div { grid-template-columns: minmax(0, 1fr); }
+    .avw-cadence dt { line-height: 1.4; }
+  }
+  .avw-skills code {
+    font-family: 'Space Mono', ui-monospace, monospace;
+    font-size: 12.5px;
+    color: var(--aea-ink);
+    background: var(--aea-accent-soft);
+    padding: 2px 7px;
+    border-radius: 5px;
+  }
+  .avw-skills-note {
+    font-size: 13.5px;
+    color: var(--aea-ink-2);
+    margin: 34px 0 0;
+    padding-top: 20px;
+    border-top: 1px solid var(--aea-line);
+  }
+
+
+  /* a secondary example, subordinate to the story above it */
+  .avw-also {
+    font-size: 14.5px;
+    color: var(--aea-ink-2);
+    border-top: 1px solid var(--aea-line);
+    padding-top: 16px;
+    margin: 0;
+  }
+
+  .avw-gate-callout { margin-top: 26px; }
+
+  /* ── the closing three ── */
+  .avw-tells { list-style: none; padding: 0; margin: 24px 0 0; display: grid; gap: 14px; }
+  .avw-tells li {
+    border-left: 3px solid var(--rc);
+    padding: 4px 0 4px 18px;
+    max-width: var(--aea-measure);
+    color: var(--aea-ink-2);
+  }
+  .avw-tells li b { color: var(--aea-ink); }
+</style>
