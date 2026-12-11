@@ -1,5 +1,7 @@
 # oisally.com: a portfolio site built and kept up to date by Claude agents
 
+> **About this repo:** a curated public copy of a real, named portfolio site. Private notes, client details, drafts and third-party images are removed, and the starter kit on the "How it was built" page is the generally adoptable part for anyone making their own.
+
 This is the code behind [oisally.com](https://oisally.com), the portfolio of Sally Kellaway, a fractional
 product lead for AI products. It holds the home page, four interactive case studies, a page about the
 Siri AI launch, a consulting page, a contact page, a short "How I work with AI" page, a CV page, and a "How it was
