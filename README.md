@@ -19,7 +19,7 @@ You need Node.js 20 or later.
 
 ```bash
 git clone <this repository>
-cd showcase-oisally-site
+cd oisally-site
 cp .env.example .env        # optional: the site builds with placeholder values
 npm ci
 npm run dev                 # http://localhost:4321
